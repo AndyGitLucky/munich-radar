@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-28T22:39:57+01:00",
+  "last_updated": "2026-11-29T14:10:08+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 716,
-  "events_after_deduplication": 630,
-  "stale_events": 2,
+  "events_collected": 705,
+  "events_after_deduplication": 616,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 117,
+      "events": 113,
       "warnings": []
     },
     {
@@ -63,23 +63,25 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 74,
+      "events": 76,
       "warnings": []
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 294,
-      "warnings": []
+      "status": "partial",
+      "events": 288,
+      "warnings": [
+        "Termin verworfen: Event ends before it starts"
+      ]
     },
     {
       "id": "stadtbibliothek",
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 37,
+      "events": 36,
       "warnings": []
     },
     {
@@ -87,7 +89,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 4,
+      "events": 2,
       "warnings": []
     },
     {
@@ -95,18 +97,16 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
       "id": "pinakotheken",
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
-      "status": "partial",
-      "events": 53,
-      "warnings": [
-        "Termin verworfen: Event ends before it starts"
-      ]
+      "status": "ok",
+      "events": 54,
+      "warnings": []
     },
     {
       "id": "olympiapark",
@@ -153,52 +153,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "42ff458950bfd62c986d",
-      "ae76123974b0f6ed3a01",
-      "07a746b6f2dc94218f54",
-      "da8562d794e092b6d8b5"
+      "5fde2148e8d3cfc84a04",
+      "56f330f615844668e593",
+      "b51e8c25b1c715f31832",
+      "ff6f2199f4fbd1a67750"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "5fde2148e8d3cfc84a04",
-      "ddd9407876aab87c4d0d",
-      "79fdb89a445a9e442688",
-      "6a837a550a15bdd0d1b4"
+      "d5cbe8137db0e7d84602",
+      "e2186c9af1ce016e0993",
+      "9efb5ad681ca30d17008",
+      "653c4912d974b6f83974"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
       "5fde2148e8d3cfc84a04",
-      "ae76123974b0f6ed3a01",
-      "07a746b6f2dc94218f54",
-      "9fe12aa303242dd377c1"
+      "56f330f615844668e593",
+      "b51e8c25b1c715f31832",
+      "ff6f2199f4fbd1a67750"
     ],
     "upcoming": [
       "e08fcc006e16724e294f",
       "767f899739edfe9c132e",
-      "170ca372d35862a6254e",
       "7085585a2a3230cdeec9",
-      "9d43ba46b07aeb19f114"
+      "170ca372d35862a6254e",
+      "221b25f6154323e8736c"
     ],
     "new": [
       "e08fcc006e16724e294f",
       "767f899739edfe9c132e",
-      "ae76123974b0f6ed3a01",
-      "07a746b6f2dc94218f54",
-      "9fe12aa303242dd377c1"
+      "56f330f615844668e593",
+      "b51e8c25b1c715f31832",
+      "ff6f2199f4fbd1a67750"
     ]
   },
   "heads_up": [
     {
-      "event_id": "7085585a2a3230cdeec9",
+      "event_id": "170ca372d35862a6254e",
       "days_until": 3
     },
     {
-      "event_id": "79fdb89a445a9e442688",
+      "event_id": "9efb5ad681ca30d17008",
       "days_until": 1
     },
     {
-      "event_id": "5fde2148e8d3cfc84a04",
-      "days_until": 1
+      "event_id": "fda8bad6bcb49a5f930a",
+      "days_until": 3
     }
   ],
   "heads_up_rules": {
@@ -338,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "4b0b81a2351935a6586c2862006d8acf3257f20037aaac10c608fd47ed90a9a8"
+  "data_hash": "686a1ebd30307309c5defb02f10568b38374dc8273d041f20932b99c55d339c2"
 }
