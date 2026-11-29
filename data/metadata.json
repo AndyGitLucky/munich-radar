@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T14:10:08+01:00",
+  "last_updated": "2026-11-29T22:40:27+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 705,
-  "events_after_deduplication": 616,
+  "events_collected": 707,
+  "events_after_deduplication": 618,
   "stale_events": 0,
   "sources": [
     {
@@ -70,11 +70,9 @@
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "partial",
-      "events": 288,
-      "warnings": [
-        "Termin verworfen: Event ends before it starts"
-      ]
+      "status": "ok",
+      "events": 290,
+      "warnings": []
     },
     {
       "id": "stadtbibliothek",
@@ -97,7 +95,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -338,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "686a1ebd30307309c5defb02f10568b38374dc8273d041f20932b99c55d339c2"
+  "data_hash": "880233615e1210d9289657aa610b06dbae76c493d66b9587656f3ebcba4dd99d"
 }
