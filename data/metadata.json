@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T22:40:27+01:00",
+  "last_updated": "2026-11-30T16:07:58+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 15,
-  "events_collected": 707,
-  "events_after_deduplication": 618,
+  "sources_successful": 14,
+  "events_collected": 720,
+  "events_after_deduplication": 622,
   "stale_events": 0,
   "sources": [
     {
@@ -21,7 +21,7 @@
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
       "status": "ok",
-      "events": 5,
+      "events": 4,
       "warnings": []
     },
     {
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 113,
+      "events": 120,
       "warnings": []
     },
     {
@@ -63,32 +63,36 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 76,
+      "events": 75,
       "warnings": []
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 290,
-      "warnings": []
+      "status": "partial",
+      "events": 298,
+      "warnings": [
+        "Termin verworfen: Event ends before it starts"
+      ]
     },
     {
       "id": "stadtbibliothek",
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 36,
+      "events": 40,
       "warnings": []
     },
     {
       "id": "stadtmuseum",
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
-      "status": "ok",
-      "events": 2,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ValueError: Keine datierten Kalendereinträge gefunden"
+      ]
     },
     {
       "id": "haus_der_kunst",
@@ -103,7 +107,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 54,
+      "events": 53,
       "warnings": []
     },
     {
@@ -127,7 +131,7 @@
       "name": "Messe München",
       "url": "https://messe-muenchen.de/de/veranstaltungen/",
       "status": "ok",
-      "events": 2,
+      "events": 0,
       "warnings": []
     },
     {
@@ -151,51 +155,51 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "5fde2148e8d3cfc84a04",
-      "56f330f615844668e593",
-      "b51e8c25b1c715f31832",
-      "ff6f2199f4fbd1a67750"
+      "d5cbe8137db0e7d84602",
+      "93074daadedb7637d35b",
+      "48391d97a522b9ad1718",
+      "78f6ad4d49a92c2734cb"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "d5cbe8137db0e7d84602",
-      "e2186c9af1ce016e0993",
-      "9efb5ad681ca30d17008",
-      "653c4912d974b6f83974"
+      "10a73f4e09de109ed993",
+      "7085585a2a3230cdeec9",
+      "25960967eff976a7feef",
+      "d4ba38a92bdfedaa1116"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "5fde2148e8d3cfc84a04",
-      "56f330f615844668e593",
-      "b51e8c25b1c715f31832",
-      "ff6f2199f4fbd1a67750"
+      "f596007cb522f3d13893",
+      "48f7b28c716433ab68ab",
+      "81e0e61779105f74bd74",
+      "d67359595a2c00342e36"
     ],
     "upcoming": [
-      "e08fcc006e16724e294f",
+      "f596007cb522f3d13893",
       "767f899739edfe9c132e",
       "7085585a2a3230cdeec9",
       "170ca372d35862a6254e",
       "221b25f6154323e8736c"
     ],
     "new": [
-      "e08fcc006e16724e294f",
-      "767f899739edfe9c132e",
-      "56f330f615844668e593",
-      "b51e8c25b1c715f31832",
-      "ff6f2199f4fbd1a67750"
+      "653c4912d974b6f83974",
+      "f596007cb522f3d13893",
+      "48391d97a522b9ad1718",
+      "78f6ad4d49a92c2734cb",
+      "8e48e59a3bab9fc89b62"
     ]
   },
   "heads_up": [
     {
-      "event_id": "170ca372d35862a6254e",
-      "days_until": 3
-    },
-    {
-      "event_id": "9efb5ad681ca30d17008",
+      "event_id": "7085585a2a3230cdeec9",
       "days_until": 1
     },
     {
-      "event_id": "fda8bad6bcb49a5f930a",
+      "event_id": "2e619a6df58f3c382f09",
+      "days_until": 3
+    },
+    {
+      "event_id": "221b25f6154323e8736c",
       "days_until": 3
     }
   ],
@@ -336,5 +340,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "880233615e1210d9289657aa610b06dbae76c493d66b9587656f3ebcba4dd99d"
+  "data_hash": "4aced256bfde065626264c8b56d863c0dcfa11b5e3945c2fa06a2f4d1586c37d"
 }
