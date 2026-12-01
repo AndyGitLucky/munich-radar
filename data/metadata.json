@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30T16:07:58+01:00",
+  "last_updated": "2026-12-01T09:56:07+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 14,
-  "events_collected": 720,
-  "events_after_deduplication": 622,
+  "sources_successful": 15,
+  "events_collected": 730,
+  "events_after_deduplication": 652,
   "stale_events": 0,
   "sources": [
     {
@@ -47,7 +47,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 7,
+      "events": 8,
       "warnings": []
     },
     {
@@ -63,7 +63,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 75,
+      "events": 52,
       "warnings": []
     },
     {
@@ -71,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "partial",
-      "events": 298,
+      "events": 299,
       "warnings": [
         "Termin verworfen: Event ends before it starts"
       ]
@@ -81,18 +81,16 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
       "id": "stadtmuseum",
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ValueError: Keine datierten Kalendereinträge gefunden"
-      ]
+      "status": "ok",
+      "events": 31,
+      "warnings": []
     },
     {
       "id": "haus_der_kunst",
@@ -107,7 +105,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 53,
+      "events": 54,
       "warnings": []
     },
     {
@@ -155,52 +153,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "d5cbe8137db0e7d84602",
-      "93074daadedb7637d35b",
-      "48391d97a522b9ad1718",
-      "78f6ad4d49a92c2734cb"
+      "10a73f4e09de109ed993",
+      "7085585a2a3230cdeec9",
+      "202bbfd0be6ba8c7b0e8",
+      "74ccc944369fd6e84f0e"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "10a73f4e09de109ed993",
-      "7085585a2a3230cdeec9",
-      "25960967eff976a7feef",
-      "d4ba38a92bdfedaa1116"
+      "8282d6b66f3a2532fd99",
+      "170ca372d35862a6254e",
+      "42e1510dfaa1bc279a37",
+      "3bcf24a0fb3c353ca721"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "f596007cb522f3d13893",
+      "d4f56319fbe1e6834800",
       "48f7b28c716433ab68ab",
       "81e0e61779105f74bd74",
       "d67359595a2c00342e36"
     ],
     "upcoming": [
-      "f596007cb522f3d13893",
-      "767f899739edfe9c132e",
-      "7085585a2a3230cdeec9",
+      "8282d6b66f3a2532fd99",
+      "3bcf24a0fb3c353ca721",
       "170ca372d35862a6254e",
+      "2e619a6df58f3c382f09",
       "221b25f6154323e8736c"
     ],
     "new": [
-      "653c4912d974b6f83974",
-      "f596007cb522f3d13893",
-      "48391d97a522b9ad1718",
-      "78f6ad4d49a92c2734cb",
-      "8e48e59a3bab9fc89b62"
+      "b5cdc304a0a767916d11",
+      "28804aeb79410e4863ca",
+      "202bbfd0be6ba8c7b0e8",
+      "74ccc944369fd6e84f0e",
+      "cb281ee063c5f7e80420"
     ]
   },
   "heads_up": [
     {
-      "event_id": "7085585a2a3230cdeec9",
+      "event_id": "8282d6b66f3a2532fd99",
       "days_until": 1
     },
     {
-      "event_id": "2e619a6df58f3c382f09",
-      "days_until": 3
+      "event_id": "170ca372d35862a6254e",
+      "days_until": 1
     },
     {
-      "event_id": "221b25f6154323e8736c",
-      "days_until": 3
+      "event_id": "fda8bad6bcb49a5f930a",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -340,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "4aced256bfde065626264c8b56d863c0dcfa11b5e3945c2fa06a2f4d1586c37d"
+  "data_hash": "ea5f2908441c4f5544fa2da0b26412a2c26e236a4250722bfcfae254a42db030"
 }
