@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T09:31:29+01:00",
+  "last_updated": "2026-12-04T18:52:17+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 750,
-  "events_after_deduplication": 638,
-  "stale_events": 1,
+  "events_collected": 751,
+  "events_after_deduplication": 641,
+  "stale_events": 5,
   "sources": [
     {
       "id": "oktoberfest",
@@ -71,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "partial",
-      "events": 325,
+      "events": 326,
       "warnings": [
         "Termin verworfen: Event ends before it starts"
       ]
@@ -97,7 +97,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -105,7 +105,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 62,
+      "events": 61,
       "warnings": []
     },
     {
@@ -153,7 +153,7 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "e08fcc006e16724e294f",
+      "16b47076ba54073f2755",
       "e6089d48e11a712e0a6c",
       "21e62ece043423bebd7b",
       "43aab931d30672713286"
@@ -161,43 +161,43 @@
     "tomorrow": [
       "cee8ca092aada06e07ed",
       "f596007cb522f3d13893",
-      "afbaf5256b53b1e0210f",
       "e6089d48e11a712e0a6c",
-      "c7e1d8c2aea87d8745a2"
+      "c7e1d8c2aea87d8745a2",
+      "afbaf5256b53b1e0210f"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
       "f596007cb522f3d13893",
-      "afbaf5256b53b1e0210f",
       "e6089d48e11a712e0a6c",
-      "c7e1d8c2aea87d8745a2"
+      "c7e1d8c2aea87d8745a2",
+      "12b67b17350b92bbbb21"
     ],
     "upcoming": [
       "f596007cb522f3d13893",
       "767f899739edfe9c132e",
-      "afbaf5256b53b1e0210f",
+      "c8bb23f67c5b6b6842b3",
       "c7e1d8c2aea87d8745a2",
       "12b67b17350b92bbbb21"
     ],
     "new": [
       "f596007cb522f3d13893",
       "767f899739edfe9c132e",
-      "afbaf5256b53b1e0210f",
       "e6089d48e11a712e0a6c",
-      "21e62ece043423bebd7b"
+      "21e62ece043423bebd7b",
+      "43aab931d30672713286"
     ]
   },
   "heads_up": [
-    {
-      "event_id": "afbaf5256b53b1e0210f",
-      "days_until": 1
-    },
     {
       "event_id": "c7e1d8c2aea87d8745a2",
       "days_until": 1
     },
     {
       "event_id": "48f7b28c716433ab68ab",
+      "days_until": 1
+    },
+    {
+      "event_id": "81e0e61779105f74bd74",
       "days_until": 1
     }
   ],
@@ -338,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "942d0744b46576e85ce032c4d870d16a40f187009911bbbba6af6e612431e0a3"
+  "data_hash": "abae874a8490b0f84a5b25949f86c22eb6278093e6fba82e382f4c4a2b1eb867"
 }
