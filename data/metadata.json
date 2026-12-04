@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T12:12:15+01:00",
+  "last_updated": "2026-12-04T09:31:29+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 819,
-  "events_after_deduplication": 644,
-  "stale_events": 0,
+  "events_collected": 750,
+  "events_after_deduplication": 638,
+  "stale_events": 1,
   "sources": [
     {
       "id": "oktoberfest",
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 117,
+      "events": 110,
       "warnings": []
     },
     {
@@ -63,16 +63,18 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 116,
+      "events": 54,
       "warnings": []
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 327,
-      "warnings": []
+      "status": "partial",
+      "events": 325,
+      "warnings": [
+        "Termin verworfen: Event ends before it starts"
+      ]
     },
     {
       "id": "stadtbibliothek",
@@ -87,7 +89,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 27,
+      "events": 26,
       "warnings": []
     },
     {
@@ -95,7 +97,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -103,7 +105,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 58,
+      "events": 62,
       "warnings": []
     },
     {
@@ -111,7 +113,7 @@
       "name": "Olympiapark",
       "url": "https://www.olympiapark.de/de/veranstaltungen",
       "status": "ok",
-      "events": 20,
+      "events": 19,
       "warnings": []
     },
     {
@@ -151,52 +153,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "86891b4d7834e6366928",
-      "49b4f270f2745d7b7940",
-      "af033cd901a299574440",
-      "0b52ca347be0f9c2902a"
+      "e08fcc006e16724e294f",
+      "e6089d48e11a712e0a6c",
+      "21e62ece043423bebd7b",
+      "43aab931d30672713286"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "e08fcc006e16724e294f",
-      "42e1510dfaa1bc279a37",
-      "67cca15b93d24b2e4552",
-      "e2186c9af1ce016e0993"
+      "f596007cb522f3d13893",
+      "afbaf5256b53b1e0210f",
+      "e6089d48e11a712e0a6c",
+      "c7e1d8c2aea87d8745a2"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
       "f596007cb522f3d13893",
       "afbaf5256b53b1e0210f",
-      "37900892170ab2069afb",
-      "fd282ed0bb2c69221963"
+      "e6089d48e11a712e0a6c",
+      "c7e1d8c2aea87d8745a2"
     ],
     "upcoming": [
       "f596007cb522f3d13893",
       "767f899739edfe9c132e",
       "afbaf5256b53b1e0210f",
-      "37900892170ab2069afb",
-      "fd282ed0bb2c69221963"
+      "c7e1d8c2aea87d8745a2",
+      "12b67b17350b92bbbb21"
     ],
     "new": [
-      "86891b4d7834e6366928",
       "f596007cb522f3d13893",
+      "767f899739edfe9c132e",
       "afbaf5256b53b1e0210f",
-      "49b4f270f2745d7b7940",
-      "af033cd901a299574440"
+      "e6089d48e11a712e0a6c",
+      "21e62ece043423bebd7b"
     ]
   },
   "heads_up": [
     {
-      "event_id": "37900892170ab2069afb",
-      "days_until": 3
+      "event_id": "afbaf5256b53b1e0210f",
+      "days_until": 1
     },
     {
-      "event_id": "fd282ed0bb2c69221963",
-      "days_until": 3
+      "event_id": "c7e1d8c2aea87d8745a2",
+      "days_until": 1
     },
     {
-      "event_id": "4cc50db52640c2553ab7",
-      "days_until": 3
+      "event_id": "48f7b28c716433ab68ab",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -336,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "443cea8b68cd8e2b35b42de18c3dcccf4dc00e5bb65a329104b2127cd552af00"
+  "data_hash": "942d0744b46576e85ce032c4d870d16a40f187009911bbbba6af6e612431e0a3"
 }
