@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T14:11:28+01:00",
+  "last_updated": "2026-12-05T22:51:06+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 738,
-  "events_after_deduplication": 624,
-  "stale_events": 8,
+  "events_collected": 736,
+  "events_after_deduplication": 625,
+  "stale_events": 9,
   "sources": [
     {
       "id": "oktoberfest",
@@ -71,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "partial",
-      "events": 324,
+      "events": 322,
       "warnings": [
         "Termin verworfen: Event ends before it starts"
       ]
@@ -153,10 +153,10 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "f6b9830ba9fec45bf68c",
-      "6fdb5fb2022ea3e3b0da",
+      "3385d009ecf2ac7b1fc9",
       "8d21968b3b0e497af7f6",
-      "d94a5e0dc6a10c43b4b5"
+      "d94a5e0dc6a10c43b4b5",
+      "6c08598db551d4318f32"
     ],
     "tomorrow": [
       "a32be7a271eaaac67175",
@@ -168,23 +168,23 @@
     "weekend": [
       "a32be7a271eaaac67175",
       "cee8ca092aada06e07ed",
-      "6fdb5fb2022ea3e3b0da",
       "8d21968b3b0e497af7f6",
-      "d94a5e0dc6a10c43b4b5"
+      "d94a5e0dc6a10c43b4b5",
+      "06ce48e9d6c23063f74b"
     ],
     "upcoming": [
       "a32be7a271eaaac67175",
       "817045d8b9a52f88957e",
       "59c4fffbb8b8dffbb7fa",
       "c8bb23f67c5b6b6842b3",
-      "e96d0ba22b42762dcf89"
+      "12b67b17350b92bbbb21"
     ],
     "new": [
-      "f6b9830ba9fec45bf68c",
       "817045d8b9a52f88957e",
+      "3385d009ecf2ac7b1fc9",
       "8d21968b3b0e497af7f6",
       "d94a5e0dc6a10c43b4b5",
-      "06ce48e9d6c23063f74b"
+      "6c08598db551d4318f32"
     ]
   },
   "heads_up": [
@@ -197,7 +197,7 @@
       "days_until": 1
     },
     {
-      "event_id": "e96d0ba22b42762dcf89",
+      "event_id": "12b67b17350b92bbbb21",
       "days_until": 1
     }
   ],
@@ -338,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "9ed35a0ee89cce8e397b06a03c234ccab23adc137144f79482992fac1861d8bd"
+  "data_hash": "0b28644a90db256b0d02cdcb6d00e09172ccf0107710400f269cf830e368a2f7"
 }
