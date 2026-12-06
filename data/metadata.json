@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:09:34+01:00",
+  "last_updated": "2026-12-06T22:45:04+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 738,
-  "events_after_deduplication": 611,
-  "stale_events": 0,
+  "events_collected": 733,
+  "events_after_deduplication": 610,
+  "stale_events": 3,
   "sources": [
     {
       "id": "oktoberfest",
@@ -46,9 +46,11 @@
       "id": "gasteig",
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
-      "status": "ok",
-      "events": 8,
-      "warnings": []
+      "status": "partial",
+      "events": 6,
+      "warnings": [
+        "Detailseite ohne Event-JSON-LD"
+      ]
     },
     {
       "id": "deutsches_museum",
@@ -71,7 +73,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 328,
+      "events": 325,
       "warnings": []
     },
     {
@@ -151,7 +153,7 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "a4ac4f6dadfbf3fec655",
+      "1c3d3135c26570d387c1",
       "59c4fffbb8b8dffbb7fa",
       "20f5aaa7687fe0a7ff59",
       "2ece1fdddfc9d1170d77"
@@ -165,7 +167,7 @@
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "a4ac4f6dadfbf3fec655",
+      "1c3d3135c26570d387c1",
       "59c4fffbb8b8dffbb7fa",
       "20f5aaa7687fe0a7ff59",
       "2ece1fdddfc9d1170d77"
@@ -178,8 +180,8 @@
       "c593348d018db55eafec"
     ],
     "new": [
-      "a4ac4f6dadfbf3fec655",
       "817045d8b9a52f88957e",
+      "1c3d3135c26570d387c1",
       "59c4fffbb8b8dffbb7fa",
       "20f5aaa7687fe0a7ff59",
       "2ece1fdddfc9d1170d77"
@@ -336,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "ce3a3c847fd3ed7709966c672d12b340f757546b1c66497523bf30dd7b9e246c"
+  "data_hash": "1cd3c10020172cf6613cdbefff51d69398a6f0e4fb08f040d9246649674330d3"
 }
