@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T22:45:04+01:00",
+  "last_updated": "2026-12-07T15:59:35+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 733,
-  "events_after_deduplication": 610,
-  "stale_events": 3,
+  "events_collected": 737,
+  "events_after_deduplication": 609,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -21,7 +21,7 @@
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
       "status": "ok",
-      "events": 4,
+      "events": 3,
       "warnings": []
     },
     {
@@ -46,11 +46,9 @@
       "id": "gasteig",
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
-      "status": "partial",
-      "events": 6,
-      "warnings": [
-        "Detailseite ohne Event-JSON-LD"
-      ]
+      "status": "ok",
+      "events": 8,
+      "warnings": []
     },
     {
       "id": "deutsches_museum",
@@ -65,7 +63,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 56,
+      "events": 53,
       "warnings": []
     },
     {
@@ -73,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 325,
+      "events": 336,
       "warnings": []
     },
     {
@@ -81,7 +79,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -89,7 +87,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 22,
+      "events": 21,
       "warnings": []
     },
     {
@@ -97,7 +95,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -105,7 +103,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 65,
+      "events": 64,
       "warnings": []
     },
     {
@@ -113,7 +111,7 @@
       "name": "Olympiapark",
       "url": "https://www.olympiapark.de/de/veranstaltungen",
       "status": "ok",
-      "events": 19,
+      "events": 18,
       "warnings": []
     },
     {
@@ -153,51 +151,51 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "1c3d3135c26570d387c1",
-      "59c4fffbb8b8dffbb7fa",
-      "20f5aaa7687fe0a7ff59",
-      "2ece1fdddfc9d1170d77"
+      "817045d8b9a52f88957e",
+      "0e3f632190cc868b2a5c",
+      "cbf8bef0e5d12366b26e",
+      "af668a567a6f42ea56ee"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "817045d8b9a52f88957e",
+      "b208cbc520aaaaab2436",
       "0e3f632190cc868b2a5c",
       "e6089d48e11a712e0a6c",
-      "c593348d018db55eafec"
+      "fcc17d84bce97f42a6e7"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "1c3d3135c26570d387c1",
-      "59c4fffbb8b8dffbb7fa",
-      "20f5aaa7687fe0a7ff59",
-      "2ece1fdddfc9d1170d77"
+      "a7c616fb315096cd8bd8",
+      "cf99d4306f58896f2707",
+      "0e3f632190cc868b2a5c",
+      "e6089d48e11a712e0a6c"
     ],
     "upcoming": [
-      "817045d8b9a52f88957e",
       "a7c616fb315096cd8bd8",
-      "c8bb23f67c5b6b6842b3",
+      "b208cbc520aaaaab2436",
       "cf99d4306f58896f2707",
-      "c593348d018db55eafec"
+      "c8bb23f67c5b6b6842b3",
+      "3564bf7b0ec22c38d88c"
     ],
     "new": [
       "817045d8b9a52f88957e",
-      "1c3d3135c26570d387c1",
-      "59c4fffbb8b8dffbb7fa",
-      "20f5aaa7687fe0a7ff59",
-      "2ece1fdddfc9d1170d77"
+      "a7c616fb315096cd8bd8",
+      "cf99d4306f58896f2707",
+      "0e3f632190cc868b2a5c",
+      "cbf8bef0e5d12366b26e"
     ]
   },
   "heads_up": [
     {
-      "event_id": "c593348d018db55eafec",
+      "event_id": "fcc17d84bce97f42a6e7",
       "days_until": 1
     },
     {
-      "event_id": "463bc79894ba9d1efcf1",
-      "days_until": 1
+      "event_id": "7d53e15db6b94dfc977e",
+      "days_until": 3
     },
     {
-      "event_id": "c646f5b7cd7797f4bd30",
+      "event_id": "39b5dbb29b87a7f3ec70",
       "days_until": 1
     }
   ],
@@ -338,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "1cd3c10020172cf6613cdbefff51d69398a6f0e4fb08f040d9246649674330d3"
+  "data_hash": "1414efdaa8db0d7f9ab00e572871208fb8beb8858b0f9dab808b11a9ac475884"
 }
