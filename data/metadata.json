@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T07:26:20+01:00",
+  "last_updated": "2026-12-08T22:18:12+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 742,
-  "events_after_deduplication": 615,
+  "events_collected": 658,
+  "events_after_deduplication": 534,
   "stale_events": 0,
   "sources": [
     {
@@ -47,7 +47,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 8,
+      "events": 7,
       "warnings": []
     },
     {
@@ -63,7 +63,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 53,
+      "events": 54,
       "warnings": []
     },
     {
@@ -71,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 336,
+      "events": 255,
       "warnings": []
     },
     {
@@ -95,7 +95,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -103,7 +103,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 64,
+      "events": 62,
       "warnings": []
     },
     {
@@ -151,10 +151,10 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "b208cbc520aaaaab2436",
+      "a5c42c4bcaf83cc77d90",
       "a6129c018f40937efd54",
-      "2dab577bf4509ba83d88",
-      "0e3f632190cc868b2a5c"
+      "0e3f632190cc868b2a5c",
+      "0e23aa2e17b6cd7e241a"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -174,7 +174,7 @@
       "a7c616fb315096cd8bd8",
       "65018ccb77833bafd237",
       "cf99d4306f58896f2707",
-      "c8bb23f67c5b6b6842b3",
+      "0105305c481902d0bca4",
       "3564bf7b0ec22c38d88c"
     ],
     "new": [
@@ -182,7 +182,7 @@
       "65018ccb77833bafd237",
       "a6129c018f40937efd54",
       "cf99d4306f58896f2707",
-      "2dab577bf4509ba83d88"
+      "0e23aa2e17b6cd7e241a"
     ]
   },
   "heads_up": [
@@ -195,8 +195,8 @@
       "days_until": 1
     },
     {
-      "event_id": "0513db739721e5ad8bec",
-      "days_until": 1
+      "event_id": "00c2553965b0eb6e8bbf",
+      "days_until": 3
     }
   ],
   "heads_up_rules": {
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "60029e0c90357cc10d601a5e099d2a70a95c6dc74fdbe22f012faaee88bf84c1"
+  "data_hash": "247395a30df70cff02fecfbeb066e18f4a1cda65288244b16f618a6dab3cefb3"
 }
