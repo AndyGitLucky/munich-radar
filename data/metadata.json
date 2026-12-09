@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T22:18:12+01:00",
+  "last_updated": "2026-12-09T18:48:20+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 15,
-  "events_collected": 658,
-  "events_after_deduplication": 534,
-  "stale_events": 0,
+  "sources_successful": 14,
+  "events_collected": 589,
+  "events_after_deduplication": 543,
+  "stale_events": 19,
   "sources": [
     {
       "id": "oktoberfest",
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 101,
+      "events": 111,
       "warnings": []
     },
     {
@@ -47,7 +47,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 7,
+      "events": 8,
       "warnings": []
     },
     {
@@ -62,16 +62,18 @@
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "ok",
-      "events": 54,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 255,
+      "events": 232,
       "warnings": []
     },
     {
@@ -79,7 +81,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 37,
+      "events": 36,
       "warnings": []
     },
     {
@@ -87,7 +89,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 20,
+      "events": 18,
       "warnings": []
     },
     {
@@ -95,7 +97,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -103,7 +105,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 62,
+      "events": 61,
       "warnings": []
     },
     {
@@ -151,17 +153,17 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "a5c42c4bcaf83cc77d90",
-      "a6129c018f40937efd54",
+      "7e9b580b132d151635f5",
       "0e3f632190cc868b2a5c",
-      "0e23aa2e17b6cd7e241a"
+      "052039b6fddee15db13f",
+      "57d281091cbe410ebdce"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "fd314fd9cd714e4114f3",
+      "75967c144a7f5d1cf635",
       "0e3f632190cc868b2a5c",
       "e6089d48e11a712e0a6c",
-      "59f2e5cd29ae6dd0002e"
+      "5a9009241dc0db249256"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
@@ -171,31 +173,31 @@
       "e6089d48e11a712e0a6c"
     ],
     "upcoming": [
+      "d5449fef65ce6ecb1cc6",
       "a7c616fb315096cd8bd8",
-      "65018ccb77833bafd237",
       "cf99d4306f58896f2707",
-      "0105305c481902d0bca4",
-      "3564bf7b0ec22c38d88c"
+      "12dfa207ed5659ead1e2",
+      "94ae925c0ec3a6c944c5"
     ],
     "new": [
-      "a7c616fb315096cd8bd8",
-      "65018ccb77833bafd237",
-      "a6129c018f40937efd54",
-      "cf99d4306f58896f2707",
-      "0e23aa2e17b6cd7e241a"
+      "d5449fef65ce6ecb1cc6",
+      "00c2553965b0eb6e8bbf",
+      "052039b6fddee15db13f",
+      "57d281091cbe410ebdce",
+      "d21c9a4ce23b65c542fd"
     ]
   },
   "heads_up": [
     {
-      "event_id": "c8bb23f67c5b6b6842b3",
+      "event_id": "cf99d4306f58896f2707",
       "days_until": 3
     },
     {
-      "event_id": "59f2e5cd29ae6dd0002e",
-      "days_until": 1
+      "event_id": "3564bf7b0ec22c38d88c",
+      "days_until": 3
     },
     {
-      "event_id": "00c2553965b0eb6e8bbf",
+      "event_id": "2cf10220bbf637721641",
       "days_until": 3
     }
   ],
@@ -336,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "247395a30df70cff02fecfbeb066e18f4a1cda65288244b16f618a6dab3cefb3"
+  "data_hash": "237177db7d7b995188d98aae863e724ba46d950d582b497822309b3c24c093d1"
 }
