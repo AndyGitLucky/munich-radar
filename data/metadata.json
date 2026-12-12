@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T03:30:23+01:00",
+  "last_updated": "2026-12-12T20:28:01+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 705,
-  "events_after_deduplication": 596,
+  "events_collected": 689,
+  "events_after_deduplication": 582,
   "stale_events": 0,
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 103,
+      "events": 91,
       "warnings": []
     },
     {
@@ -63,7 +63,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 55,
+      "events": 56,
       "warnings": []
     },
     {
@@ -71,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 310,
+      "events": 307,
       "warnings": []
     },
     {
@@ -79,7 +79,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 36,
+      "events": 38,
       "warnings": []
     },
     {
@@ -87,7 +87,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 15,
+      "events": 12,
       "warnings": []
     },
     {
@@ -103,7 +103,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 55,
+      "events": 53,
       "warnings": []
     },
     {
@@ -127,7 +127,7 @@
       "name": "Messe München",
       "url": "https://messe-muenchen.de/de/veranstaltungen/",
       "status": "ok",
-      "events": 0,
+      "events": 1,
       "warnings": []
     },
     {
@@ -151,51 +151,51 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "14b6dad50ae06ffc21b1",
-      "c8bb23f67c5b6b6842b3",
-      "0e3f632190cc868b2a5c",
-      "29b6b418ac6946bf4e9c"
+      "a7c616fb315096cd8bd8",
+      "d74f22508076dd4aa57c",
+      "07db6662e0308e67b8d7",
+      "718e646106748359ab06"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "a7c616fb315096cd8bd8",
-      "cf99d4306f58896f2707",
-      "0e3f632190cc868b2a5c",
-      "e6089d48e11a712e0a6c"
+      "6b6139bfd5a40121829a",
+      "94ae925c0ec3a6c944c5",
+      "760a68cb9e763f72ba61",
+      "a5396fd15ac483024609"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
       "a7c616fb315096cd8bd8",
-      "cf99d4306f58896f2707",
-      "0e3f632190cc868b2a5c",
-      "e6089d48e11a712e0a6c"
+      "d74f22508076dd4aa57c",
+      "07db6662e0308e67b8d7",
+      "718e646106748359ab06"
     ],
     "upcoming": [
-      "b8e6a3b32e11191cf7fc",
-      "a7c616fb315096cd8bd8",
-      "cf99d4306f58896f2707",
-      "12dfa207ed5659ead1e2",
+      "b577be9095190be14988",
+      "6b6139bfd5a40121829a",
+      "912f434571b4511a10b7",
+      "d583be8fd5c8641efc1b",
       "94ae925c0ec3a6c944c5"
     ],
     "new": [
-      "00c2553965b0eb6e8bbf",
-      "548f7f3d3fe181343261",
-      "29b6b418ac6946bf4e9c",
-      "3ba4dc93d7fa55a1a4a4",
-      "801810f70d55927c9d8f"
+      "b577be9095190be14988",
+      "6b6139bfd5a40121829a",
+      "d74f22508076dd4aa57c",
+      "07db6662e0308e67b8d7",
+      "fa38fe7645c891192898"
     ]
   },
   "heads_up": [
     {
-      "event_id": "cf99d4306f58896f2707",
-      "days_until": 1
+      "event_id": "912f434571b4511a10b7",
+      "days_until": 3
     },
     {
-      "event_id": "3564bf7b0ec22c38d88c",
-      "days_until": 1
+      "event_id": "12dfa207ed5659ead1e2",
+      "days_until": 3
     },
     {
-      "event_id": "2cf10220bbf637721641",
+      "event_id": "94ae925c0ec3a6c944c5",
       "days_until": 1
     }
   ],
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "7aa837a068149df0be5499ade5456d3f5ac0c8a027286c778bf14b2c03129111"
+  "data_hash": "cc95b3c4d59cb977874937a2ff59f513ad740a5d217d98645aa21e5d15f128ea"
 }
