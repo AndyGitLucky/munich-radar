@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T09:35:33+01:00",
+  "last_updated": "2026-12-15T07:28:08+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 14,
-  "events_collected": 581,
-  "events_after_deduplication": 562,
-  "stale_events": 87,
+  "sources_successful": 15,
+  "events_collected": 683,
+  "events_after_deduplication": 578,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -28,11 +28,9 @@
       "id": "weekly_markets",
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ValueError: Keine städtischen Wochenmarkt-Detailseiten erkannt"
-      ]
+      "status": "ok",
+      "events": 101,
+      "warnings": []
     },
     {
       "id": "corso_leopold",
@@ -49,7 +47,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 8,
+      "events": 7,
       "warnings": []
     },
     {
@@ -73,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 307,
+      "events": 308,
       "warnings": []
     },
     {
@@ -81,7 +79,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -105,7 +103,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 42,
+      "events": 44,
       "warnings": []
     },
     {
@@ -153,51 +151,51 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "1b333716c255f95bef18",
-      "323ee1d9765a2510e6b3",
-      "3e0d5b95499cd6dda7a0",
-      "a344d1d4690eb8b4d795"
+      "cdf4d8f6a663ae6b72b1",
+      "d4ba123926839241c57e",
+      "12dfa207ed5659ead1e2",
+      "912f434571b4511a10b7"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "cdf4d8f6a663ae6b72b1",
-      "d4ba123926839241c57e",
-      "12dfa207ed5659ead1e2",
-      "912f434571b4511a10b7"
+      "66371bd5d368b816ca1c",
+      "ac7344c6fef98456cab2",
+      "36077e48513a0c15f70c",
+      "42e1510dfaa1bc279a37"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "9a33275f43270d066fe6",
-      "bdca93095d712cf15fc6",
-      "2e62d176a8ec1e25327f",
-      "68ef49f33936e90dbf57"
+      "c6eee743420be20be4b0",
+      "ec4e64a12565c967611c",
+      "997b096c75d760116b63",
+      "bdca93095d712cf15fc6"
     ],
     "upcoming": [
-      "cdf4d8f6a663ae6b72b1",
-      "2b5e512c3773ddc6a679",
-      "d4ba123926839241c57e",
-      "12dfa207ed5659ead1e2",
-      "912f434571b4511a10b7"
+      "6cb037c1058efe9f5958",
+      "b577be9095190be14988",
+      "5b457363dd1aa4e76492",
+      "bdca93095d712cf15fc6",
+      "2e62d176a8ec1e25327f"
     ],
     "new": [
-      "1b333716c255f95bef18",
-      "072809fc39348e1fb6b6",
-      "323ee1d9765a2510e6b3",
-      "3e0d5b95499cd6dda7a0",
-      "a344d1d4690eb8b4d795"
+      "6cb037c1058efe9f5958",
+      "b577be9095190be14988",
+      "d4ba123926839241c57e",
+      "ba2570bcdfc407afe735",
+      "0e48f3108fb60ceb1a29"
     ]
   },
   "heads_up": [
     {
-      "event_id": "d4ba123926839241c57e",
+      "event_id": "5b457363dd1aa4e76492",
+      "days_until": 3
+    },
+    {
+      "event_id": "ac7344c6fef98456cab2",
       "days_until": 1
     },
     {
-      "event_id": "12dfa207ed5659ead1e2",
-      "days_until": 1
-    },
-    {
-      "event_id": "912f434571b4511a10b7",
+      "event_id": "36077e48513a0c15f70c",
       "days_until": 1
     }
   ],
@@ -338,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "f08596e42ecd818fb68cd6b1e02fe128a2367e03d52fb5081c6188f89ad402a5"
+  "data_hash": "d8b0d12ba547397f1edf4da446e285aa632533156d7968a6b1fd7dace8829b2c"
 }
