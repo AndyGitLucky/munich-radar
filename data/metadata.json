@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T11:54:23+01:00",
+  "last_updated": "2026-12-17T19:55:47+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 11,
-  "events_collected": 248,
-  "events_after_deduplication": 496,
-  "stale_events": 264,
+  "sources_successful": 15,
+  "events_collected": 694,
+  "events_after_deduplication": 581,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -62,41 +62,33 @@
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ConnectTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lenbachhaus.de', port=443) at 0x7aecbb23b590>, 'Connection to www.lenbachhaus.de timed out. (connect timeout=20)'))"
-      ]
+      "status": "ok",
+      "events": 56,
+      "warnings": []
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ValueError: Keine datierten Kalendereinträge gefunden"
-      ]
+      "status": "ok",
+      "events": 311,
+      "warnings": []
     },
     {
       "id": "stadtbibliothek",
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ValueError: Keine datierten Kalendereinträge gefunden"
-      ]
+      "status": "ok",
+      "events": 39,
+      "warnings": []
     },
     {
       "id": "stadtmuseum",
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ValueError: Keine datierten Kalendereinträge gefunden"
-      ]
+      "status": "ok",
+      "events": 4,
+      "warnings": []
     },
     {
       "id": "haus_der_kunst",
@@ -110,15 +102,9 @@
       "id": "pinakotheken",
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
-      "status": "partial",
-      "events": 8,
-      "warnings": [
-        "Pinakotheken-Kalendertag 2026-12-19 nicht verarbeitet: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "Pinakotheken-Kalendertag 2026-12-20 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-20&locale=de (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pinakothek.de', port=443) at 0x7aecbac640e0>, 'Connection to www.pinakothek.de timed out. (connect timeout=20)'))",
-        "Pinakotheken-Kalendertag 2026-12-21 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-21&locale=de (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pinakothek.de', port=443) at 0x7aecbaccc860>, 'Connection to www.pinakothek.de timed out. (connect timeout=20)'))",
-        "Pinakotheken-Kalendertag 2026-12-22 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-22&locale=de (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pinakothek.de', port=443) at 0x7aecba9b2f30>, 'Connection to www.pinakothek.de timed out. (connect timeout=20)'))",
-        "Pinakotheken-Kalendertag 2026-12-23 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-23&locale=de (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pinakothek.de', port=443) at 0x7aecba9b0aa0>, 'Connection to www.pinakothek.de timed out. (connect timeout=20)'))"
-      ]
+      "status": "ok",
+      "events": 44,
+      "warnings": []
     },
     {
       "id": "olympiapark",
@@ -165,10 +151,10 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "b8e6a3b32e11191cf7fc",
-      "d583be8fd5c8641efc1b",
-      "6d38bf6e8cbeb4b2217b",
-      "8a63bd9205b1f8be4dca"
+      "8a0c5fd7f88eb92530c6",
+      "0851c6a3aa2dfa3c890a",
+      "4eccd02e4edec0519a63",
+      "82f188456919b8b318f6"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -178,25 +164,25 @@
       "42e1510dfaa1bc279a37"
     ],
     "weekend": [
-      "b577be9095190be14988",
       "cee8ca092aada06e07ed",
+      "c6eee743420be20be4b0",
       "d53fd6cde01805ce40a4",
       "ec4e64a12565c967611c",
       "997b096c75d760116b63"
     ],
     "upcoming": [
-      "b577be9095190be14988",
       "6cb037c1058efe9f5958",
+      "b577be9095190be14988",
       "d53fd6cde01805ce40a4",
       "5b457363dd1aa4e76492",
       "115b6debc2ac408229f0"
     ],
     "new": [
-      "b577be9095190be14988",
       "6cb037c1058efe9f5958",
+      "b577be9095190be14988",
       "d53fd6cde01805ce40a4",
-      "6d38bf6e8cbeb4b2217b",
-      "8a63bd9205b1f8be4dca"
+      "0851c6a3aa2dfa3c890a",
+      "4eccd02e4edec0519a63"
     ]
   },
   "heads_up": [
@@ -209,8 +195,8 @@
       "days_until": 1
     },
     {
-      "event_id": "47118238b9e313e1e31e",
-      "days_until": 1
+      "event_id": "5aa85485bae0107dc5fd",
+      "days_until": 3
     }
   ],
   "heads_up_rules": {
@@ -350,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "b5e93503298178edb3b22815a4eea92deae1600d64c551485338653712a4d411"
+  "data_hash": "b5a68353c061e51ca4d87bf543e160323c9469d7eb43272756881d12f06912db"
 }
