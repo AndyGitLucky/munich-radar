@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T15:48:54+01:00",
+  "last_updated": "2026-12-18T15:55:49+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 12,
-  "events_collected": 579,
-  "events_after_deduplication": 574,
-  "stale_events": 105,
+  "sources_successful": 15,
+  "events_collected": 683,
+  "events_after_deduplication": 573,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -20,21 +20,17 @@
       "id": "shopping_munich",
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='stadt.muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ]
+      "status": "ok",
+      "events": 1,
+      "warnings": []
     },
     {
       "id": "weekly_markets",
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ConnectionError: HTTPSConnectionPool(host='maerkte-muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='maerkte-muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ]
+      "status": "ok",
+      "events": 103,
+      "warnings": []
     },
     {
       "id": "corso_leopold",
@@ -75,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 312,
+      "events": 311,
       "warnings": []
     },
     {
@@ -122,11 +118,9 @@
       "id": "tollwood",
       "name": "Tollwood",
       "url": "https://www.tollwood.de/tollwood-winterfestival/",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "HTTPError: 521 Server Error: <none> for url: https://www.tollwood.de/tollwood-winterfestival/"
-      ]
+      "status": "ok",
+      "events": 1,
+      "warnings": []
     },
     {
       "id": "messe",
@@ -342,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "bbe6f3ed6e98f509cfa334be136fa180c9e341d2b05d7449df90032669810602"
+  "data_hash": "611aedde3887fda0ae3143092e7ab89f3e1b24cc5222ce7c308604e352df2f94"
 }
