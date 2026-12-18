@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T11:28:19+01:00",
+  "last_updated": "2026-12-18T13:36:44+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 13,
-  "events_collected": 625,
+  "sources_successful": 15,
+  "events_collected": 653,
   "events_after_deduplication": 573,
-  "stale_events": 19,
+  "stale_events": 30,
   "sources": [
     {
       "id": "oktoberfest",
@@ -54,26 +54,26 @@
       "id": "deutsches_museum",
       "name": "Deutsches Museum",
       "url": "https://www.deutsches-museum.de/museumsinsel/programm/kalender",
-      "status": "ok",
-      "events": 60,
-      "warnings": []
+      "status": "partial",
+      "events": 30,
+      "warnings": [
+        "Kalenderseite fehlgeschlagen: ReadTimeout"
+      ]
     },
     {
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ReadTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Read timed out. (read timeout=20)"
-      ]
+      "status": "ok",
+      "events": 57,
+      "warnings": []
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 312,
+      "events": 311,
       "warnings": []
     },
     {
@@ -128,11 +128,9 @@
       "id": "messe",
       "name": "Messe München",
       "url": "https://messe-muenchen.de/de/veranstaltungen/",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ReadTimeout: HTTPSConnectionPool(host='messe-muenchen.de', port=443): Read timed out. (read timeout=20)"
-      ]
+      "status": "ok",
+      "events": 2,
+      "warnings": []
     },
     {
       "id": "meetup_robotics",
@@ -199,7 +197,7 @@
       "days_until": 1
     },
     {
-      "event_id": "7fe931fb2edda5c16701",
+      "event_id": "ec4e64a12565c967611c",
       "days_until": 1
     }
   ],
@@ -340,5 +338,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "dc130f495a7f34a56a4e20c4ea73b4eb3ff104e124e5faab20dc8464e7cc2386"
+  "data_hash": "cdddebf2654ac56bd378ed6e9c88224fb9f25a6b0e5569c5777d5dc1f74e7588"
 }
