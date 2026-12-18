@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T13:36:44+01:00",
+  "last_updated": "2026-12-18T13:53:31+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 653,
+  "events_collected": 683,
   "events_after_deduplication": 573,
-  "stale_events": 30,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -54,11 +54,9 @@
       "id": "deutsches_museum",
       "name": "Deutsches Museum",
       "url": "https://www.deutsches-museum.de/museumsinsel/programm/kalender",
-      "status": "partial",
-      "events": 30,
-      "warnings": [
-        "Kalenderseite fehlgeschlagen: ReadTimeout"
-      ]
+      "status": "ok",
+      "events": 60,
+      "warnings": []
     },
     {
       "id": "lenbachhaus",
@@ -197,7 +195,7 @@
       "days_until": 1
     },
     {
-      "event_id": "ec4e64a12565c967611c",
+      "event_id": "7fe931fb2edda5c16701",
       "days_until": 1
     }
   ],
@@ -338,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "cdddebf2654ac56bd378ed6e9c88224fb9f25a6b0e5569c5777d5dc1f74e7588"
+  "data_hash": "93386b84bd214c4a3120242c30c62017b5010d8639c99b7443346d8e704266b4"
 }
