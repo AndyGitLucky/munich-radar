@@ -79,7 +79,16 @@ def main():
                 # Browser-level two-finger input exercises Leaflet's touch path;
                 # tapping a button or calling setZoom would not verify pinch.
                 client=context.new_cdp_session(page)
-                cx,cy=1100,500
+                # Start both contacts on the map between the recommendation columns.
+                cx,cy=page.evaluate("""()=>{
+                  const r=document.querySelector("#event-map").getBoundingClientRect();
+                  const x=r.left+r.width/2;
+                  for(const offset of [.45,.6,.35,.75]){
+                    const y=r.top+r.height*offset;
+                    if([-120,120].every(dx=>document.elementFromPoint(x+dx,y)?.closest("#event-map")))return [x,y];
+                  }
+                  throw Error("No unobstructed pinch target");
+                }""")
                 client.send("Input.dispatchTouchEvent",{"type":"touchStart","touchPoints":[{"x":cx-120,"y":cy},{"x":cx+120,"y":cy}]})
                 for distance in (100,80,60,40):
                     client.send("Input.dispatchTouchEvent",{"type":"touchMove","touchPoints":[{"x":cx-distance,"y":cy},{"x":cx+distance,"y":cy}]})
@@ -152,6 +161,17 @@ def main():
             page.evaluate("__atlasMap.setView(RadarAtlas.position({id:'museum',lat:48.1300409,lon:11.582909}),0,{animate:false})")
             page.locator(".isar-pebble[title^='Deutsches Museum']").tap()
             expect(page.locator("#prototype-detail")).to_be_visible()
+            expect(page.locator("#prototype-detail .atlas-card")).to_have_count(1)
+            expect(page.locator(".atlas-more")).to_have_text("Alle 2")
+            save_tip=page.locator(".atlas-preview .atlas-save")
+            save_tip.tap()
+            expect(save_tip).to_have_attribute("aria-pressed","true")
+            screenshot("term-card")
+            page.clock.fast_forward(61000)
+            expect(page.locator("#personal-status")).not_to_be_visible()
+            page.locator(".atlas-details").tap()
+            expect(page.locator("#prototype-detail [data-save-id]")).to_have_attribute("aria-pressed","true")
+            page.locator("#prototype-detail [data-save-id]").tap()
             expect(page.locator("#prototype-detail .event-card")).to_have_count(1)
             page.locator(".sheet-back").tap()
             expect(page.locator(".atlas-row")).to_have_count(2)

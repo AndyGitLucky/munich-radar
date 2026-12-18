@@ -1,7 +1,7 @@
 "use strict";
 // Map-package adapter. Application selection, persistence and exports live elsewhere.
 window.RadarAtlas=(()=>{
-  let config,map,notice,tiles,contextLayers,frame,registry,changeVersion=0;
+  let config,map,notice,registry;
   const R=6378137;
   const project=(lon,lat)=>[R*lon*Math.PI/180,R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))];
   const finite=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(Number.isFinite);
@@ -41,16 +41,18 @@ window.RadarAtlas=(()=>{
   const ready=(async()=>{
     registry=await json("maps/registry.json");
     if(!Array.isArray(registry.maps)||!registry.maps.length)throw Error("Kartenverzeichnis fehlt");
+    // Published builds have a single map. Ignore obsolete comparison URLs.
+    if(registry.maps.length===1){
+      config=await loadPackage(registry.default);
+      return config;
+    }
     const params=new URLSearchParams(location.search),release=params.get("release");
     if(release){
       if(!/^[a-f0-9]{16}(-[a-f0-9]{6})?$/.test(release))throw Error("Ungültige Vorschauversion");
       registry.maps.push({id:"preview",title:"Kachelvorschau",manifest:`releases/${release}/manifest.json`});
     }
     const requested=release?"preview":params.get("map")||params.get("art")||registry.default;
-    try{config=await loadPackage(requested);}catch(error){
-      if(requested==="baseline")throw error;
-      config=await loadPackage("baseline");config.fallbackReason="Die gewählte Karte ist nicht verfügbar. Die Originalkarte bleibt nutzbar.";
-    }
+    config=await loadPackage(requested);
     return config;
   })();
   const pixel=(p,c=config)=>[(p[0]-c.cityBounds[0])*c.axisScale[0],(c.cityBounds[3]-p[1])*c.axisScale[1]];
@@ -95,14 +97,11 @@ window.RadarAtlas=(()=>{
     const scale=Math.min(Math.max(1,size.x-48)/(bounds.getEast()-bounds.getWest()),Math.max(1,size.y-48)/(bounds.getNorth()-bounds.getSouth()));
     map.setMinZoom(Math.min(config.closestZoom,Math.floor(Math.log2(scale)/snap)*snap));
   }
-  function install(next,previousCamera){
-    if(tiles)map.removeLayer(tiles);
-    if(contextLayers)map.removeLayer(contextLayers);
-    if(frame)map.removeLayer(frame);
-    config=next;window.__atlasConfig=config;
+  function install(){
+    window.__atlasConfig=config;
     map.setMaxZoom(config.closestZoom);map.options.zoomSnap=config.version>=2?1:.125;map.options.zoomDelta=config.version>=2?1:.5;
     map.setMaxBounds(config.worldBounds);updateMin();
-    contextLayers=L.layerGroup().addTo(map);
+    const contextLayers=L.layerGroup().addTo(map);
     if(config.cityOutline?.length){
       const city=config.cityOutline.map(ring=>ring.map(p=>{const[x,y]=pixel(p);return[-y,x];}));
       L.polygon(city,{pane:"atlas-context",color:"#b7bba2",weight:1,fillColor:"#e6e7d7",fillOpacity:1,interactive:false}).addTo(contextLayers);
@@ -112,40 +111,25 @@ window.RadarAtlas=(()=>{
       L.marker([-y,x],{interactive:false,keyboard:false,icon:L.divIcon({className:"atlas-context-label",html:label,iconSize:[130,24]})}).addTo(contextLayers);
     }
     document.querySelector("#event-map").dataset.artReady="false";
-    tiles=tileLayer(config)
+    const tiles=tileLayer(config)
       .on("loading",()=>{document.querySelector("#event-map").dataset.artReady="false";})
       .on("load",()=>{document.querySelector("#event-map").dataset.artReady="true";}).addTo(map);
     window.__atlasTiles=tiles;
-    if(config.coverage!=="full-city")frame=L.rectangle(artworkBounds(),{color:"#697957",weight:1,dashArray:"5 7",fill:false,interactive:false}).addTo(map);else frame=null;
-    if(previousCamera){
-      const [x,y]=pixel(previousCamera.point),z=Math.max(map.getMinZoom(),Math.min(config.closestZoom,previousCamera.zoom+Math.log2(previousCamera.scale/config.scale)));
-      map.setView([-y,x],z,{animate:false});
-    }else if(config.initialView==="overview"){
+    if(config.coverage!=="full-city")L.rectangle(artworkBounds(),{color:"#697957",weight:1,dashArray:"5 7",fill:false,interactive:false}).addTo(map);
+    if(config.initialView==="overview"){
       overview();
       if(matchMedia("(max-width:700px)").matches) map.zoomIn(2,{animate:false});
     }else home();
     sync();
   }
-  async function switchMap(id){
-    const version=++changeVersion,next=await loadPackage(id);
-    if(version!==changeVersion)return false;
-    if(!map){config=next;return true;}
-    const center=map.getCenter(),previousCamera={point:[config.cityBounds[0]+center.lng/config.axisScale[0],config.cityBounds[3]+center.lat/config.axisScale[1]],zoom:map.getZoom(),scale:config.scale};
-    install(next,previousCamera);
-    const url=new URL(location.href);url.searchParams.delete("art");url.searchParams.set("map",id);history.replaceState(null,"",url);
-    window.dispatchEvent(new CustomEvent("atlas:changed",{detail:{id,title:config.title,coverage:config.coverage}}));
-    return true;
-  }
   function create(id){
     map=L.map(id,{crs:L.CRS.Simple,minZoom:-8,maxZoom:config.closestZoom,zoomSnap:config.version>=2?1:.125,zoomDelta:config.version>=2?1:.5,
       scrollWheelZoom:true,tapHold:true,preferCanvas:true,fadeAnimation:false,attributionControl:false,maxBoundsViscosity:1});
     map.createPane("atlas-context");map.getPane("atlas-context").style.zIndex=180;
-    install(config);map.on("resize",updateMin);map.on("moveend zoomend",sync);
+    install();map.on("resize",updateMin);map.on("moveend zoomend",sync);
     window.__atlasMap=map;return map;
   }
-  return {ready,position,create,home,overview,sync,switchMap,
-    packages(){return registry.maps.filter(e=>!e.hidden).map(({id,title})=>({id,title}));},
-    active(){return {id:config.id,title:config.title,coverage:config.coverage,fallbackReason:config.fallbackReason};},
+  return {ready,position,create,home,overview,sync,
     setScopeNotice(el){notice=el;sync();}};
 })();
 

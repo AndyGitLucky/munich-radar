@@ -34,6 +34,8 @@
   let focusBack = null, panel = null;
   details.addEventListener("close", () => {
     if (details.open) return;
+    clearPreview();
+    detailBody.replaceChildren();
     panel = null;
     if (focusBack?.isConnected) focusBack.focus({preventScroll:true});
     else $("#event-map").focus({preventScroll:true});
@@ -56,7 +58,7 @@
   filterBody.append($(".filter-row"), $(".map-saved-filter"));
   const occasionPanel = $("#occasion-panel"), occasions = $("#occasion-buttons");
   infoBody.prepend(occasionPanel);
-  const dataNotice = $("#data-notice"); infoBody.prepend(dataNotice);
+  infoBody.prepend($("#data-notice"));
   const mapSummary = $("#map-summary"); infoBody.append(mapSummary);
   const mapNote = $(".map-note");
   mapNote.replaceChildren(document.createTextNode("Illustrationsprototyp · Lage vereinfacht. Die Kiesel zeigen Orte, keine bestätigten Eingänge. Ortsdaten: © OpenStreetMap-Mitwirkende. "));
@@ -64,7 +66,7 @@
   infoBody.append(mapNote, $("#map-missing"));
   const hiddenControls = node("div", "prototype-engine");
   hiddenControls.append($(".display-options"), $("#all-results"), $("#selection-footnote"));
-  const originalLink = node("a", "prototype-original", "Bisherige Ansicht ↗"); originalLink.href = "/original/";
+  const originalLink = node("a", "prototype-original", "Zur Listenansicht ↗"); originalLink.href = "/original/";
   infoBody.append(originalLink, node("p", "prototype-local-note", "Lokaler Designprototyp. Diese Browseradresse hat ihre eigene Merkliste; die veröffentlichte App bleibt unverändert."));
   const header = node("header", "prototype-header");
   masthead.append(nav);
@@ -88,7 +90,6 @@
   mapTools.append(home, all);
   const missingButton = button("", "prototype-missing", () => openEvents(state.candidates.filter(e => !RadarMap.locate(e)), "Termine ohne Kartenort", missingButton));
   const status = node("div", "prototype-state", "Karte wird geladen …"); status.setAttribute("role", "status");
-  const warning = button("Datenstand prüfen", "prototype-warning", () => info.showModal()); warning.hidden = true;
   const smallNote = node("span", "prototype-corner-note", "Entwurf · Lage vereinfacht");
   const results = node("div", "atlas-results");
   const tips = button("", "prototype-map-button atlas-tips", () => openList("tips",tips));
@@ -96,7 +97,7 @@
   for (const control of [tips, showResults]) control.setAttribute("aria-haspopup","dialog");
   results.append(tips,showResults);
   results.hidden=true;
-  stage.replaceChildren(mapPanel, wires, labels, mapTools, missingButton, warning, smallNote, status, events, personalStatus, results);
+  stage.replaceChildren(mapPanel, wires, labels, mapTools, missingButton, smallNote, status, events, personalStatus, results);
   stage.className = "prototype-viewport";
   shell.replaceChildren(header, stage, hiddenControls, info, filters, details);
   document.body.classList.add("prototype-map-app");
@@ -105,7 +106,108 @@
 
   // ATLAS_PRESENTATION
   const chronological = items => [...items].sort((a,b) => Date.parse(a.start)-Date.parse(b.start) || a.title.localeCompare(b.title,"de"));
+  const mobile = matchMedia("(max-width:700px)");
+  const motifs={
+    jazz:'<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/>',
+    market:'<path d="M4 13v8h16v-8M2 10l3-6h14l3 6M2 10q0 5 5 1 2.5 4 5 0 2.5 4 5 0 5 4 5-1ZM7 10l2-6m3 6V4m5 6-2-6m-7 17v-6h5v6"/>',
+    art:'<path d="M2 9l10-6 10 6H2Zm2 11h16M2 22h20m-16-5v-6m4 6v-6m4 6v-6m4 6v-6"/>',
+    tent:'<path d="M12 7V2l5 1.5-5 1.5M2 14q7-2 10-7 3 5 10 7H2Zm2 0v7h16v-7m-12 7 4-7 4 7"/>',
+    tram:'<rect x="5" y="5" width="14" height="14" rx="3"/><path d="M5 13h14M5 22l3-3m11 3-3-3M9 5l3-3 3 3m-3 0v8M9 16h.1m5.9 0h.1"/>',
+    heart:'<path d="M12 21C9.2 18.5 2 14 2 8.5c0-5.8 7.3-7.5 10-2.7C14.7 1 22 2.7 22 8.5 22 14 14.8 18.5 12 21Z"/>',
+    clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l4 2.5"/>',
+    place:'<path d="M12 22S4.5 14.5 4.5 9.5a7.5 7.5 0 1 1 15 0C19.5 14.5 12 22 12 22Z"/><circle cx="12" cy="9.5" r="2.7"/>',
+    close:'<path d="m6 6 12 12M6 18 18 6"/>',
+    arrow:'<path d="M3 12h17m-7-7 7 7-7 7"/>',
+    star:'<path d="m12 2 3 6.5 7 .9-5.2 5 1.3 7-6.1-3.5-6.1 3.5 1.3-7-5.2-5 7-.9Z"/>',
+    science:'<circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="5" ry="11" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="5" ry="11" transform="rotate(-45 12 12)"/>'
+  };
+  function icon(name,size=18) {
+    const svg=document.createElementNS(wires.namespaceURI,"svg");
+    svg.setAttribute("viewBox","0 0 24 24");
+    svg.setAttribute("width",size); svg.setAttribute("height",size);
+    svg.setAttribute("aria-hidden","true"); svg.classList.add("atlas-icon");
+    svg.innerHTML=motifs[name]; // Only the fixed paths above, never event data.
+    return svg;
+  }
+  function motif(item) {
+    if(/christkindltram/i.test(item.title)) return "tram";
+    if(/konzert/i.test(item.title)) return "jazz";
+    return ({concert:"jazz",music:"jazz",festival:"tent",street_festival:"tent",market:"market",
+      exhibition:"art",museum:"art",culture:"art",science:"science"})[item.category] || "star";
+  }
+  function markerIcon(count,tip,isCluster=false) {
+    const face=node("span","marker-face");
+    if(tip) face.append(icon(motif(tip),22));
+    if(!tip || count>1) face.append(node("span","marker-count",count));
+    const base=isCluster?"isar-cluster":"isar-pebble";
+    return L.divIcon({html:face,className:base+(tip?" isar-recommended":""),iconSize:[44,44],iconAnchor:[22,22]});
+  }
+  function fact(symbol,value) {
+    const row=node("span","atlas-fact");
+    row.append(icon(symbol,17),node("span",symbol==="clock"?"fact-time":"",value));
+    return row;
+  }
+  function termCard(item,place,compact) {
+    const card=node("article","atlas-card"+(compact?"":" prototype-label"));
+    card.dataset.eventId=item.id;
+    card.dataset.motif=motif(item);
+    const top=node("div","atlas-category");
+    const category=card.dataset.motif==="jazz" && /konzert/i.test(item.title) ? "Konzert" : state.category(item);
+    top.append(icon(card.dataset.motif,21),node("span","",category),node("i"));
+    const save=state.createSave(item);
+    save.className="atlas-save";
+    save.replaceChildren(icon("heart",compact?18:21));
+    const title=node("h3","",item.title);
+    const location=item.location_name || place?.name || "Ort offen";
+    const when=state.when(item).replace(/^Läuft bis (.+) · Zeiten beim Veranstalter$/, "Bis $1");
+    card.append(top,title,fact("place",location),fact("clock",when));
+    if(!place) card.append(node("small","atlas-unmapped","Ohne Kartenpunkt"));
+    if(compact) {
+      const close=button("","sheet-close",()=>details.close());
+      close.setAttribute("aria-label","Schließen"); close.append(icon("close",23));
+      if(panel.items.length>1) top.append(button("Alle "+panel.items.length,"atlas-more",()=>showList(true)));
+      top.append(close);
+      save.append(node("span","save-add","Merken"),node("span","save-remove","Gemerkt"));
+      const more=button("Details","atlas-details",()=>showEvent(item));
+      more.append(icon("arrow"));
+      const actions=node("div","atlas-actions");
+      actions.append(save,more);card.append(actions);
+      if(state.ended(item)) card.prepend(node("p","atlas-ended","Bereits beendet"));
+    } else {
+      const open=button("","atlas-open",()=>openRecommendation(item,place,open));
+      open.append(node("span","",item.title));
+      open.setAttribute("aria-haspopup","dialog");
+      title.replaceChildren(open);
+      top.append(save);
+      card.title=item.title+" · "+location+" · "+state.when(item);
+    }
+    return card;
+  }
+  function openRecommendation(item,place,trigger) {
+    const items=place?state.candidates.filter(e=>RadarMap.locate(e)?.id===place.id):[item];
+    focusBack=trigger;
+    panel={kind:"place",items:chronological(items),title:place?.name || item.location_name || "Veranstaltung"};
+    showEvent(item);
+  }
+  function showPreview(item,place) {
+    panel.current=item.id;
+    details.classList.add("atlas-preview");
+    detailTitle.textContent=item.title;
+    detailBody.replaceChildren(termCard(item,place,true));
+    if(!details.open) details.show();
+    details.scrollTop=0;
+    detailBody.querySelector(".sheet-close").focus({preventScroll:true});
+  }
+  function clearPreview() {
+    details.classList.remove("atlas-preview");
+    const active=$(".isar-selected");
+    if(active) {
+      active.classList.remove("isar-selected");
+      active.querySelector(".marker-selection")?.remove();
+    }
+  }
   function displayPanel(title,content,isDetail) {
+    clearPreview();
     detailTitle.textContent=title;
     back.hidden=!isDetail || panel.items.length<2 && panel.kind==="place";
     detailBody.replaceChildren(content);
@@ -157,95 +259,135 @@
     panel={kind,title:"Deine Tipps"};
     showList();
   }
-  function openEvents(items,title,trigger,marker=false) {
-    if (!items.length) return;
+  function openEvents(items,title,trigger) {
+    if(!items.length) return;
     focusBack=trigger;
     panel={kind:"place",items:chronological(items),title};
-    if (marker || items.length===1) showEvent(panel.items.find(item=>!state.ended(item)) || panel.items[0]);
+    if(items.length===1) showEvent(items[0]);
     else showList();
   }
-  function openGroup(group, trigger) {
-    if (group.place) {
-      const marker = markers.get(group.place.id);
-      const anchor = L.latLng(position(group.place));
-      if (!map.getBounds().contains(anchor)) map.panTo(anchor,{animate:false});
-      if (marker && cluster.hasLayer(marker)) cluster.zoomToShowLayer(marker, () => {});
+  function openGroup(group,trigger,tip) {
+    clearPreview();
+    focusBack=trigger;
+    panel={kind:"place",items:chronological(group.events),title:group.place.name};
+    const item=tip || panel.items.find(e=>!state.ended(e)) || panel.items[0];
+    if(!mobile.matches) {showEvent(item);return;}
+    showPreview(item,group.place);
+    if(trigger) {
+      trigger.classList.add("isar-selected");
+      const selected=icon(motif(item),28);
+      selected.classList.add("marker-selection");
+      trigger.append(selected);
     }
-    openEvents(group.events, group.place?.name || "Empfehlungen ohne Kartenpunkt", trigger,Boolean(group.place));
-    if(group.place && matchMedia("(max-width:700px)").matches) {
-      const anchor=position(group.place);
-      const free=details.getBoundingClientRect().top-stage.getBoundingClientRect().top;
-      const targetY=Math.max(58,(free+54)/2);
-      const expose=()=>{
-        const p=map.latLngToContainerPoint(anchor);
-        if(p.y>free-28 || p.y<75 || p.x<26 || p.x>map.getSize().x-65) {
-          map.panBy([p.x-map.getSize().x/2,p.y-targetY],{animate:false});
-        }
-      };
-      expose();
-      // At overview scale the world bounds can prevent panning above the sheet.
-      if(map.latLngToContainerPoint(anchor).y>free-28 && map.getZoom()<map.getMaxZoom()) {
-        map.setView(anchor,Math.max(map.getZoom()+1,map.getMinZoom()+3),{animate:false});
-        expose();
+    exposeMarker(position(group.place));
+  }
+  function exposeMarker(anchor) {
+    const free=details.getBoundingClientRect().top-stage.getBoundingClientRect().top;
+    const targetY=Math.max(58,(free+54)/2);
+    const expose=()=>{
+      const p=map.latLngToContainerPoint(anchor);
+      if(p.y>free-28 || p.y<75 || p.x<26 || p.x>map.getSize().x-65) {
+        map.panBy([p.x-map.getSize().x/2,p.y-targetY],{animate:false});
       }
+    };
+    expose();
+    // At overview scale the world bounds can prevent panning above the sheet.
+    if(map.latLngToContainerPoint(anchor).y>free-28 && map.getZoom()<map.getMaxZoom()) {
+      map.setView(anchor,Math.max(map.getZoom()+1,map.getMinZoom()+3),{animate:false});
+      expose();
     }
   }
   function buildLabels() {
     labels.replaceChildren(); labelItems=[];
-    if (!state || matchMedia("(max-width:700px)").matches) return;
-    const source = state.view === "saved" ? state.candidates.slice(0,5) : state.recommendations;
-    const groups = new Map();
-    for (const event of source) {
-      const place = RadarMap.locate(event), key = place?.id || "missing";
-      if (!groups.has(key)) groups.set(key,{place,events:[]}); groups.get(key).events.push(event);
-    }
-    for (const group of [...groups.values()].sort((a,b)=>Number(Boolean(b.place))-Number(Boolean(a.place)))) {
-      const el = button("", "prototype-label", () => openGroup(group,el));
-      el.dataset.place=group.place?.id || "missing"; el.setAttribute("aria-haspopup","dialog");
-      el.append(node("span", "prototype-label-dot", group.place ? "●" : "?"));
-      const text=node("span","prototype-label-copy");
-      text.append(node("strong","",!group.place && group.events.length>1 ? `${group.events.length} Empfehlungen ohne Kartenpunkt` : group.events[0].title));
-      const time=state.when(group.events[0]);
-      text.append(node("small","",group.place?.name || (group.events.length>1 ? "Termine ansehen →" : group.events[0].location_name || "Ort offen")));
-      text.append(node("small","prototype-label-meta",group.events.length>1 ? `+ ${group.events.length-1} weiterer Termin` : time));
-      if (!group.place) text.append(node("small","prototype-no-place","Ohne Kartenpunkt"));
-      el.append(text); labels.append(el); labelItems.push({el,group});
+    if(!state || mobile.matches) return;
+    const source=state.view==="saved" ? state.candidates.slice(0,5) : state.recommendations;
+    for(const item of source) {
+      const place=RadarMap.locate(item);
+      const el=termCard(item,place,false);
+      el.dataset.place=place?.id || "missing";
+      for(const type of ["pointerenter","pointerleave","focusin","focusout"]) el.addEventListener(type,layoutSoon);
+      labels.append(el);
+      labelItems.push({el,place});
     }
     layoutSoon();
   }
-  function layoutSoon() {cancelAnimationFrame(frame); frame=requestAnimationFrame(layout);}
+  function fitRecommendations() {
+    const points=labelItems.filter(item=>item.place).map(item=>position(item.place));
+    if(!points.length || map.getSize().y<390) return;
+    // Leave room for both columns without moving the map again during browsing.
+    const inset=labelItems[0].el.offsetWidth+map.getSize().x*.022+42;
+    map.fitBounds(points,{padding:[inset,90],maxZoom:-1,animate:false});
+  }
+  function layoutSoon() {
+    if(!frame) frame=requestAnimationFrame(()=>{frame=0;layout();});
+  }
   function layout() {
-    if (!map) return;
+    if(!map) return;
     wires.replaceChildren();
-    const mobile=matchMedia("(max-width:700px)").matches, r=stage.getBoundingClientRect();
-    if(mobile) return;
-    wires.setAttribute("viewBox",`0 0 ${r.width} ${r.height}`);
-    {
-      const occupied=[];
-      for (const item of labelItems) {
-        const p=item.group.place ? map.latLngToContainerPoint(position(item.group.place)) : {x:15,y:25+occupied.length*96};
-        const w=item.el.offsetWidth,h=item.el.offsetHeight;
-        let x=p.x+25; if(x+w>r.width-65) x=p.x-w-25;
-        x=Math.max(12,Math.min(r.width-w-65,x));
-        let y=Math.max(12,Math.min(r.height-h-55,p.y-h/2));
-        for (const b of occupied) if(x<b.x+b.w+8 && x+w+8>b.x && y<b.y+b.h+8 && y+h+8>b.y) y=b.y+b.h+10;
-        y=Math.min(r.height-h-55,y); item.el.style.left=`${x}px`; item.el.style.top=`${y}px`;
-        occupied.push({x,y,w,h});
-      }
+    window.RadarAtlas.sync();
+    if(mobile.matches || stage.classList.contains("atlas-artwork-only")) return;
+    const {x:width,y:height}=map.getSize();
+    L.DomUtil.setPosition(wires,map.containerPointToLayerPoint([0,0]));
+    wires.setAttribute("width",width); wires.setAttribute("height",height);
+    const visible=[];
+    for(const mark of stage.querySelectorAll(".isar-highlight")) mark.classList.remove("isar-highlight");
+    for(const entry of labelItems) {
+      const {place,el}=entry;
+      const marker=place && markers.get(place.id);
+      const parent=marker && cluster.getVisibleParent(marker);
+      const point=place && map.latLngToContainerPoint(parent?.getLatLng() || position(place));
+      el.hidden=Boolean(point && (point.x<0 || point.y<0 || point.x>width || point.y>height));
+      if(!el.hidden) visible.push({...entry,point,parent});
     }
-    const tray=labels.getBoundingClientRect();
-    for (const {el,group} of labelItems) {
-      if (!group.place) continue;
-      const box=el.getBoundingClientRect();
-      const p=map.latLngToContainerPoint(position(group.place));
-      const sx=box.right-r.left-5,sy=Math.max(tray.top,Math.min(tray.bottom,box.top+box.height/2))-r.top;
-      const d=`M ${sx} ${sy} Q ${(sx+p.x)/2} ${sy} ${p.x} ${p.y}`;
-      for(const cls of ["prototype-wire-halo","prototype-wire"]) {
-        const line=document.createElementNS(wires.namespaceURI,"path"); line.setAttribute("d",d); line.setAttribute("class",cls); wires.append(line);
+    // Sort by longitude first, then north to south within each column.
+    visible.sort((a,b)=>(a.point?.x ?? width)-(b.point?.x ?? width));
+    let split=Math.ceil(visible.length/2);
+    // Keep tips for one venue together when there is room below the zoom controls.
+    if(visible.length%2 && visible[split-1].point?.x>width/2) {
+      const needed=visible.slice(split-1).reduce((sum,item)=>sum+item.el.offsetHeight+10,-10);
+      if(needed<=height-255) split--;
+    }
+    const edge=Math.round(width*.022);
+    for(const [side,items] of [visible.slice(0,split),visible.slice(split)].entries()) {
+      if(!items.length) continue;
+      items.sort((a,b)=>(a.point?.y ?? height)-(b.point?.y ?? height));
+      const top=side?165:12, space=height-90-top;
+      let used=0;
+      const column=[];
+      for(const item of items) {
+        const h=item.el.offsetHeight;
+        if(used+h>space) {item.el.hidden=true;continue;}
+        column.push({...item,h});
+        used+=h+10;
+      }
+      const gap=(space-used+10)/(column.length+1);
+      let y=top+gap;
+      for(const {el,point,h,parent} of column) {
+        const w=el.offsetWidth, x=side?width-edge-w:edge;
+        el.style.left=x+"px"; el.style.top=y+"px";
+        const sx=side?x:x+w, sy=y+h/2;
+        y+=h+10+gap;
+        el.dataset.edge=side?"right":"left";
+        const connected=point && (side?point.x<sx-15:point.x>sx+15);
+        el.classList.toggle("connected",Boolean(connected));
+        if(!connected) continue;
+        const active=el.matches(":hover,:focus-within");
+        if(active) parent?.getElement()?.classList.add("isar-highlight");
+        const dx=point.x-sx;
+        const d=`M${sx} ${sy} C${sx+dx*.38} ${sy} ${point.x-dx*.29} ${point.y} ${point.x} ${point.y}`;
+        for(const cls of ["prototype-wire-halo","prototype-wire"]) {
+          const line=document.createElementNS(wires.namespaceURI,"path");
+          line.setAttribute("d",d);line.setAttribute("class",cls);
+          if(active) line.classList.add("active");
+          wires.append(line);
+        }
       }
     }
   }
-  matchMedia("(max-width:700px)").addEventListener("change",() => {buildLabels(); layoutSoon();});
+  mobile.addEventListener("change",()=>{
+    if(details.classList.contains("atlas-preview")) details.close();
+    buildLabels();
+  });
   window.addEventListener("radar:selection",event => {
     const previous=state;
     state=event.detail; window.__isarSelection=state;
@@ -256,7 +398,7 @@
       else if(panel.current) {
         const event=state.candidates.find(item=>item.id===panel.current);
         if(state.ended(event) && !detailBody.querySelector(".atlas-ended")) {
-          detailBody.querySelector(".event-card").prepend(node("p","atlas-ended","Bereits beendet"));
+          detailBody.querySelector(".event-card,.atlas-card").prepend(node("p","atlas-ended","Bereits beendet"));
         }
         if(previous.today!==state.today) detailBody.querySelector(".fact-time").textContent=state.when(event);
       } else {
@@ -281,8 +423,7 @@
     tally.textContent=`${state.recommendations.length} Empfehlungen · ${state.candidates.length} gefunden`;
     status.hidden=state.candidates.length>0;
     status.textContent=state.candidates.length ? "" : state.view==="saved" ? "Noch keine gemerkten Termine für diese Auswahl." : "Keine passenden Termine. Ändere den Zeitraum oder die Filter.";
-    buildLabels();
-    queueMicrotask(() => {warning.hidden=dataNotice.hidden;});
+    if(!previous || previous.today!==state.today) buildLabels();
   });
   RadarMap.show = async (items, popup, key) => {
     const version=++renderVersion;
@@ -297,16 +438,21 @@
       const place=RadarMap.locate(event); if(!place) {missing.push(event);continue;}
       if(!groups.has(place.id)) groups.set(place.id,{place,events:[]}); groups.get(place.id).events.push(event);
     }
-    const recommended=new Set((state?.recommendations || []).map(event=>RadarMap.locate(event)?.id));
+    const recommended=state?.recommendations || [];
     for(const group of groups.values()) {
-      const marker=L.marker(position(group.place),{eventCount:group.events.length,title:`${group.place.name}: ${group.events.length} ${group.events.length===1?"Termin":"Termine"}`,alt:group.place.name,
-        icon:L.divIcon({html:`<span>${group.events.length}</span>`,className:`isar-pebble${recommended.has(group.place.id)?" isar-recommended":""}`,iconSize:[44,44],iconAnchor:[22,22]})});
-      marker.on("click",()=>openGroup(group,marker.getElement())); cluster.addLayer(marker); markers.set(group.place.id,marker);
+      const tip=recommended.find(item=>group.events.includes(item));
+      const marker=L.marker(position(group.place),{eventCount:group.events.length,tip,
+        title:`${group.place.name}: ${group.events.length} ${group.events.length===1?"Termin":"Termine"}`,
+        alt:group.place.name,icon:markerIcon(group.events.length,tip)});
+      marker.on("click",()=>openGroup(group,marker.getElement(),tip));
+      cluster.addLayer(marker);
+      markers.set(group.place.id,marker);
     }
-    if(key!==viewKey) {viewKey=key;labels.scrollTop=0;}
+    buildLabels();
+    if(!viewKey && !mobile.matches) fitRecommendations();
+    viewKey=key;
     const target=$("#event-map"); target.dataset.eventCount=items.length-missing.length; target.dataset.placeCount=groups.size;target.setAttribute("aria-busy","false");
     window.__isarMap=map;
-    buildLabels();
     return {mapped:items.length-missing.length,places:groups.size,missing};
   };
   // The shared occasion handler resets filters and selects all matches first.

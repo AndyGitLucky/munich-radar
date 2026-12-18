@@ -27,6 +27,14 @@ def test_public_package_preserves_delivered_bytes(tmp_path):
     assert (destination/'releases/approved/tiles/0/0/0.png').read_bytes()==b'native pixels'
 
 
+@pytest.mark.parametrize('name',['releases/original/manifest.json','reports/comparison.html','baseline/tile.png'])
+def test_public_package_omits_comparison_files(tmp_path,name):
+    root,archive=package(tmp_path,name=name)
+    destination=tmp_path/'public'
+    install_bundle(root,destination,archive)
+    assert not (destination/name).exists()
+
+
 def test_public_package_detects_wrong_native_asset(tmp_path):
     root,archive=package(tmp_path,expected='0'*64)
     with pytest.raises(ValueError,match='file checksum mismatch'):

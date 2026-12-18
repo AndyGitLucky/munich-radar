@@ -28,8 +28,8 @@ uv pip install --python .venv/Scripts/python.exe --cache-dir .cache/map-pipeline
 .\Start-Atlas.ps1
 ```
 
-Die Karte läuft lokal unter <http://127.0.0.1:8015/>. Unter **Info → Kartenansicht**
-stehen aktuelle Karte und unveränderte Originalkarte zur Verfügung. Bei belegtem
+Die Karte läuft lokal unter <http://127.0.0.1:8015/>. Für interne Vergleiche
+öffnet <http://127.0.0.1:8015/?map=baseline> die Originalkarte. Bei belegtem
 Port: `Start-Atlas.ps1 -Port 8016`. Playwright verwendet vorhandenes Chromium oder
 das installierte Chrome. Falls beides fehlt: `python -m playwright install chromium`.
 Für die vollständige Testsuite zusätzlich die Entwicklungsabhängigkeiten aus
@@ -210,7 +210,9 @@ enthaltene Datei erhalten eine SHA-256-Prüfsumme; `distribution.json` bindet de
 GitHub-Release-Asset außerhalb des Quellcodes.
 
 `python -m src.build --atlas` lädt und prüft dieses Paket und erzeugt eine statische
-Website für GitHub Pages. Mit `--atlas-archive PFAD` kann ein bereits vorhandenes
+Website für GitHub Pages. Nur die freigegebene Karte mit Wolkenrand wird aus
+dem Paket übernommen. Die Originalkarte und die Vergleichsdateien verbleiben
+im Archiv. Mit `--atlas-archive PFAD` kann ein bereits vorhandenes
 Paket verwendet werden. Die bestehenden Event-Dateien bleiben erhalten; die
 gemalte Ansicht wird nur für den öffentlichen Build ergänzt. Die bisherige App
 steht zusätzlich unter `original/` bereit. Relative Pfade funktionieren unter

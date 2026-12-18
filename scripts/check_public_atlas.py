@@ -70,10 +70,35 @@ def main():
         assert page.locator('h1 small').is_visible()
         assert page.locator('h1 small').inner_text()=='Veranstaltungen in München'
         assert page.locator('#prototype-info #event-preview').count()==1
+        assert page.locator('.prototype-warning').count()==0
+        assert page.locator('#prototype-info #data-notice').count()==1
         assert page.evaluate('__atlasState.id')=='painted','Public page silently fell back to another map'
         assert page.evaluate('__atlasConfig.tileBase')==f'releases/{expected["release"]}/tiles'
         assert page.evaluate('__atlasConfig.frame.version')=='clouds-02'
         assert page.evaluate('__isarSelection.recommendations.map(e=>e.id)')==recommendations
+        # One card per pick, including separate events sharing the same venue.
+        cards=page.locator('.prototype-label')
+        assert cards.evaluate_all('els=>els.map(el=>el.dataset.eventId)')==recommendations
+        if recommendations:
+            page.wait_for_selector('.prototype-label:visible')
+            assert page.locator('.prototype-label:visible').evaluate_all("""els=>{
+              const boxes=els.map(el=>el.getBoundingClientRect());
+              return boxes.every((a,i)=>boxes.slice(i+1).every(b=>
+                a.right<=b.left || b.right<=a.left || a.bottom<=b.top || b.bottom<=a.top));
+            }""")
+            first=page.locator('.prototype-label:visible').first
+            saved=first.locator('.atlas-save')
+            saved.click()
+            assert saved.get_attribute('aria-pressed')=='true'
+            assert not page.locator('#prototype-detail').is_visible()
+            first.locator('.atlas-open').click()
+            detail=page.locator('#prototype-detail [data-save-id]')
+            assert detail.get_attribute('data-save-id')==first.get_attribute('data-event-id')
+            assert detail.get_attribute('aria-pressed')=='true'
+            page.locator('#prototype-detail .sheet-close').click()
+            saved.click()
+            assert saved.get_attribute('aria-pressed')=='false'
+            page.screenshot(path=str(output/f'{args.browser}-cards.png'))
         # Use the same matcher as the site. Keep unreviewed names out of the catalogue.
         unknown=page.evaluate("""async () => {
           const events = await (await fetch('./data/events.json')).json();
@@ -95,10 +120,19 @@ def main():
             assert page.evaluate('__atlasMap.getZoom()===__atlasMap.getMinZoom()+2')
             assert not page.locator('.prototype-labels').is_visible()
             assert not page.locator('.prototype-wires').is_visible()
+            page.locator('.prototype-header-button').tap()
+            close=page.locator('#prototype-info .sheet-close')
+            assert close.is_visible()
+            assert close.evaluate("e=>getComputedStyle(e).outlineStyle==='none'")
+            page.keyboard.press('Tab')
+            assert page.evaluate("!document.body.classList.contains('pointer-input')")
+            page.keyboard.press('Escape')
+            page.wait_for_selector('#prototype-info',state='hidden')
             page.screenshot(path=str(output/f'{args.browser}-start-{width}.png'))
             count=page.evaluate('__isarSelection.candidates.length')
             if count:
                 page.locator('.atlas-all').tap()
+                assert page.locator('#prototype-detail .sheet-close').evaluate("e=>getComputedStyle(e).outlineStyle==='none'")
                 assert page.locator('.atlas-row').count()==count
                 page.locator('.atlas-row').first.tap()
                 page.clock.fast_forward(61000)
@@ -107,6 +141,7 @@ def main():
                 page.locator('.sheet-back').tap()
                 assert page.locator('.atlas-row').count()==count
                 page.locator('#prototype-detail .sheet-close').tap()
+                assert page.locator('.atlas-all').evaluate("e=>getComputedStyle(e).outlineStyle==='none'")
             page.get_by_role('button',name='München',exact=True).click();ready()
             assert page.evaluate('__atlasMap.getBounds().contains(L.latLngBounds(__atlasConfig.worldBounds))')
             assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
@@ -117,21 +152,20 @@ def main():
             assert page.locator('.atlas-row').count()==page.evaluate('__isarSelection.candidates.length')
             page.locator('#prototype-detail .sheet-close').tap()
         page.get_by_role('button',name='Info',exact=True).click()
-        page.locator('#atlas-package-select').select_option('baseline')
-        page.wait_for_function("__atlasState.id==='baseline'");ready()
-        page.locator('#atlas-package-select').select_option('painted')
-        page.wait_for_function("__atlasState.id==='painted'");ready()
-        page.goto(base+'atlas/reports/rework-2026-11-02/')
-        assert page.locator('h1').inner_text()=='München · rechteckige Karte mit gemaltem Wolkenrand'
-        assert not page.locator('body').evaluate("node=>/[A-Za-z]\\?[A-Za-z]|\\ufffd/.test(node.innerText)")
+        assert page.locator('#prototype-info').is_visible()
+        assert page.locator('#atlas-package-select, .atlas-comparison').count()==0
+        assert page.locator('#prototype-info .prototype-original').is_visible()
+        page.goto(base+'?map=baseline');ready()
+        assert page.evaluate('__atlasState.id')=='painted'
+        assert page.evaluate('__atlasConfig.frame.version')=='clouds-02'
         assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
         assert not errors,errors
         assert not missing,missing
         browser.close()
     save(output/f'{args.browser}-checks.json',{'status':'passed','url':args.url,'release':expected['release'],
          'projectSubpath':True,'originalEventViewAndRecommendations':True,'nativeTiles':True,
-         'mobileWidths':[390,320],'originalAndCurrentMaps':True,'reviewTextUtf8':True,'errors':errors,'missing':missing})
-    print(f'PASS ({args.browser}): public atlas, project subpath, mobile overview, native tiles, original view, recommendations, map switch and UTF-8 report.')
+         'mobileWidths':[390,320],'cloudMapOnly':True,'errors':errors,'missing':missing})
+    print(f'PASS ({args.browser}): public atlas, project subpath, mobile overview, native tiles, original view, recommendations, cloud map only.')
 
 
 if __name__=='__main__':main()

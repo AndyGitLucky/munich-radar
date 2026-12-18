@@ -41,10 +41,6 @@ class Handler(app.Handler):
             source=source.replace('  // ATLAS_PRESENTATION\n',(VIEWER/'presentation.js').read_text(encoding='utf-8'))
             source=source.replace('"Ausschnitt", "prototype-map-button"','"Innenstadt", "prototype-map-button"').replace('"Alle Orte", "prototype-map-button"','"München", "prototype-map-button"')
             source=source.replace('"Entwurf · Lage vereinfacht"','"München · illustriert · Lage vereinfacht"')
-            source=source.replace('wires.replaceChildren();\n    const mobile','wires.replaceChildren();\n    window.RadarAtlas.sync();\n    const mobile')
-            source=source.replace('const w=item.el.offsetWidth,h=item.el.offsetHeight;','item.el.hidden = Boolean(item.group.place) && (p.x < -20 || p.y < -20 || p.x > r.width+20 || p.y > r.height+20);\nconst w=item.el.offsetWidth,h=item.el.offsetHeight;')
-            source=source.replace('if (!group.place) continue;','if (!group.place || el.hidden) continue;')
-            source=source.replace('const p=map.latLngToContainerPoint(position(group.place));\n      const sx=','const p=map.latLngToContainerPoint(position(group.place));\n      if(p.x < 0 || p.y < 0 || p.x > r.width || p.y > r.height) continue;\n      const sx=')
             return self.send_bytes(source.encode(),'text/javascript; charset=utf-8')
         if path=='/atlas/places.json':return self.send_bytes((ROOT/'config/places.json').read_bytes(),'application/json')
         if path.startswith('/atlas/'):

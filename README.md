@@ -6,20 +6,25 @@ Eine kleine tägliche Auswahl aus Münchens offiziellen Veranstaltungskalendern.
 
 **Illustrierte Karte:** [Originalkarte, Pipeline und einzelne Kacheln austauschen](atlas/README.md).
 
-Die veröffentlichte Website öffnet den gemalten Atlas mit Wolkenrand. Auf dem
-Handy startet er zwei Zoomstufen näher. „München“ zeigt die gesamte Stadt.
-Unten öffnen „Tipps“ und „Alle … Termine“ die Empfehlungen oder die vollständige,
-chronologische Auswahl einschließlich Terminen ohne Kartenpunkt. Ein Ortsmarker
-öffnet einen Termin. „Alle …“ im Detail zeigt die weiteren Termine am selben Ort.
+Die Website zeigt den gemalten Atlas mit Wolkenrand. Am Desktop passt sich der
+Startausschnitt den Empfehlungen an. Bis zu fünf cremefarbene Terminkarten
+stehen am Rand. Linien verbinden sie mit ihren Orten. Ein Klick auf das Herz
+merkt den Termin, ein Klick auf den Titel öffnet die Details.
+
+Auf dem Handy startet die Karte zwei Zoomstufen über der Gesamtansicht.
+Ein Tipp auf einen Ortsmarker öffnet eine kompakte Karte mit „Merken“ und
+„Details“. Bei mehreren Terminen am selben Ort öffnet „Alle …“ die Ortsliste.
+„München“ zeigt die gesamte Stadt. Unten öffnen „Tipps“ und „Alle … Termine“
+die Empfehlungen oder die chronologische Auswahl einschließlich Terminen
+ohne Kartenpunkt. Beide Listen bleiben auch bei wenig Platz zugänglich.
 Ein Anlassbutton öffnet direkt die vollständige Tagesliste für diesen Anlass.
 
 Mit Erreichen der bekannten Endzeit entfällt ein Termin als Empfehlung.
 Ohne bekannte Dauer und bei reinen Datumsangaben bleibt er bis zum letzten
 Veranstaltungstag berücksichtigt. Die Merkliste und die vollständige Auswahl
 bleiben davon unabhängig. Die Browseransicht prüft die Zeit jede Minute und
-bei der Rückkehr zur Seite. Unter
-**Info → Kartenansicht** kannst du zur unveränderten Originalkarte wechseln;
-die bisherige [Listenansicht](https://andygitlucky.github.io/munich-radar/original/)
+bei der Rückkehr zur Seite. Die App zeigt ausschließlich die Karte mit Wolkenrand.
+Die [Listenansicht](https://andygitlucky.github.io/munich-radar/original/) unter **Info**
 bleibt verfügbar. Merkliste, Filter und Kalenderexporte bleiben auf derselben Adresse.
 Der öffentliche Build verwendet `python -m src.build --atlas` und das per SHA-256
 geprüfte Kartenpaket aus `atlas/distribution.json`. Die Veröffentlichung erzeugt

@@ -95,6 +95,9 @@ def install_bundle(root, destination, archive_path=None):
             path=PurePosixPath(name)
             if path.is_absolute() or '..' in path.parts or '\\' in name or ':' in name:
                 raise ValueError('Unsafe atlas archive path')
+            # The archive also holds the original artwork and internal review files.
+            if path.parts[:2]!=('releases',metadata['release']):
+                continue
             target=destination.joinpath(*path.parts)
             target.parent.mkdir(parents=True,exist_ok=True)
             with archive.open(name) as source,target.open('wb') as stream:
@@ -132,19 +135,17 @@ def export_site(root, destination, archive_path=None):
     text=text.replace('originalLink.href = "/original/"','originalLink.href = "./original/"')
     text=text.replace('$(".brand").href = "/"','$(".brand").href = "./"')
     text=text.replace('$(".skip-link").href = "/#selection"','$(".skip-link").href = "./#selection"')
-    text=text.replace('"/?map=painted"','"./?map=painted"').replace('"/?map=baseline"','"./?map=baseline"')
     text=text.replace('Illustrationsprototyp · Lage vereinfacht. Die Kiesel zeigen Orte, keine bestätigten Eingänge.','Illustrierte Karte · Lage vereinfacht. Die Markierungen zeigen Orte, keine bestätigten Eingänge.')
     text=text.replace('Lokaler Designprototyp. Diese Browseradresse hat ihre eigene Merkliste; die veröffentlichte App bleibt unverändert.','Deine Merkliste bleibt in diesem Browser gespeichert.')
     assets['presentation.js']=text
-    registry=f'maps/registry-{metadata["release"]}.json'
+    registry=f'maps/registry-current-{metadata["release"]}.json'
     text=assets['map-packages.js']
     needle='const assetURL=path=>`/atlas/${safePath(path)}`;'
     if text.count(needle)!=1:raise ValueError('Static atlas URL adapter needs updating')
     text=text.replace(needle,'const assetURL=path=>new URL(`atlas/${safePath(path)}`,document.baseURI).href;')
     assets['map-packages.js']=text.replace('json("maps/registry.json")',f'json("{registry}")')
     for name,text in assets.items():(destination/'atlas'/name).write_text(text,encoding='utf-8')
-    maps={'default':'painted','maps':[{'id':'painted','title':'München · aktuelle Karte','manifest':f'releases/{metadata["release"]}/manifest.json'},
-                                     {'id':'baseline','title':'München · Originalkarte','manifest':f'releases/{metadata["baseline"]}/manifest.json'}]}
+    maps={'default':'painted','maps':[{'id':'painted','title':'München','manifest':f'releases/{metadata["release"]}/manifest.json'}]}
     save(destination/'atlas'/registry,maps)
     save(destination/'atlas/deployment.json',metadata)
     def version(match):

@@ -1,6 +1,12 @@
 "use strict";
 (() => {
   const $ = (selector) => document.querySelector(selector);
+  // WebKit can mark dialog autofocus and restored focus as keyboard-visible
+  // even when a pointer opened the panel. Keep focus in place for navigation.
+  document.addEventListener("pointerdown", () => document.body.classList.add("pointer-input"), true);
+  document.addEventListener("keydown", event => {
+    if (!event.metaKey && !event.altKey && !event.ctrlKey) document.body.classList.remove("pointer-input");
+  }, true);
   const labels = {festival:"Festival",street_festival:"Straßenfest",museum:"Museum & Kultur",exhibition:"Ausstellung",science:"Wissenschaft",technology:"Technik",family:"Familie",children:"Kinder",market:"Markt",flea_market:"Flohmarkt",culture:"Kultur",concert:"Musik & Konzert",theatre:"Theater",food:"Essen & Trinken",seasonal:"Saisonales",outdoor:"Draußen",city_event:"Stadtleben",public_event:"Öffentliches Programm",other:"Entdecken"};
   const titles = {today:"Heute auf dem Radar",tomorrow:"Das bringt der morgige Tag",weekend:"Dein Wochenende in München",upcoming:"Freu dich auf München",new:"Frisch im Radar",saved:"Meine Termine"};
   const zone = "Europe/Berlin";
@@ -120,14 +126,20 @@
     if (view === "saved" && !events.some(e => e.id === event.id)) article.append(element("p","stale-label","Nicht im aktuellen Datenstand. Gespeicherter Termin – Angaben bitte beim Veranstalter prüfen."));
     return article;
   }
+  let noticeTimer;
   function announce(message) {
-    $("#personal-status").textContent = personal.issue() || message;
+    const status = $("#personal-status");
+    clearTimeout(noticeTimer);
+    status.textContent = personal.issue() || message;
+    if (display === "map" && !personal.issue()) {
+      noticeTimer = setTimeout(() => { status.textContent = ""; }, 4500);
+    }
   }
   function updateSavedButtons() {
     $("#saved-count").textContent = personal.all().length;
     document.querySelectorAll("[data-save-id]").forEach(button => {
       const marked = personal.has(button.dataset.saveId);
-      button.textContent = marked ? "✓ Gemerkt" : "+ Merken";
+      if (!button.classList.contains("atlas-save")) button.textContent = marked ? "✓ Gemerkt" : "+ Merken";
       button.setAttribute("aria-pressed",String(marked));
     });
   }
@@ -144,8 +156,7 @@
       announce("Kalenderdatei erstellt. Beim Öffnen in deinen Kalender übernehmen; Änderungen werden nicht automatisch aktualisiert.");
     }
   }
-  function actions(event) {
-    const container = element("div","event-actions");
+  function saveButton(event) {
     const save = element("button","action-button"); save.type = "button"; save.dataset.saveId = event.id;
     save.textContent = personal.has(event.id) ? "✓ Gemerkt" : "+ Merken";
     save.setAttribute("aria-pressed",String(personal.has(event.id)));
@@ -155,6 +166,11 @@
       announce(marked ? "In deiner Merkliste gespeichert – nur in diesem Browser." : "Aus deiner Merkliste entfernt. Bereits importierte Kalendereinträge bleiben erhalten.");
       if (view === "saved" || $("#map-saved-only").checked) {mapRenderKey = ""; render();}
     });
+    return save;
+  }
+  function actions(event) {
+    const container = element("div","event-actions");
+    const save = saveButton(event);
     const calendar = element("button","action-button","In Kalender übernehmen"); calendar.type = "button";
     calendar.dataset.calendarId = event.id;
     calendar.setAttribute("aria-label",`In Kalender übernehmen: ${event.title}`);
@@ -291,6 +307,7 @@
       window.dispatchEvent(new CustomEvent("radar:selection", {detail:{
         candidates, recommendations, chosen, view, filter, topic, today,
         savedOnly:$("#map-saved-only").checked, heading:$("#selection-title").textContent,
+        createSave:saveButton, category:event=>labels[event.category] || "Entdecken",
         createCard:(event,index=0)=>card(event,index,today,false),
         when:event=>dateText(event,today), ended:event=>ended(event,now,today)
       }}));
