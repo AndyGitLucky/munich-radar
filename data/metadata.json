@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T19:45:44+01:00",
+  "last_updated": "2026-12-18T23:43:47+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
@@ -152,9 +152,9 @@
     "today": [
       "cee8ca092aada06e07ed",
       "1b778975d6ecfb10f861",
-      "46087ec9fe586d287459",
-      "adf3af3302c8b04f9595",
-      "d39ed1ba4a8490e67f7e"
+      "115b6debc2ac408229f0",
+      "4ae11d0f42375cd09f1f",
+      "42e1510dfaa1bc279a37"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -181,8 +181,8 @@
       "1b778975d6ecfb10f861",
       "4ae11d0f42375cd09f1f",
       "d53fd6cde01805ce40a4",
-      "46087ec9fe586d287459",
-      "adf3af3302c8b04f9595"
+      "115b6debc2ac408229f0",
+      "8da7d22a515b670675c2"
     ]
   },
   "heads_up": [
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "ae5a323671c7817bfb46bebcb9d94fd7fbbba837a07ceb955b8512a5ecd53d19"
+  "data_hash": "bac7717acdd5a4d13e570e0a081b5de402ffabdbb63401cf45c3fc642531e7ab"
 }
