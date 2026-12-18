@@ -69,6 +69,7 @@
       infoBody.prepend(comparison);
       const artwork=button("Karte pur","prototype-map-button",()=>{
         const clean=stage.classList.toggle("atlas-artwork-only");
+        if(clean && details.open) details.close();
         artwork.textContent=clean?"Termine zeigen":"Karte pur";artwork.setAttribute("aria-pressed",String(clean));
       });
       artwork.setAttribute("aria-pressed","false");mapTools.append(artwork);

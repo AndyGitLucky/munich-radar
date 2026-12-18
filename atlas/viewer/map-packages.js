@@ -120,7 +120,10 @@ window.RadarAtlas=(()=>{
     if(previousCamera){
       const [x,y]=pixel(previousCamera.point),z=Math.max(map.getMinZoom(),Math.min(config.closestZoom,previousCamera.zoom+Math.log2(previousCamera.scale/config.scale)));
       map.setView([-y,x],z,{animate:false});
-    }else if(config.initialView==="overview")overview();else home();
+    }else if(config.initialView==="overview"){
+      overview();
+      if(matchMedia("(max-width:700px)").matches) map.zoomIn(2,{animate:false});
+    }else home();
     sync();
   }
   async function switchMap(id){

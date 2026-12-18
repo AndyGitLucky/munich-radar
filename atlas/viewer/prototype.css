@@ -97,10 +97,9 @@ body > .shell { max-width:none; width:100%; height:100dvh; padding:0; display:fl
   .view-nav {grid-column:1 / -1;grid-row:2;justify-content:flex-start;gap:4px;}.view-button {font-size:14px;padding:7px 11px;}
   .prototype-filterbar {padding:4px 10px 8px;gap:6px;flex-wrap:wrap;}.topic-filters {flex:1 1 calc(100% - 74px);max-width:calc(100% - 65px);}.topic-button {font-size:13px;padding:8px 14px;min-height:40px;}.prototype-filter-button {font-size:13px;min-height:40px;padding:7px 12px;flex-shrink:0;}
   #occasion-buttons {order:4;}.occasion-button {font-size:11px;min-height:30px;padding:5px 9px;}.prototype-tally {order:5;font-size:11px;margin-left:auto;}
-  .prototype-labels {inset:auto auto 35px 10px;display:flex;flex-direction:column;gap:8px;width:min(53vw,230px);max-height:49%;overflow-y:auto;overscroll-behavior:contain;padding:4px 4px 4px 0;pointer-events:auto;scrollbar-width:thin;}
-  .prototype-label {position:relative;flex-shrink:0;left:auto;top:auto;width:100%;padding:9px 10px;gap:6px;min-height:70px;}.prototype-label strong {font-size:16px;}.prototype-label small {font-size:12px;}.prototype-label .prototype-label-meta {font-size:11px;}.prototype-label-dot {font-size:15px;}
+  .prototype-labels,.prototype-wires,.prototype-tally,.prototype-missing {display:none;}
   .prototype-map-tools {top:10px;right:10px;gap:5px;}.prototype-map-button {font-size:12px;padding:7px 9px;min-height:40px;}.leaflet-top.leaflet-left {right:10px;top:57px;}
-  .prototype-missing {font-size:11px;padding:7px;right:10px;bottom:34px;min-height:38px;}.prototype-warning {font-size:11px;padding:7px;right:10px;bottom:78px;min-height:38px;}
+  .prototype-warning {font-size:11px;padding:7px;right:10px;bottom:84px;min-height:38px;}
   .prototype-detail {top:auto;right:8px;left:8px;bottom:8px;width:auto;max-height:63dvh;border-radius:15px 15px 7px 7px;}.sheet-head {padding:9px 12px;}.sheet-head h2 {font-size:16px;}.sheet-body {padding:12px;}
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important;} }

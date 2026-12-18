@@ -6,7 +6,18 @@ Eine kleine tägliche Auswahl aus Münchens offiziellen Veranstaltungskalendern.
 
 **Illustrierte Karte:** [Originalkarte, Pipeline und einzelne Kacheln austauschen](atlas/README.md).
 
-Die veröffentlichte Website öffnet den gemalten Atlas mit Wolkenrand. Unter
+Die veröffentlichte Website öffnet den gemalten Atlas mit Wolkenrand. Auf dem
+Handy startet er zwei Zoomstufen näher. „München“ zeigt die gesamte Stadt.
+Unten öffnen „Tipps“ und „Alle … Termine“ die Empfehlungen oder die vollständige,
+chronologische Auswahl einschließlich Terminen ohne Kartenpunkt. Ein Ortsmarker
+öffnet einen Termin. „Alle …“ im Detail zeigt die weiteren Termine am selben Ort.
+Ein Anlassbutton öffnet direkt die vollständige Tagesliste für diesen Anlass.
+
+Mit Erreichen der bekannten Endzeit entfällt ein Termin als Empfehlung.
+Ohne bekannte Dauer und bei reinen Datumsangaben bleibt er bis zum letzten
+Veranstaltungstag berücksichtigt. Die Merkliste und die vollständige Auswahl
+bleiben davon unabhängig. Die Browseransicht prüft die Zeit jede Minute und
+bei der Rückkehr zur Seite. Unter
 **Info → Kartenansicht** kannst du zur unveränderten Originalkarte wechseln;
 die bisherige [Listenansicht](https://andygitlucky.github.io/munich-radar/original/)
 bleibt verfügbar. Merkliste, Filter und Kalenderexporte bleiben auf derselben Adresse.

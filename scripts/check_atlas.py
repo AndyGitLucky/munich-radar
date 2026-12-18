@@ -20,7 +20,7 @@ def main():
     parser.add_argument("--browser",choices=["webkit","chromium"],default="webkit")
     parser.add_argument("--variant",choices=["painted","baseline"],default="painted")
     args=parser.parse_args()
-    output_dir=ROOT/"atlas/reports/browser"
+    output_dir=ROOT/".scratch/atlas-browser"
     output_dir.mkdir(parents=True,exist_ok=True)
     server=Server(("127.0.0.1",0),Handler)
     threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -148,9 +148,16 @@ def main():
             page.goto(viewer);page.wait_for_selector("#event-map[aria-busy=false]")
             assert page.locator("#event-map").get_attribute("data-event-count")=="4"
             assert page.locator("#event-map").get_attribute("data-place-count")=="3"
-            label=page.locator(".prototype-label[data-place=museum]")
-            label.tap();expect(page.locator("#prototype-detail")).to_be_visible()
-            assert page.locator("#prototype-detail .event-card").count()==2
+            expect(page.locator(".prototype-labels")).not_to_be_visible()
+            page.evaluate("__atlasMap.setView(RadarAtlas.position({id:'museum',lat:48.1300409,lon:11.582909}),0,{animate:false})")
+            page.locator(".isar-pebble[title^='Deutsches Museum']").tap()
+            expect(page.locator("#prototype-detail")).to_be_visible()
+            expect(page.locator("#prototype-detail .event-card")).to_have_count(1)
+            page.locator(".sheet-back").tap()
+            expect(page.locator(".atlas-row")).to_have_count(2)
+            page.locator(".atlas-row").first.tap()
+            page.clock.fast_forward(61000)
+            expect(page.locator("#prototype-detail")).to_be_visible()
             save=page.locator("#prototype-detail [data-save-id]").first
             save.tap();expect(save).to_have_attribute("aria-pressed","true")
             with page.expect_download() as download:
@@ -164,13 +171,17 @@ def main():
             assert download.value.suggested_filename.endswith(".ics")
             screenshot("detail")
             page.locator("#prototype-detail .sheet-close").tap()
-            page.locator(".prototype-label[data-place=missing]").tap()
+            page.locator(".atlas-all").tap()
+            expect(page.locator(".atlas-row")).to_have_count(5)
+            page.locator(".atlas-row").filter(has_text="Ort noch unbekannt").tap()
             expect(page.locator("#prototype-detail [data-gpx-id]")).to_be_disabled()
             page.locator("#prototype-detail .sheet-close").tap()
             screenshot("fixture")
             page.reload();page.wait_for_selector("#event-map[aria-busy=false]")
             expect(page.locator("#saved-count")).to_have_text("1")
             # Shared illustration anchors move with the map, independently of text.
+            page.set_viewport_size({"width":1200,"height":844})
+            page.wait_for_function("__atlasMap.getSize().x===1200")
             page.evaluate("__atlasMap.setZoom(0,{animate:false}); __atlasMap.panTo(RadarAtlas.position({id:'museum',lat:48.1300409,lon:11.582909}),{animate:false})")
             page.wait_for_timeout(60)
             wire=page.locator(".prototype-wire").first.get_attribute("d")

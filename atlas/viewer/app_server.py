@@ -29,12 +29,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_bytes(html.encode(), "text/html; charset=utf-8")
         asset = None
         if path == "/prototype/app.js":
-            source = (ROOT / "web/app.js").read_text(encoding="utf-8")
-            needle = '    const container = $("#events"); container.replaceChildren(); container.setAttribute("aria-busy","false");'
-            if source.count(needle) != 1:
-                return self.send_error(500, "Prototype presentation bridge needs updating")
-            bridge = '    window.dispatchEvent(new CustomEvent("radar:selection", {detail:{candidates,recommendations,chosen,view,filter,topic,createCard:event=>card(event,0,today)}}));\n'
-            return self.send_bytes(source.replace(needle, bridge + needle).encode(), "text/javascript; charset=utf-8")
+            return self.send_bytes((ROOT / "web/app.js").read_bytes(), "text/javascript; charset=utf-8")
         if path.startswith("/app/") and path[5:] in WEB_FILES:
             asset = ROOT / "web" / path[5:]
         elif path in ("/app/data/events.json", "/app/data/metadata.json"):

@@ -43,7 +43,6 @@ class Handler(app.Handler):
             source=source.replace('"Entwurf · Lage vereinfacht"','"München · illustriert · Lage vereinfacht"')
             source=source.replace('wires.replaceChildren();\n    const mobile','wires.replaceChildren();\n    window.RadarAtlas.sync();\n    const mobile')
             source=source.replace('const w=item.el.offsetWidth,h=item.el.offsetHeight;','item.el.hidden = Boolean(item.group.place) && (p.x < -20 || p.y < -20 || p.x > r.width+20 || p.y > r.height+20);\nconst w=item.el.offsetWidth,h=item.el.offsetHeight;')
-            source=source.replace('} else for (const {el} of labelItems) {el.style.removeProperty("left");el.style.removeProperty("top");}','} else for (const {el} of labelItems) {el.hidden=false;el.style.removeProperty("left");el.style.removeProperty("top");}')
             source=source.replace('if (!group.place) continue;','if (!group.place || el.hidden) continue;')
             source=source.replace('const p=map.latLngToContainerPoint(position(group.place));\n      const sx=','const p=map.latLngToContainerPoint(position(group.place));\n      if(p.x < 0 || p.y < 0 || p.x > r.width || p.y > r.height) continue;\n      const sx=')
             return self.send_bytes(source.encode(),'text/javascript; charset=utf-8')

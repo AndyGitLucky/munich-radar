@@ -2,18 +2,22 @@
 window.RadarMap = (() => {
   let loading, map, clusters, tileLayer, activePopup, previousKey = "", renderVersion = 0;
   const key = value => String(value || "").normalize("NFKC").toLocaleLowerCase("de").replace(/\s+/g," ").trim();
-  let places = [];
+  const exact = new Map();
+  let prefixes = [], suffixes = [];
   function setPlaces(data) {
-    places = (Array.isArray(data.places) ? data.places : []).filter(p => typeof p.name === "string"
+    const places = (Array.isArray(data.places) ? data.places : []).filter(p => typeof p.name === "string"
       && Number.isFinite(p.lat) && Number.isFinite(p.lon) && p.lat > 47 && p.lat < 49.5 && p.lon > 10 && p.lon < 13
       && Array.isArray(p.aliases));
+    exact.clear();
+    for (const p of places) for (const alias of p.aliases) exact.set(key(alias),p);
+    prefixes = places.flatMap(p => (p.prefixes || []).map(s => [key(s),p]));
+    suffixes = places.flatMap(p => (p.suffixes || []).map(s => [key(s),p]));
   }
   function locate(event) {
     const name = key(event.location_name);
     if (!name) return null;
-    return places.find(p => p.aliases.some(alias => key(alias) === name))
-      || places.find(p => (p.prefixes || []).some(prefix => name.startsWith(key(prefix))))
-      || places.find(p => (p.suffixes || []).some(suffix => name.endsWith(key(suffix)))) || null;
+    return exact.get(name) || prefixes.find(([prefix]) => name.startsWith(prefix))?.[1]
+      || suffixes.find(([suffix]) => name.endsWith(suffix))?.[1] || null;
   }
   function directions(event) {
     const name = String(event.location_name || "").trim();

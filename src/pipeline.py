@@ -131,7 +131,7 @@ def run(root: Path, *, now: datetime | None = None, client=None, registry=None) 
     contextual = context_ids(events, occasions)
     for view in ("today", "tomorrow", "weekend", "upcoming", "new"):
         matching = [e for e in events if view in classify(e, now, relevance["selection"]["new_hours"], horizon)]
-        view_ids[view] = [e.id for e in select(matching, relevance["selection"], context=contextual)]
+        view_ids[view] = [e.id for e in select(matching, relevance["selection"], context=contextual, now=now)]
     payload = [e.to_dict() for e in events]
     metadata = {"schema_version": 1, "last_updated": stamp, "timezone": "Europe/Berlin",
         "sources_checked": len(sources), "sources_successful": successes,

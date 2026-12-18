@@ -285,7 +285,8 @@
       "id": "muffat",
       "name": "Muffatwerk - Muffathalle",
       "aliases": [
-        "Muffatwerk - Muffathalle"
+        "Muffatwerk - Muffathalle",
+        "Muffatwerk"
       ],
       "lat": 48.1330499,
       "lon": 11.5894533,
@@ -297,7 +298,8 @@
       "id": "residenz",
       "name": "Residenz München",
       "aliases": [
-        "Residenz München"
+        "Residenz München",
+        "Hofkapelle der Residenz"
       ],
       "lat": 48.140809,
       "lon": 11.5775546,
@@ -520,6 +522,1154 @@
       "approximate": false,
       "source_url": "https://www.openstreetmap.org/node/238059668",
       "checked_at": "2026-09-25"
+    },
+    {
+      "id": "osm-node-1032440043",
+      "name": "Wochenmarkt Sendling",
+      "aliases": [
+        "J.-P.-Richter-Str. 7-9, 19-21",
+        "Wochenmarkt Sendling"
+      ],
+      "lat": 48.111543,
+      "lon": 11.5244999,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/1032440043",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-30441557",
+      "name": "Wochenmarkt Bogenhausen",
+      "aliases": [
+        "Rosenkavalierplatz",
+        "Wochenmarkt Bogenhausen"
+      ],
+      "lat": 48.1515826,
+      "lon": 11.6199792,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/30441557",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-301219550",
+      "name": "Münchner Stadtbibliothek Ramersdorf",
+      "aliases": [
+        "Stadtbibliothek Ramersdorf",
+        "Münchner Stadtbibliothek Ramersdorf"
+      ],
+      "lat": 48.1176662,
+      "lon": 11.6146721,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/301219550",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-307729970",
+      "name": "Deutsches Theatermuseum",
+      "aliases": [
+        "Deutsches Theatermuseum"
+      ],
+      "lat": 48.1436723,
+      "lon": 11.5805408,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/307729970",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-344494568",
+      "name": "Valentin-Karlstadt-Musäum",
+      "aliases": [
+        "Valentin Karlstadt Musäum",
+        "Valentin-Karlstadt-Musäum"
+      ],
+      "lat": 48.1349538,
+      "lon": 11.5816508,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/344494568",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-358492740",
+      "name": "Der Pschorr",
+      "aliases": [
+        "Der Pschorr"
+      ],
+      "lat": 48.1347514,
+      "lon": 11.5751968,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/358492740",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-403756366",
+      "name": "Lustspielhaus",
+      "aliases": [
+        "Lustspielhaus"
+      ],
+      "lat": 48.1618416,
+      "lon": 11.5896978,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/403756366",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-410141504",
+      "name": "Wirtshaus im Schlachthof",
+      "aliases": [
+        "Schlachthof",
+        "Wirtshaus im Schlachthof"
+      ],
+      "lat": 48.1234708,
+      "lon": 11.5572902,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/410141504",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-559536142",
+      "name": "Augustiner Stammhaus",
+      "aliases": [
+        "Augustiner Stammhaus"
+      ],
+      "lat": 48.1384052,
+      "lon": 11.5688037,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/559536142",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-567540847",
+      "name": "Substanz",
+      "aliases": [
+        "Substanz"
+      ],
+      "lat": 48.1247396,
+      "lon": 11.5506748,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/567540847",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-671896561",
+      "name": "Münchner Stadtbibliothek Hadern",
+      "aliases": [
+        "Stadtbibliothek Hadern",
+        "Münchner Stadtbibliothek Hadern"
+      ],
+      "lat": 48.1185988,
+      "lon": 11.490761,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/671896561",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-705170789",
+      "name": "Wochenmarkt Giesing",
+      "aliases": [
+        "Giesinger Bahnhofsplatz",
+        "Wochenmarkt Giesing"
+      ],
+      "lat": 48.1102196,
+      "lon": 11.5959453,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/705170789",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-1244813775",
+      "name": "Alte Kongresshalle",
+      "aliases": [
+        "Alte Kongresshalle"
+      ],
+      "lat": 48.1321404,
+      "lon": 11.5445673,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/1244813775",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-2381564142",
+      "name": "Wochenmarkt Trudering",
+      "aliases": [
+        "Friedenspromenade 75-85",
+        "Wochenmarkt Trudering"
+      ],
+      "lat": 48.1125402,
+      "lon": 11.6761494,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/2381564142",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-2497837304",
+      "name": "Museum für Abgüsse klassischer Bildwerke",
+      "aliases": [
+        "Museum für Abgüsse",
+        "Museum für Abgüsse klassischer Bildwerke"
+      ],
+      "lat": 48.1446864,
+      "lon": 11.5667305,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/2497837304",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-2644346181",
+      "name": "Wochenmarkt Solln",
+      "aliases": [
+        "Fellerer Platz",
+        "Wochenmarkt Solln"
+      ],
+      "lat": 48.0769286,
+      "lon": 11.5176132,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/2644346181",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-3252640795",
+      "name": "Galli Theater",
+      "aliases": [
+        "Galli Theater in der Amalienpassage",
+        "Galli Theater"
+      ],
+      "lat": 48.1517115,
+      "lon": 11.5775752,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/3252640795",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-3316985672",
+      "name": "Münchner Stadtbibliothek Westend",
+      "aliases": [
+        "Stadtbibliothek Westend",
+        "Münchner Stadtbibliothek Westend"
+      ],
+      "lat": 48.1364498,
+      "lon": 11.5448796,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/3316985672",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-3929291656",
+      "name": "Wochenmarkt Haidhausen",
+      "aliases": [
+        "Weißenburger Platz (außerhalb des Rondells) u. Weißenburgerstr.",
+        "Wochenmarkt Haidhausen"
+      ],
+      "lat": 48.128593,
+      "lon": 11.594543,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/3929291656",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-3963783389",
+      "name": "Wochenmarkt Messestadt Riem",
+      "aliases": [
+        "Edinburghplatz",
+        "Wochenmarkt Messestadt Riem"
+      ],
+      "lat": 48.1328261,
+      "lon": 11.6916672,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/3963783389",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-4227861689",
+      "name": "Wochenmarkt Hadern",
+      "aliases": [
+        "Guardinistr. 90-120",
+        "Wochenmarkt Hadern"
+      ],
+      "lat": 48.1184351,
+      "lon": 11.4905258,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/4227861689",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-4427242389",
+      "name": "Café Gans am Wasser",
+      "aliases": [
+        "Gans am Wasser",
+        "Café Gans am Wasser"
+      ],
+      "lat": 48.1249334,
+      "lon": 11.5305206,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/4427242389",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-5223300524",
+      "name": "Staatliches Museum Ägyptischer Kunst",
+      "aliases": [
+        "Museum Ägyptischer Kunst",
+        "Staatliches Museum Ägyptischer Kunst"
+      ],
+      "lat": 48.1469883,
+      "lon": 11.5682823,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/5223300524",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-5275673373",
+      "name": "Wochenmarkt in Aubing-Ost",
+      "aliases": [
+        "Konstanze-Vernon-Straße",
+        "Wochenmarkt in Aubing-Ost"
+      ],
+      "lat": 48.1563916,
+      "lon": 11.4264747,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/5275673373",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-5418220511",
+      "name": "Alter Hof",
+      "aliases": [
+        "Alter Hof"
+      ],
+      "lat": 48.1382036,
+      "lon": 11.5780147,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/5418220511",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-5951675866",
+      "name": "MUCA",
+      "aliases": [
+        "Museum of Urban and Contemporary Art (MUCA)",
+        "MUCA"
+      ],
+      "lat": 48.1367011,
+      "lon": 11.570045,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/5951675866",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-6569156486",
+      "name": "Ampere im Muffatwerk",
+      "aliases": [
+        "Ampere im Muffatwerk"
+      ],
+      "lat": 48.1328909,
+      "lon": 11.5894872,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/6569156486",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-6784990259",
+      "name": "Wochenmarkt Lerchenauer See",
+      "aliases": [
+        "Lassalestr. 111",
+        "Wochenmarkt Lerchenauer See"
+      ],
+      "lat": 48.1971245,
+      "lon": 11.5355869,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/6784990259",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-7775849853",
+      "name": "Hochschule für Musik und Theater München",
+      "aliases": [
+        "Hochschule für Musik und Theater",
+        "Hochschule für Musik und Theater München"
+      ],
+      "lat": 48.1460982,
+      "lon": 11.5674452,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/7775849853",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-9026139016",
+      "name": "KUNSTHALLE MÜNCHEN",
+      "aliases": [
+        "Kunsthalle München"
+      ],
+      "lat": 48.1402273,
+      "lon": 11.576012,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/9026139016",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-9094754869",
+      "name": "Wochenmarkt in Fürstenried West",
+      "aliases": [
+        "Graubündner Str./Schweizer Pl.",
+        "Wochenmarkt in Fürstenried West"
+      ],
+      "lat": 48.0891481,
+      "lon": 11.480077,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/9094754869",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-10116718098",
+      "name": "Wochenmarkt Hans-Mielich-Platz",
+      "aliases": [
+        "Hans-Mielich-Pl.",
+        "Wochenmarkt Hans-Mielich-Platz"
+      ],
+      "lat": 48.1165609,
+      "lon": 11.5708163,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/10116718098",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-10838049851",
+      "name": "Pfanzeltplatz",
+      "aliases": [
+        "Pfanzeltplatz"
+      ],
+      "lat": 48.1000503,
+      "lon": 11.6306901,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/10838049851",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-10914250437",
+      "name": "Wochenmarkt Neuperlach",
+      "aliases": [
+        "WOM Perlach Plaza",
+        "Wochenmarkt Neuperlach"
+      ],
+      "lat": 48.1001049,
+      "lon": 11.6466736,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/10914250437",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-11933309402",
+      "name": "Münchner Stadtmuseum",
+      "aliases": [
+        "Münchner Stadtmuseum"
+      ],
+      "lat": 48.1351078,
+      "lon": 11.5730339,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/11933309402",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-12329320825",
+      "name": "Harras",
+      "aliases": [
+        "Am Harras",
+        "Harras"
+      ],
+      "lat": 48.1170397,
+      "lon": 11.5396019,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/12329320825",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-12947328833",
+      "name": "Wochenmarkt Moosach",
+      "aliases": [
+        "Bunzlauer Platz (Vorplatz vor der Moosacher Meile)",
+        "Wochenmarkt Moosach"
+      ],
+      "lat": 48.1792184,
+      "lon": 11.5063086,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/12947328833",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-13103603167",
+      "name": "Forum Münchner Freiheit",
+      "aliases": [
+        "Münchner Freiheit",
+        "Forum Münchner Freiheit"
+      ],
+      "lat": 48.1628785,
+      "lon": 11.5870169,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/13103603167",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-13363392148",
+      "name": "Kaiserhof",
+      "aliases": [
+        "Kaiserhof der Residenz",
+        "Kaiserhof"
+      ],
+      "lat": 48.1415436,
+      "lon": 11.5784726,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/13363392148",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-16723611",
+      "name": "Botanischer Garten München-Nymphenburg",
+      "aliases": [
+        "Botanischer Garten",
+        "Botanischer Garten München-Nymphenburg"
+      ],
+      "lat": 48.1631346,
+      "lon": 11.4995065,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/16723611",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-18961351",
+      "name": "Chinesischer Turm",
+      "aliases": [
+        "Chinesischer Turm"
+      ],
+      "lat": 48.1525605,
+      "lon": 11.5920976,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/18961351",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-24164434",
+      "name": "Jüdisches Museum",
+      "aliases": [
+        "Jüdisches Museum München",
+        "Jüdisches Museum"
+      ],
+      "lat": 48.1343262,
+      "lon": 11.5723045,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/24164434",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-25695553",
+      "name": "Museum Fünf Kontinente",
+      "aliases": [
+        "Museum Fünf Kontinente"
+      ],
+      "lat": 48.1375204,
+      "lon": 11.5855591,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/25695553",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-31358710",
+      "name": "Erlöserkirche",
+      "aliases": [
+        "Evang.-Luth. Erlöserkirche",
+        "Erlöserkirche"
+      ],
+      "lat": 48.1647353,
+      "lon": 11.587831,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/31358710",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-34102628",
+      "name": "Amerikahaus",
+      "aliases": [
+        "Amerikahaus"
+      ],
+      "lat": 48.1443567,
+      "lon": 11.5679012,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/34102628",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-34835333",
+      "name": "Christuskirche",
+      "aliases": [
+        "Christuskirche"
+      ],
+      "lat": 48.160048,
+      "lon": 11.5344803,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/34835333",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-36948434",
+      "name": "TamS - Theater am Sozialamt",
+      "aliases": [
+        "TamS",
+        "TamS - Theater am Sozialamt"
+      ],
+      "lat": 48.1622186,
+      "lon": 11.5904927,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/36948434",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-37681986",
+      "name": "Münchner Marionettentheater",
+      "aliases": [
+        "Münchner Marionettentheater"
+      ],
+      "lat": 48.1320295,
+      "lon": 11.5701919,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/37681986",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-37865797",
+      "name": "Praterinsel",
+      "aliases": [
+        "Praterinsel"
+      ],
+      "lat": 48.1364717,
+      "lon": 11.5905704,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/37865797",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-38125168",
+      "name": "Backstage",
+      "aliases": [
+        "Backstage"
+      ],
+      "lat": 48.1448646,
+      "lon": 11.5219512,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/38125168",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-69106615",
+      "name": "Moosacher St.-Martins-Platz",
+      "aliases": [
+        "Moosacher St.-Martins-Platz"
+      ],
+      "lat": 48.1814795,
+      "lon": 11.5170754,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/69106615",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-85213217",
+      "name": "Villa Stuck",
+      "aliases": [
+        "Villa Stuck"
+      ],
+      "lat": 48.1404784,
+      "lon": 11.5995237,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/85213217",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-116642230",
+      "name": "Deutsches Theater München",
+      "aliases": [
+        "Deutsches Theater",
+        "Silbersaal im Deutschen Theater",
+        "Deutsches Theater München"
+      ],
+      "lat": 48.1368821,
+      "lon": 11.5620324,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/116642230",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-120079050",
+      "name": "Sudetendeutsches Museum",
+      "aliases": [
+        "Sudetendeutsches Museum"
+      ],
+      "lat": 48.1302229,
+      "lon": 11.5888227,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/120079050",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-169986919",
+      "name": "TonHalle",
+      "aliases": [
+        "Tonhalle"
+      ],
+      "lat": 48.1239134,
+      "lon": 11.6069127,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/169986919",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-222995863",
+      "name": "Zenith Kulturhalle",
+      "aliases": [
+        "Zenith",
+        "Zenith Kulturhalle"
+      ],
+      "lat": 48.1946864,
+      "lon": 11.6078535,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/222995863",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-240014249",
+      "name": "Viktualienmarkt",
+      "aliases": [
+        "Viktualienmarkt in München",
+        "Viktualienmarkt"
+      ],
+      "lat": 48.1355035,
+      "lon": 11.5761782,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/240014249",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-280336045",
+      "name": "NS-Dokumentationszentrum",
+      "aliases": [
+        "NS-Dokumentationszentrum München",
+        "NS-Dokumentationszentrum"
+      ],
+      "lat": 48.1453493,
+      "lon": 11.5677025,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/280336045",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-284814545",
+      "name": "SAP Garden",
+      "aliases": [
+        "SAP Garden"
+      ],
+      "lat": 48.1698926,
+      "lon": 11.5409868,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/284814545",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-337782843",
+      "name": "Sendlinger Tor",
+      "aliases": [
+        "Sendlinger Tor"
+      ],
+      "lat": 48.1340546,
+      "lon": 11.5677152,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/337782843",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-340291991",
+      "name": "Karlsplatz (Stachus)",
+      "aliases": [
+        "Karlsplatz (Stachus)"
+      ],
+      "lat": 48.1389245,
+      "lon": 11.5670448,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/340291991",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-496104344",
+      "name": "Motorworld München",
+      "aliases": [
+        "Motorworld München"
+      ],
+      "lat": 48.1964702,
+      "lon": 11.6067983,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/496104344",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-540035131",
+      "name": "Rotkreuzplatz",
+      "aliases": [
+        "Rotkreuzplatz"
+      ],
+      "lat": 48.1528361,
+      "lon": 11.5330694,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/540035131",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-741685984",
+      "name": "Gans Woanders",
+      "aliases": [
+        "Gans Woanders"
+      ],
+      "lat": 48.1182568,
+      "lon": 11.5748238,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/741685984",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-857309526",
+      "name": "Isarphilharmonie",
+      "aliases": [
+        "Isarphilharmonie"
+      ],
+      "lat": 48.1114407,
+      "lon": 11.553687,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/857309526",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-1313333981",
+      "name": "Wochenmarkt Milbertshofen",
+      "aliases": [
+        "Curt-Mezger-Platz",
+        "Wochenmarkt Milbertshofen"
+      ],
+      "lat": 48.1814942,
+      "lon": 11.5672765,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1313333981",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-1410158276",
+      "name": "Wochenmarkt Berg am Laim",
+      "aliases": [
+        "Baumkirchner Str. 22b-26",
+        "Wochenmarkt Berg am Laim"
+      ],
+      "lat": 48.129313,
+      "lon": 11.6314956,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1410158276",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-1448516406",
+      "name": "Weißenburger Platz",
+      "aliases": [
+        "Weißenburger Platz"
+      ],
+      "lat": 48.1285589,
+      "lon": 11.596116,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1448516406",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-1589963768",
+      "name": "Pineapple Park",
+      "aliases": [
+        "Pineapple Park"
+      ],
+      "lat": 48.1473641,
+      "lon": 11.5229717,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1589963768",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-2098214",
+      "name": "Feierwerk Hansastraße 31-41",
+      "aliases": [
+        "Kranhalle (Feierwerk)",
+        "Feierwerk Hansastraße 31-41"
+      ],
+      "lat": 48.129259,
+      "lon": 11.5336627,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/relation/2098214",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-4192267",
+      "name": "Archäologische Staatssammlung",
+      "aliases": [
+        "Archäologische Staatssammlung"
+      ],
+      "lat": 48.1441216,
+      "lon": 11.5912652,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/relation/4192267",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-5734179",
+      "name": "Resi-Huber-Platz",
+      "aliases": [
+        "Resi-Huber-Platz"
+      ],
+      "lat": 48.1127268,
+      "lon": 11.54921,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/relation/5734179",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-6035286",
+      "name": "Isartor",
+      "aliases": [
+        "Isartor"
+      ],
+      "lat": 48.1351099,
+      "lon": 11.5818296,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/relation/6035286",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-35829390",
+      "name": "Marienplatz",
+      "aliases": [
+        "Marienplatz",
+        "Marienplatz in München"
+      ],
+      "lat": 48.137384,
+      "lon": 11.5757085,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/35829390",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-744828197",
+      "name": "Oertelplatz",
+      "aliases": [
+        "Oertelplatz",
+        "Oertelpl., Vorplatz vor EKZ"
+      ],
+      "lat": 48.1896141,
+      "lon": 11.4671234,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/744828197",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-1497690631",
+      "name": "Margaretenplatz",
+      "aliases": [
+        "Margaretenplatz"
+      ],
+      "lat": 48.1198735,
+      "lon": 11.540317,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1497690631",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-26324691",
+      "name": "Walter-Sedlmayr-Platz",
+      "aliases": [
+        "Walter-Sedlmayr-Platz"
+      ],
+      "lat": 48.2133817,
+      "lon": 11.5400868,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/26324691",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-5330655",
+      "name": "Schneckenplatz",
+      "aliases": [
+        "Schneckenplatz"
+      ],
+      "lat": 48.1324767,
+      "lon": 11.5440909,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/relation/5330655",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-relation-10260044",
+      "name": "Knödelplatz",
+      "aliases": [
+        "Knödelplatz"
+      ],
+      "lat": 48.1243893,
+      "lon": 11.6055351,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/relation/10260044",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-479222241",
+      "name": "Auguste-Kent-Platz",
+      "aliases": [
+        "Auguste-Kent-Platz"
+      ],
+      "lat": 48.0935496,
+      "lon": 11.6047852,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/479222241",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-3812120",
+      "name": "Wittelsbacherplatz",
+      "aliases": [
+        "Wittelsbacherplatz"
+      ],
+      "lat": 48.1434538,
+      "lon": 11.576163,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/3812120",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-30244690",
+      "name": "Stephansplatz",
+      "aliases": [
+        "Stephansplatz"
+      ],
+      "lat": 48.1309886,
+      "lon": 11.566642,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/30244690",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-230092370",
+      "name": "Luise-Kiesselbach-Platz",
+      "aliases": [
+        "Luise-Kiesselbach-Platz"
+      ],
+      "lat": 48.1102667,
+      "lon": 11.5187914,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/230092370",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-146914351",
+      "name": "Sendlinger-Tor-Platz",
+      "aliases": [
+        "Sendlinger-Tor-Platz"
+      ],
+      "lat": 48.1340431,
+      "lon": 11.5658883,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/146914351",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-388187792",
+      "name": "Allerheiligen-Hofkirche",
+      "aliases": [
+        "Allerheiligen-Hofkirche"
+      ],
+      "lat": 48.1404962,
+      "lon": 11.5799045,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/388187792",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-4323298365",
+      "name": "Zentralinstitut für Kunstgeschichte",
+      "aliases": [
+        "Zentralinstitut für Kunstgeschichte"
+      ],
+      "lat": 48.144287,
+      "lon": 11.5664825,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/4323298365",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-2283352234",
+      "name": "Infopoint Museen & Schlösser in Bayern",
+      "aliases": [
+        "Infopoint Museen",
+        "Infopoint Museen & Schlösser in Bayern"
+      ],
+      "lat": 48.1380165,
+      "lon": 11.5781729,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/2283352234",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-289202115",
+      "name": "Fritz-Meyer-Weg 38-46",
+      "aliases": [
+        "Fritz-Meyer-Weg 38-46"
+      ],
+      "lat": 48.1721444,
+      "lon": 11.6355439,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/289202115",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-126207756",
+      "name": "Heiglhofstr. 1-11",
+      "aliases": [
+        "Heiglhofstr. 1-11"
+      ],
+      "lat": 48.114132,
+      "lon": 11.4793171,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/126207756",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-2525828799",
+      "name": "Blumenauer Str. 2-16",
+      "aliases": [
+        "Blumenauer Str. 2-16"
+      ],
+      "lat": 48.1267626,
+      "lon": 11.4758105,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/2525828799",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-way-176634090",
+      "name": "Schäftlarnstr. 179",
+      "aliases": [
+        "Schäftlarnstr. 179"
+      ],
+      "lat": 48.1008587,
+      "lon": 11.5467975,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/176634090",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-3757065613",
+      "name": "Vorplatz Stadtteilkultur 2411",
+      "aliases": [
+        "Vorplatz vor Kulturzentrum Blodig/Ecke Dülferstr.",
+        "Vorplatz Stadtteilkultur 2411"
+      ],
+      "lat": 48.2135537,
+      "lon": 11.5573581,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/3757065613",
+      "checked_at": "2026-12-18"
     }
   ]
 }

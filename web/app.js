@@ -44,9 +44,15 @@
     const age = now - new Date(event.discovered_at);
     return age >= 0 && age <= metadata.selection.new_hours*3600000;
   }
-  function selected(candidates) {
+  function ended(event, now, today) {
+    if (event.all_day || !event.end || Date.parse(event.end) === Date.parse(event.start)) {
+      return dayKey(event.end || event.start) < today;
+    }
+    return Date.parse(event.end) <= now.getTime();
+  }
+  function selected(candidates, now, today) {
     const sources = new Map(), series = new Map(), result = [];
-    const ranked = [...candidates].sort((a,b) => b.relevance_score-a.relevance_score || a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
+    const ranked = candidates.filter(e => !ended(e,now,today)).sort((a,b) => b.relevance_score-a.relevance_score || a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
     const priority = ranked.filter(occasionFor);
     const slots = Math.min(metadata.selection.occasion_slots ?? 2,metadata.selection.limit);
     const seen = new Set();
@@ -88,8 +94,8 @@
     if (event.all_day) return `${day} · Zeiten beim Veranstalter`;
     return `${day} · ${time(event.start)}${event.end ? `–${time(event.end)}` : ""} Uhr`;
   }
-  function card(event, index, today) {
-    const featured = index === 0 && view !== "saved" && !showAll;
+  function card(event, index, today, highlight = true) {
+    const featured = highlight && index === 0 && view !== "saved" && !showAll;
     const article = element("article",`event-card${featured ? " featured" : ""}`);
     const top = element("div","card-top");
     top.append(element("span","category",`${featured ? "IM FOKUS · " : ""}${labels[event.category] || "Entdecken"}`), element("span","card-index",String(index+1).padStart(2,"0")));
@@ -187,8 +193,8 @@
     items.sort((a,b) => a.start.localeCompare(b.start)).forEach(event => node.append(mapEvent(event)));
     return node;
   }
-  async function renderMap(candidates) {
-    const key = JSON.stringify([view,filter,topic,$("#map-saved-only").checked,candidates.map(e => [e.id,personal.has(e.id)])]);
+  async function renderMap(candidates,recommendations) {
+    const key = JSON.stringify([view,filter,topic,$("#map-saved-only").checked,candidates.map(e => [e.id,personal.has(e.id)]),recommendations.map(e=>e.id)]);
     if (key === mapRenderKey) return;
     mapRenderKey = key;
     const generation = ++mapGeneration;
@@ -279,8 +285,16 @@
     const pool = view === "saved" ? personal.all() : events.filter(e => belongs(e,view,today,now));
     let candidates = pool.filter(e => matchesTopic(e) && (filter !== "free" || e.is_free === true) && (filter !== "family" || e.family_friendly === true));
     if (display === "map" && $("#map-saved-only").checked) candidates = candidates.filter(e => personal.has(e.id));
-    const recommendations = selected(candidates);
+    const recommendations = selected(candidates, now, today);
     const chosen = view === "saved" || showAll ? [...candidates].sort((a,b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title,"de")) : recommendations;
+    if (display === "map") {
+      window.dispatchEvent(new CustomEvent("radar:selection", {detail:{
+        candidates, recommendations, chosen, view, filter, topic, today,
+        savedOnly:$("#map-saved-only").checked, heading:$("#selection-title").textContent,
+        createCard:(event,index=0)=>card(event,index,today,false),
+        when:event=>dateText(event,today), ended:event=>ended(event,now,today)
+      }}));
+    }
     const container = $("#events"); container.replaceChildren(); container.setAttribute("aria-busy","false");
     const count = display === "map" ? candidates.length : chosen.length;
     $("#selection-count").textContent = `${count} ${display === "list" && view !== "saved" && !showAll ? count === 1 ? "Tipp" : "Tipps" : count === 1 ? "Termin" : "Termine"}`;
@@ -293,7 +307,7 @@
     $("#map-panel").hidden = display !== "map";
     $("#personal-note").hidden = view !== "saved";
     $(".filter-note").textContent = display === "map" || view === "saved" || showAll ? "Alle passenden Termine" : "Nach Relevanz sortiert";
-    if (display === "map") renderMap(candidates);
+    if (display === "map") renderMap(candidates,recommendations);
     else chosen.forEach((e,i) => container.append(card(e,i,today)));
     if (!chosen.length && display === "list") {
       const empty = element("div","empty-state",topic !== "all" ? `Keine passenden ${topicLabel()}-Termine für diese Auswahl in unseren erfassten Quellen. Wähle einen anderen Zeitraum oder ein anderes Thema.` : view === "saved" && filter === "all" ? "Noch nichts gemerkt. Tippe bei einer Veranstaltung auf „Merken“, um hier deine persönliche Auswahl zu sammeln." : filter === "all" ? "Für diesen Zeitraum ist gerade kein passender Tipp in unseren Quellen. Schau bei „Demnächst“ oder direkt in die Kalender." : "Für diesen Filter gibt es gerade keine passenden Tipps. Unbekannte Preise und Zielgruppen zählen hier nicht als Treffer.");
@@ -388,7 +402,7 @@
       [events,metadata] = await Promise.all(responses.map(r => r.json()));
       if (!Array.isArray(events) || metadata.schema_version !== 1) throw new Error("Unsupported data format");
       try {
-        const response = await fetch("./data/places.json");
+        const response = await fetch("./data/places.json",{cache:"no-cache"});
         if (!response.ok) throw new Error("Places unavailable");
         RadarMap.setPlaces(await response.json()); placesLoaded = true;
       } catch {placesLoaded = false;}

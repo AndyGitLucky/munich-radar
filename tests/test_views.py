@@ -52,3 +52,35 @@ def test_dst_weekend_boundaries(make_event):
     event=make_event(start="2026-10-25T01:30:00+02:00",end="2026-10-25T03:30:00+01:00")
     assert occurs_on(event,date(2026,10,25))
     assert not occurs_on(event,date(2026,10,26))
+
+
+def test_finished_events_do_not_use_recommendation_slots(make_event,now):
+    config = {"min_score":0,"limit":5,"max_per_source":5,"max_per_series":1}
+    finished = make_event(title="Vorbei",start="2026-09-12T23:00:00+02:00",end=now.isoformat())
+    ongoing = make_event(title="Läuft",start="2026-09-13T10:00:00+02:00")
+    unknown = make_event(title="Offen",start="2026-09-13T10:00:00+02:00",end=None)
+    all_day = make_event(title="Ganztags",start="2026-09-13",end="2026-09-13",all_day=True)
+    events = [finished,ongoing,unknown,all_day]
+    assert "today" in classify(finished,now)
+    picks = select(events,config,now=now,context={finished.id})
+    assert {e.id for e in picks} == {ongoing.id,unknown.id,all_day.id}
+    assert not select(events,config,now=now+timedelta(days=1))
+
+
+def test_reviewed_venue_aliases_are_unambiguous():
+    import json
+    from pathlib import Path
+
+    catalogue = json.loads((Path(__file__).parents[1]/"config/places.json").read_text(encoding="utf-8"))
+    places = catalogue["places"]
+    assert len({place["id"] for place in places}) == len(places)
+    aliases = set()
+    for place in places:
+        assert 47 < place["lat"] < 49.5 and 10 < place["lon"] < 13
+        assert place["source_url"].startswith("https://www.openstreetmap.org/")
+        for alias in place["aliases"]:
+            key = " ".join(alias.lower().split())
+            assert key and key not in aliases
+            aliases.add(key)
+    assert {"backstage","marienplatz in münchen","museum fünf kontinente","botanischer garten"} <= aliases
+    assert "diverse orte in münchen" not in aliases

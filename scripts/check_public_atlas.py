@@ -1,5 +1,6 @@
 """Verify the published static atlas under a GitHub Pages project subpath."""
 import argparse
+from collections import Counter
 from contextlib import contextmanager
 from datetime import datetime
 from functools import partial
@@ -63,6 +64,14 @@ def main():
         assert page.evaluate('__atlasConfig.tileBase')==f'releases/{expected["release"]}/tiles'
         assert page.evaluate('__atlasConfig.frame.version')=='clouds-02'
         assert page.evaluate('__isarSelection.recommendations.map(e=>e.id)')==recommendations
+        # Use the same matcher as the site. Keep unreviewed names out of the catalogue.
+        unknown=page.evaluate("""async () => {
+          const events = await (await fetch('./data/events.json')).json();
+          return events.filter(e=>!RadarMap.locate(e)).map(e=>e.location_name || '(kein Ort)');
+        }""")
+        print(f'{len(unknown)} Termine ohne Kartenort. Häufigste Ortsangaben:')
+        for name,count in Counter(unknown).most_common(25):
+            print(f'  {count:3} {name!r}')
         assert page.evaluate('__atlasConfig.quality.cloudFrame.rectangularOpaque')
         assert page.evaluate('__atlasConfig.quality.cloudFrame.cityMaxChannelDifference')==0
         page.get_by_role('button',name='Innenstadt',exact=True).click();ready()
@@ -71,11 +80,32 @@ def main():
         page.screenshot(path=str(output/f'{args.browser}-desktop.png'))
         for width in (390,320):
             page.set_viewport_size({'width':width,'height':844})
+            page.reload();ready()
             page.wait_for_function("__atlasMap.getSize().x===document.querySelector('#event-map').clientWidth")
+            assert page.evaluate('__atlasMap.getZoom()===__atlasMap.getMinZoom()+2')
+            assert not page.locator('.prototype-labels').is_visible()
+            assert not page.locator('.prototype-wires').is_visible()
+            page.screenshot(path=str(output/f'{args.browser}-start-{width}.png'))
+            count=page.evaluate('__isarSelection.candidates.length')
+            if count:
+                page.locator('.atlas-all').tap()
+                assert page.locator('.atlas-row').count()==count
+                page.locator('.atlas-row').first.tap()
+                page.clock.fast_forward(61000)
+                page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+                assert page.locator('#prototype-detail .event-card').is_visible()
+                page.locator('.sheet-back').tap()
+                assert page.locator('.atlas-row').count()==count
+                page.locator('#prototype-detail .sheet-close').tap()
             page.get_by_role('button',name='München',exact=True).click();ready()
             assert page.evaluate('__atlasMap.getBounds().contains(L.latLngBounds(__atlasConfig.worldBounds))')
             assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
             page.screenshot(path=str(output/f'{args.browser}-mobile-{width}.png'))
+        if page.locator('[data-occasion-id]').count():
+            page.locator('[data-occasion-id]').first.tap()
+            assert page.locator('#prototype-detail').is_visible()
+            assert page.locator('.atlas-row').count()==page.evaluate('__isarSelection.candidates.length')
+            page.locator('#prototype-detail .sheet-close').tap()
         page.get_by_role('button',name='Info',exact=True).click()
         page.locator('#atlas-package-select').select_option('baseline')
         page.wait_for_function("__atlasState.id==='baseline'");ready()

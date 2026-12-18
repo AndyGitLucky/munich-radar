@@ -37,12 +37,21 @@ def classify(event: Event, now: datetime, new_hours: int = 72, horizon: int = 30
     return views
 
 
-def select(events: list[Event], config: dict, *, context: set[str] | None = None) -> list[Event]:
+def ended(event: Event, now: datetime) -> bool:
+    """Keep unknown durations and date-only events eligible through their last day."""
+    finish = parse_datetime(event.end or event.start)
+    if event.all_day or not event.end or finish.timestamp() == parse_datetime(event.start).timestamp():
+        return finish.date() < now.astimezone(BERLIN).date()
+    return finish.timestamp() <= now.timestamp()
+
+
+def select(events: list[Event], config: dict, *, context: set[str] | None = None, now: datetime | None = None) -> list[Event]:
     chosen: list[Event] = []
     source_counts: dict[str, int] = {}
     series_counts: dict[str, int] = {}
     context = context or set()
-    ranked = sorted(events, key=lambda e: (-e.relevance_score, e.start or "", e.id))
+    eligible = (e for e in events if now is None or (e.start and not ended(e, now)))
+    ranked = sorted(eligible, key=lambda e: (-e.relevance_score, e.start or "", e.id))
     # Reserve a small number of leading places for the current occasion. Keep the
     # same source/series limits and fill remaining places by ordinary relevance.
     occasion_slots = min(config.get("occasion_slots", 2), config["limit"])
