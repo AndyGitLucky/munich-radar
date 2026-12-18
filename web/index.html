@@ -4,8 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173e35">
-  <meta name="description" content="Was München heute interessant macht. Eine kleine Auswahl aus offiziellen Veranstaltungskalendern – mit guten Gründen statt endlosen Listen.">
-  <title>München Radar · Deine Stadt im Blick</title>
+  <meta name="google-site-verification" content="qQr5aSUl3hLx0AULQ3_jHsnvL0fpjb3FDSrRsxKzYK0" />
+  <title>München Radar – Veranstaltungen heute &amp; am Wochenende</title>
+  <meta name="description" content="Entdecke Veranstaltungen in München auf einer interaktiven Stadtkarte. Täglich ausgewählte Konzerte, Ausstellungen, Märkte, Festivals und mehr.">
+  <link rel="canonical" href="https://andygitlucky.github.io/munich-radar/">
+  <link rel="sitemap" type="application/xml" href="https://andygitlucky.github.io/munich-radar/sitemap.xml">
+  <noscript>
+    <style>
+      html, body { height:auto!important; overflow:auto!important }
+      body > .shell { height:auto!important; max-width:860px!important; margin:auto; padding:0 16px!important }
+      .shell .masthead { display:flex; height:auto; padding:18px 0 }
+      .saved-nav, .view-nav, .display-options, .filter-row, .topic-filters, .intro, aside, .section-heading, .skip-link { display:none!important }
+      .shell .content-grid { display:block }
+      .shell #events { display:block!important }
+    </style>
+  </noscript>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script src="./personal.js" defer></script>
@@ -18,10 +31,10 @@
   <a class="skip-link" href="#selection">Zur Auswahl springen</a>
   <div class="shell">
     <header class="masthead">
-      <a class="brand" href="./" aria-label="München Radar Startseite">
+      <h1 class="site-title"><a class="brand" href="./">
         <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19"/><circle cx="22" cy="22" r="11"/><path d="M22 3v19l13-13"/><circle cx="22" cy="22" r="2.5" class="dot"/></svg>
-        <span>MÜNCHEN<span class="brand-light"> RADAR</span></span>
-      </a>
+        <span>München<span class="brand-light"> Radar</span> <small>Veranstaltungen in München</small></span>
+      </a></h1>
       <button type="button" class="saved-nav" data-view="saved" aria-pressed="false" aria-label="Meine Termine öffnen">Merkliste <span id="saved-count">0</span></button>
     </header>
 
@@ -29,7 +42,7 @@
       <section class="intro" aria-labelledby="hero-title">
         <div>
           <p class="eyebrow" id="today-date">MÜNCHEN · DEIN TÄGLICHER ÜBERBLICK</p>
-          <h1 id="hero-title">Weniger suchen.<br><span>Mehr München.</span></h1>
+          <h2 id="hero-title">Weniger suchen.<br><span>Mehr München.</span></h2>
           <p class="intro-copy">Was sich heute lohnt und was du dir vormerken solltest.<br class="desktop-break"> Eine kleine Auswahl. Mit guten Gründen.</p>
         </div>
         <div class="radar-art" aria-hidden="true">
@@ -42,7 +55,7 @@
         <div class="occasion-symbol" aria-hidden="true">◎</div>
         <div class="occasion-copy">
           <p class="eyebrow">JETZT IN MÜNCHEN · AKTUELLER ANLASS</p>
-          <h1 id="occasion-title"></h1>
+          <h2 id="occasion-title"></h2>
           <p id="occasion-description"></p>
           <div id="occasion-buttons" class="occasion-buttons" role="group" aria-label="Aktuelle Anlässe auswählen"></div>
           <p id="occasion-note" class="occasion-note"></p>
@@ -83,7 +96,7 @@
             <p class="map-note">Punkte zeigen Veranstaltungsorte oder Gelände, nicht unbedingt den Eingang. Die Zahlen zählen Termine. Kartenbilder: OpenStreetMap. <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Kartenfehler melden</a></p>
             <details id="map-missing" hidden><summary id="map-missing-title"></summary><div id="map-missing-events"></div></details>
           </section>
-          <div id="events" aria-live="polite" aria-busy="true"><p class="empty-state">Deine Auswahl wird geladen …</p></div>
+          <div id="events" aria-live="polite" aria-busy="true"><!-- event-preview --></div>
           <button id="all-results" type="button" class="action-button" aria-expanded="false" hidden>Alle passenden Termine anzeigen</button>
           <noscript><p class="empty-state">Bitte aktiviere JavaScript, um die Termine nach Zeitraum zu sehen. Die <a href="./data/events.json">gesammelten Veranstaltungsdaten</a> sind auch direkt verfügbar.</p></noscript>
           <p class="selection-footnote" id="selection-footnote" hidden>Bewusst überschaubar: höchstens fünf Tipps, mit Platz für verschiedene Quellen.</p>

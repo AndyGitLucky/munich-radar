@@ -48,6 +48,11 @@
   });
   // Reuse original controls rather than approximating their behavior.
   infoBody.append($(".intro"), $(".section-heading"), $("#personal-note"), $("#topic-status"), $(".content-grid > aside"), $("footer"));
+  const preview = $("#event-preview");
+  if (preview) {
+    preview.open=false;
+    infoBody.querySelector("#topic-status").after(preview);
+  }
   filterBody.append($(".filter-row"), $(".map-saved-filter"));
   const occasionPanel = $("#occasion-panel"), occasions = $("#occasion-buttons");
   infoBody.prepend(occasionPanel);

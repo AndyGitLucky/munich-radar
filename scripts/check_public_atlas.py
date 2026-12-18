@@ -48,6 +48,13 @@ def main():
         if args.browser=='chromium' and not Path(engine.executable_path).exists():
             options['executable_path']=r'C:\Program Files\Google\Chrome\Application\chrome.exe'
         browser=engine.launch(**options)
+        static=browser.new_page(java_script_enabled=False, viewport={'width':320,'height':720})
+        static.goto(base)
+        assert static.locator('h1').is_visible()
+        assert static.locator('#event-preview summary').is_visible()
+        assert static.locator('link[rel=canonical]').get_attribute('href')=='https://andygitlucky.github.io/munich-radar/'
+        assert not static.evaluate('document.documentElement.scrollWidth>innerWidth')
+        static.close()
         context=browser.new_context(viewport={'width':1448,'height':1086},has_touch=True,timezone_id='Europe/Berlin')
         page=context.new_page();page.clock.install(time=datetime.fromisoformat(data['last_updated']))
         page.on('pageerror',lambda e:errors.append(str(e)))
@@ -60,6 +67,9 @@ def main():
         page.wait_for_selector('#events[aria-busy=false]',state='attached')
         recommendations=page.locator('#events > .event-card [data-save-id]').evaluate_all('nodes=>nodes.map(n=>n.dataset.saveId)')
         page.goto(base+'?v='+expected['release']);ready()
+        assert page.locator('h1 small').is_visible()
+        assert page.locator('h1 small').inner_text()=='Veranstaltungen in München'
+        assert page.locator('#prototype-info #event-preview').count()==1
         assert page.evaluate('__atlasState.id')=='painted','Public page silently fell back to another map'
         assert page.evaluate('__atlasConfig.tileBase')==f'releases/{expected["release"]}/tiles'
         assert page.evaluate('__atlasConfig.frame.version')=='clouds-02'
