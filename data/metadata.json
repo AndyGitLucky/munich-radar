@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T23:44:41+01:00",
+  "last_updated": "2026-12-18T11:28:19+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 15,
-  "events_collected": 694,
-  "events_after_deduplication": 581,
-  "stale_events": 0,
+  "sources_successful": 13,
+  "events_collected": 625,
+  "events_after_deduplication": 573,
+  "stale_events": 19,
   "sources": [
     {
       "id": "oktoberfest",
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 110,
+      "events": 103,
       "warnings": []
     },
     {
@@ -62,16 +62,18 @@
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "ok",
-      "events": 56,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     {
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 311,
+      "events": 312,
       "warnings": []
     },
     {
@@ -79,7 +81,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -87,7 +89,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 4,
+      "events": 3,
       "warnings": []
     },
     {
@@ -103,7 +105,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 44,
+      "events": 39,
       "warnings": []
     },
     {
@@ -126,9 +128,11 @@
       "id": "messe",
       "name": "Messe München",
       "url": "https://messe-muenchen.de/de/veranstaltungen/",
-      "status": "ok",
-      "events": 2,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ReadTimeout: HTTPSConnectionPool(host='messe-muenchen.de', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     {
       "id": "meetup_robotics",
@@ -151,52 +155,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "8a0c5fd7f88eb92530c6",
-      "0851c6a3aa2dfa3c890a",
-      "4eccd02e4edec0519a63",
-      "82f188456919b8b318f6"
+      "6cb037c1058efe9f5958",
+      "5b457363dd1aa4e76492",
+      "976f3a31808f849392c3",
+      "821ac7f28b0056022e5b"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "6cb037c1058efe9f5958",
-      "5b457363dd1aa4e76492",
-      "115b6debc2ac408229f0",
-      "5b9479a648dd2997fc17"
+      "c6eee743420be20be4b0",
+      "d53fd6cde01805ce40a4",
+      "8da7d22a515b670675c2",
+      "7fe931fb2edda5c16701"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "c6eee743420be20be4b0",
+      "9696b42a96047bc36da9",
       "d53fd6cde01805ce40a4",
-      "ec4e64a12565c967611c",
-      "997b096c75d760116b63"
+      "8da7d22a515b670675c2",
+      "7fe931fb2edda5c16701"
     ],
     "upcoming": [
-      "6cb037c1058efe9f5958",
-      "b577be9095190be14988",
+      "9696b42a96047bc36da9",
+      "4421b7a7b91f522de01f",
       "d53fd6cde01805ce40a4",
-      "5b457363dd1aa4e76492",
-      "e9cc182ac5a4fe73ce90"
+      "8da7d22a515b670675c2",
+      "7fe931fb2edda5c16701"
     ],
     "new": [
-      "6cb037c1058efe9f5958",
-      "b577be9095190be14988",
+      "1b778975d6ecfb10f861",
+      "4ae11d0f42375cd09f1f",
       "d53fd6cde01805ce40a4",
-      "0851c6a3aa2dfa3c890a",
-      "4eccd02e4edec0519a63"
+      "976f3a31808f849392c3",
+      "821ac7f28b0056022e5b"
     ]
   },
   "heads_up": [
     {
-      "event_id": "5b457363dd1aa4e76492",
+      "event_id": "d53fd6cde01805ce40a4",
       "days_until": 1
     },
     {
-      "event_id": "115b6debc2ac408229f0",
+      "event_id": "8da7d22a515b670675c2",
       "days_until": 1
     },
     {
-      "event_id": "5aa85485bae0107dc5fd",
-      "days_until": 3
+      "event_id": "7fe931fb2edda5c16701",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -336,5 +340,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "a5ffb6e4e1a6866d0d1bf5ed2397887f7ed2073836a747d0fc299e1e657c3e0a"
+  "data_hash": "dc130f495a7f34a56a4e20c4ea73b4eb3ff104e124e5faab20dc8464e7cc2386"
 }
