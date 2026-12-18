@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T13:53:31+01:00",
+  "last_updated": "2026-12-18T15:12:53+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 683,
-  "events_after_deduplication": 573,
+  "events_collected": 682,
+  "events_after_deduplication": 572,
   "stale_events": 0,
   "sources": [
     {
@@ -95,7 +95,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -152,7 +152,7 @@
     "today": [
       "cee8ca092aada06e07ed",
       "6cb037c1058efe9f5958",
-      "5b457363dd1aa4e76492",
+      "13deaa3b46aaaad76568",
       "976f3a31808f849392c3",
       "821ac7f28b0056022e5b"
     ],
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "93386b84bd214c4a3120242c30c62017b5010d8639c99b7443346d8e704266b4"
+  "data_hash": "7bd096549be0787b4a2bbc2c8031079f0a52469439e58c202dc28972f23a4401"
 }
