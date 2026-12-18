@@ -169,7 +169,13 @@ def main():
             screenshot("term-card")
             page.clock.fast_forward(61000)
             expect(page.locator("#personal-status")).not_to_be_visible()
+            palette="""card=>[getComputedStyle(card).backgroundImage,
+                getComputedStyle(card.querySelector('h3')).color,
+                getComputedStyle(card.querySelector('.atlas-category')).color]"""
+            preview_colors=page.locator(".atlas-preview .atlas-card").evaluate(palette)
             page.locator(".atlas-details").tap()
+            assert 'linear-gradient' in preview_colors[0]
+            assert page.locator('#prototype-detail .event-card').evaluate(palette)==preview_colors
             expect(page.locator("#prototype-detail [data-save-id]")).to_have_attribute("aria-pressed","true")
             page.locator("#prototype-detail [data-save-id]").tap()
             expect(page.locator("#prototype-detail .event-card")).to_have_count(1)

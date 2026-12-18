@@ -17,13 +17,11 @@
 .atlas-row span,.atlas-row small { font:13px/1.35 var(--sans); }
 .atlas-ended { color:#855126; }
 .prototype-detail { overscroll-behavior:contain; }
-.prototype-detail .card-index { display:none; }
 @media(max-width:700px) {
   .atlas-results { left:10px; right:10px; bottom:max(32px,env(safe-area-inset-bottom)); }
   .prototype-detail { max-height:min(56dvh,max(160px,calc(100dvh - 230px))); }
   .prototype-detail:has(.event-card) { max-height:max(180px,40dvh); }
-  .prototype-detail .event-card { padding:14px; }
-  .prototype-detail .event-card h3 { font-size:22px; }
+  .prototype-detail .event-card { padding:17px 18px; }
   .prototype-detail .sheet-head h2 { font-size:15px; }
   .prototype-detail .sheet-head { gap:8px; }
   .prototype-map-tools { gap:4px; }

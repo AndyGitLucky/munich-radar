@@ -147,13 +147,17 @@
     row.append(icon(symbol,17),node("span",symbol==="clock"?"fact-time":"",value));
     return row;
   }
-  function termCard(item,place,compact) {
-    const card=node("article","atlas-card"+(compact?"":" prototype-label"));
-    card.dataset.eventId=item.id;
+  function cardHeading(card,item) {
     card.dataset.motif=motif(item);
     const top=node("div","atlas-category");
     const category=card.dataset.motif==="jazz" && /konzert/i.test(item.title) ? "Konzert" : state.category(item);
     top.append(icon(card.dataset.motif,21),node("span","",category),node("i"));
+    return top;
+  }
+  function termCard(item,place,compact) {
+    const card=node("article","atlas-card"+(compact?"":" prototype-label"));
+    card.dataset.eventId=item.id;
+    const top=cardHeading(card,item);
     const save=state.createSave(item);
     save.className="atlas-save";
     save.replaceChildren(icon("heart",compact?18:21));
@@ -219,6 +223,8 @@
     panel.current=item.id;
     const place=RadarMap.locate(item);
     const card=state.createCard(item);
+    card.classList.add("atlas-card");
+    card.querySelector(".card-top").replaceWith(cardHeading(card,item));
     if(state.ended(item)) card.prepend(node("p","atlas-ended","Bereits beendet"));
     if (panel.kind==="place" && panel.items.length>1) {
       back.textContent=`Alle ${panel.items.length}`;

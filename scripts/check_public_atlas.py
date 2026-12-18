@@ -91,7 +91,13 @@ def main():
             saved.click()
             assert saved.get_attribute('aria-pressed')=='true'
             assert not page.locator('#prototype-detail').is_visible()
+            palette="""card=>[getComputedStyle(card).backgroundImage,
+                getComputedStyle(card.querySelector('h3')).color,
+                getComputedStyle(card.querySelector('.atlas-category')).color]"""
+            preview_colors=first.evaluate(palette)
             first.locator('.atlas-open').click()
+            assert 'linear-gradient' in preview_colors[0]
+            assert page.locator('#prototype-detail .event-card').evaluate(palette)==preview_colors
             detail=page.locator('#prototype-detail [data-save-id]')
             assert detail.get_attribute('data-save-id')==first.get_attribute('data-event-id')
             assert detail.get_attribute('aria-pressed')=='true'
