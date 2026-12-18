@@ -14,7 +14,9 @@ merkt den Termin, ein Klick auf den Titel öffnet die Details.
 Auf dem Handy startet die Karte zwei Zoomstufen über der Gesamtansicht.
 Ein Tipp auf einen Ortsmarker öffnet eine kompakte Karte mit „Merken“ und
 „Details“. Bei mehreren Terminen am selben Ort öffnet „Alle …“ die Ortsliste.
-„München“ zeigt die gesamte Stadt. Unten öffnen „Tipps“ und „Alle … Termine“
+„München“ stellt den Startausschnitt für die aktuelle Auswahl und Bildschirmgröße
+wieder her. Mit der Minustaste lässt sich die gesamte Stadt einblenden.
+Unten öffnen „Tipps“ und „Alle … Termine“
 die Empfehlungen oder die chronologische Auswahl einschließlich Terminen
 ohne Kartenpunkt. Beide Listen bleiben auch bei wenig Platz zugänglich.
 Ein Anlassbutton öffnet direkt die vollständige Tagesliste für diesen Anlass.

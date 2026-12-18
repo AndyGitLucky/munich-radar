@@ -54,7 +54,7 @@ def main():
             assert page.evaluate('__atlasConfig.frame.version') == manifest['frame']['version']
             assert page.evaluate('__atlasConfig.sourcePixelScale') == 1
             page.get_by_role('button', name='Karte pur', exact=True).click()
-            page.get_by_role('button', name='München', exact=True).click()
+            page.evaluate("RadarAtlas.overview()")
             ready()
             page.screenshot(path=str(output/'browser-overview.png'))
             tiles = {t['id']: t for t in workspace.plan()['tiles']}
@@ -67,7 +67,7 @@ def main():
                 page.screenshot(path=str(output/f'browser-{key}.png'))
             page.set_viewport_size({'width':390,'height':844})
             page.wait_for_function("__atlasMap.getSize().x===document.querySelector('#event-map').clientWidth")
-            page.get_by_role('button', name='München', exact=True).click()
+            page.evaluate("RadarAtlas.overview()")
             ready()
             page.screenshot(path=str(output/'browser-mobile.png'))
             camera=page.evaluate('({zoom:__atlasMap.getZoom(),minimum:__atlasMap.getMinZoom(),size:__atlasMap.getSize(),bounds:__atlasMap.getBounds(),world:__atlasConfig.worldBounds})')

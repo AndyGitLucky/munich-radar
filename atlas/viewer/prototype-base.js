@@ -86,7 +86,7 @@
   const wires = document.createElementNS("http://www.w3.org/2000/svg", "svg"); wires.classList.add("prototype-wires"); wires.setAttribute("aria-hidden", "true");
   const mapTools = node("div", "prototype-map-tools");
   const home = button("Ausschnitt", "prototype-map-button", () => resetView());
-  const all = button("Alle Orte", "prototype-map-button", () => fitAll());
+  const all = button("Alle Orte", "prototype-map-button", showStartView);
   mapTools.append(home, all);
   const missingButton = button("", "prototype-missing", () => openEvents(state.candidates.filter(e => !RadarMap.locate(e)), "Termine ohne Kartenort", missingButton));
   const status = node("div", "prototype-state", "Karte wird geladen …"); status.setAttribute("role", "status");
@@ -317,11 +317,17 @@
     }
     layoutSoon();
   }
-  function fitRecommendations() {
+  function showStartView() {
+    if(!map) return;
     const points=labelItems.filter(item=>item.place).map(item=>position(item.place));
-    if(!points.length || map.getSize().y<390) return;
-    // Leave room for both columns without moving the map again during browsing.
-    const inset=labelItems[0].el.offsetWidth+map.getSize().x*.022+42;
+    const size=map.getSize();
+    if(mobile.matches || !points.length || size.y<390) {
+      window.RadarAtlas.initialView();
+      return;
+    }
+    // Hidden cards have zero offsetWidth after panning or switching to "Karte pur".
+    const cardWidth=Math.round(parseFloat(getComputedStyle(labelItems[0].el).width));
+    const inset=cardWidth+size.x*.022+42;
     map.fitBounds(points,{padding:[inset,90],maxZoom:-1,animate:false});
   }
   function layoutSoon() {
@@ -455,7 +461,7 @@
       markers.set(group.place.id,marker);
     }
     buildLabels();
-    if(!viewKey && !mobile.matches) fitRecommendations();
+    if(!viewKey && !mobile.matches) showStartView();
     viewKey=key;
     const target=$("#event-map"); target.dataset.eventCount=items.length-missing.length; target.dataset.placeCount=groups.size;target.setAttribute("aria-busy","false");
     window.__isarMap=map;

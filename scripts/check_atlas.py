@@ -52,6 +52,7 @@ def main():
                 assert actual==expected,"Recommendation selection changed"
 
             parity()
+            start_zoom=page.evaluate("__atlasMap.getZoom()")
             assert page.evaluate("__atlasState.id")==args.variant,"Requested map package was not loaded"
             page.get_by_role("button",name="Innenstadt",exact=True).click()
             page.wait_for_function("!__atlasTiles.isLoading() && document.querySelector('#event-map').dataset.artReady==='true'")
@@ -70,6 +71,8 @@ def main():
             page.evaluate("__atlasMap.setZoom(99,{animate:false})")
             assert page.evaluate("__atlasMap.getZoom()===__atlasMap.getMaxZoom()"),"Closest zoom not clamped"
             page.get_by_role("button",name="München",exact=True).click()
+            assert page.evaluate("__atlasMap.getZoom()")==start_zoom
+            page.evaluate("RadarAtlas.overview()")
             assert page.evaluate("__atlasMap.getBounds().contains(L.latLngBounds(__atlasConfig.worldBounds))"),"City overview clipped"
             assert page.locator(".atlas-outside").is_visible() == page.evaluate("__atlasConfig.coverage!=='full-city'")
             screenshot("overview")

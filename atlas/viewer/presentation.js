@@ -2,7 +2,6 @@
   let markers = new Map(), viewKey = "";
   function position(place) { return window.RadarAtlas.position(place); }
   function resetView() { if (map) window.RadarAtlas.home(); }
-  function fitAll() { if (map) window.RadarAtlas.overview(); }
   function asset(tag, src) {
     return new Promise((resolve,reject) => {
       const el = document.createElement(tag);

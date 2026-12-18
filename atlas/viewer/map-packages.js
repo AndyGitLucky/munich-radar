@@ -116,6 +116,9 @@ window.RadarAtlas=(()=>{
       .on("load",()=>{document.querySelector("#event-map").dataset.artReady="true";}).addTo(map);
     window.__atlasTiles=tiles;
     if(config.coverage!=="full-city")L.rectangle(artworkBounds(),{color:"#697957",weight:1,dashArray:"5 7",fill:false,interactive:false}).addTo(map);
+    initialView();
+  }
+  function initialView(){
     if(config.initialView==="overview"){
       overview();
       if(matchMedia("(max-width:700px)").matches) map.zoomIn(2,{animate:false});
@@ -129,7 +132,7 @@ window.RadarAtlas=(()=>{
     install();map.on("resize",updateMin);map.on("moveend zoomend",sync);
     window.__atlasMap=map;return map;
   }
-  return {ready,position,create,home,overview,sync,
+  return {ready,position,create,home,overview,initialView,sync,
     setScopeNotice(el){notice=el;sync();}};
 })();
 

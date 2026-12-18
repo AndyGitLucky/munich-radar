@@ -63,10 +63,23 @@ def main():
         def ready():
             page.wait_for_function("window.__atlasReady && !__atlasTiles.isLoading() && document.querySelector('#event-map').dataset.artReady==='true'")
 
+        def camera():
+            return page.evaluate("({zoom:__atlasMap.getZoom(), center:__atlasMap.getCenter()})")
+
+        def check_munich(start):
+            page.evaluate("__atlasMap.panBy([90,45],{animate:false})")
+            page.get_by_role('button',name='München',exact=True).click()
+            ready()
+            # Leaflet rounds the map pane to whole screen pixels when panning.
+            assert page.evaluate("""start=>__atlasMap.getZoom()===start.zoom &&
+                __atlasMap.project(start.center).distanceTo(__atlasMap.project(__atlasMap.getCenter()))<=1""",start), (start,camera())
+
         page.goto(base+'original/')
         page.wait_for_selector('#events[aria-busy=false]',state='attached')
         recommendations=page.locator('#events > .event-card [data-save-id]').evaluate_all('nodes=>nodes.map(n=>n.dataset.saveId)')
         page.goto(base+'?v='+expected['release']);ready()
+        page.wait_for_selector('#event-map[aria-busy=false]',state='attached')
+        desktop_start=camera()
         assert page.locator('h1 small').is_visible()
         assert page.locator('h1 small').inner_text()=='Veranstaltungen in München'
         assert page.locator('#prototype-info #event-preview').count()==1
@@ -119,11 +132,13 @@ def main():
         assert page.evaluate('__atlasMap.getZoom()')==0
         assert page.locator('img.leaflet-tile-loaded').evaluate_all('nodes=>nodes.every(i=>i.naturalWidth===256 && i.getBoundingClientRect().width===256)')
         page.screenshot(path=str(output/f'{args.browser}-desktop.png'))
+        check_munich(desktop_start)
         for width in (390,320):
             page.set_viewport_size({'width':width,'height':844})
             page.reload();ready()
             page.wait_for_function("__atlasMap.getSize().x===document.querySelector('#event-map').clientWidth")
             assert page.evaluate('__atlasMap.getZoom()===__atlasMap.getMinZoom()+2')
+            mobile_start=camera()
             assert not page.locator('.prototype-labels').is_visible()
             assert not page.locator('.prototype-wires').is_visible()
             page.locator('.prototype-header-button').tap()
@@ -148,8 +163,8 @@ def main():
                 assert page.locator('.atlas-row').count()==count
                 page.locator('#prototype-detail .sheet-close').tap()
                 assert page.locator('.atlas-all').evaluate("e=>getComputedStyle(e).outlineStyle==='none'")
-            page.get_by_role('button',name='München',exact=True).click();ready()
-            assert page.evaluate('__atlasMap.getBounds().contains(L.latLngBounds(__atlasConfig.worldBounds))')
+            page.get_by_role('button',name='Innenstadt',exact=True).click()
+            check_munich(mobile_start)
             assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
             page.screenshot(path=str(output/f'{args.browser}-mobile-{width}.png'))
         if page.locator('[data-occasion-id]').count():
@@ -171,7 +186,7 @@ def main():
     save(output/f'{args.browser}-checks.json',{'status':'passed','url':args.url,'release':expected['release'],
          'projectSubpath':True,'originalEventViewAndRecommendations':True,'nativeTiles':True,
          'mobileWidths':[390,320],'cloudMapOnly':True,'errors':errors,'missing':missing})
-    print(f'PASS ({args.browser}): public atlas, project subpath, mobile overview, native tiles, original view, recommendations, cloud map only.')
+    print(f'PASS ({args.browser}): public atlas, project subpath, desktop and mobile start views, native tiles, original view, recommendations, cloud map only.')
 
 
 if __name__=='__main__':main()
