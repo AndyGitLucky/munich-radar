@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T23:43:47+01:00",
+  "last_updated": "2026-12-19T10:58:18+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 15,
-  "events_collected": 682,
-  "events_after_deduplication": 572,
-  "stale_events": 0,
+  "sources_successful": 13,
+  "events_collected": 568,
+  "events_after_deduplication": 545,
+  "stale_events": 92,
   "sources": [
     {
       "id": "oktoberfest",
@@ -20,17 +20,21 @@
       "id": "shopping_munich",
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
-      "status": "ok",
-      "events": 1,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='stadt.muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ]
     },
     {
       "id": "weekly_markets",
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
-      "status": "ok",
-      "events": 103,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ConnectionError: HTTPSConnectionPool(host='maerkte-muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='maerkte-muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ]
     },
     {
       "id": "corso_leopold",
@@ -63,7 +67,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 57,
+      "events": 56,
       "warnings": []
     },
     {
@@ -71,7 +75,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 311,
+      "events": 306,
       "warnings": []
     },
     {
@@ -79,7 +83,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -87,7 +91,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 3,
+      "events": 2,
       "warnings": []
     },
     {
@@ -95,7 +99,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -103,7 +107,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 39,
+      "events": 36,
       "warnings": []
     },
     {
@@ -151,52 +155,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "1b778975d6ecfb10f861",
-      "115b6debc2ac408229f0",
-      "4ae11d0f42375cd09f1f",
-      "42e1510dfaa1bc279a37"
+      "1caaf8943679cdb717fc",
+      "1322ac55921627ca54ba",
+      "0804c770a87bee247390",
+      "9cf715595d2aacf78095"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "c6eee743420be20be4b0",
-      "d53fd6cde01805ce40a4",
-      "8da7d22a515b670675c2",
-      "7fe931fb2edda5c16701"
+      "0efe84da93326d2b4b0e",
+      "9696b42a96047bc36da9",
+      "4421b7a7b91f522de01f",
+      "12e6550d0208f0ec935f"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "9696b42a96047bc36da9",
-      "d53fd6cde01805ce40a4",
-      "8da7d22a515b670675c2",
-      "7fe931fb2edda5c16701"
+      "1caaf8943679cdb717fc",
+      "1322ac55921627ca54ba",
+      "0804c770a87bee247390",
+      "9cf715595d2aacf78095"
     ],
     "upcoming": [
+      "0efe84da93326d2b4b0e",
       "9696b42a96047bc36da9",
       "4421b7a7b91f522de01f",
-      "d53fd6cde01805ce40a4",
-      "8da7d22a515b670675c2",
-      "7fe931fb2edda5c16701"
+      "f83278500bcc11989ae8",
+      "fc52d667d4d1a63b66e4"
     ],
     "new": [
-      "1b778975d6ecfb10f861",
-      "4ae11d0f42375cd09f1f",
-      "d53fd6cde01805ce40a4",
-      "115b6debc2ac408229f0",
-      "8da7d22a515b670675c2"
+      "1caaf8943679cdb717fc",
+      "0efe84da93326d2b4b0e",
+      "1322ac55921627ca54ba",
+      "0804c770a87bee247390",
+      "9cf715595d2aacf78095"
     ]
   },
   "heads_up": [
     {
-      "event_id": "d53fd6cde01805ce40a4",
+      "event_id": "0efe84da93326d2b4b0e",
       "days_until": 1
     },
     {
-      "event_id": "8da7d22a515b670675c2",
-      "days_until": 1
+      "event_id": "fc52d667d4d1a63b66e4",
+      "days_until": 3
     },
     {
-      "event_id": "7fe931fb2edda5c16701",
-      "days_until": 1
+      "event_id": "68f0c0af6aac6d321a14",
+      "days_until": 3
     }
   ],
   "heads_up_rules": {
@@ -336,5 +340,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "bac7717acdd5a4d13e570e0a081b5de402ffabdbb63401cf45c3fc642531e7ab"
+  "data_hash": "bfba91f2ede235c309fe85d920955258f967805d541d8899e8b85b855da94c2e"
 }
