@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T10:58:18+01:00",
+  "last_updated": "2026-12-19T19:13:34+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 13,
-  "events_collected": 568,
-  "events_after_deduplication": 545,
-  "stale_events": 92,
+  "sources_successful": 15,
+  "events_collected": 663,
+  "events_after_deduplication": 549,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -20,21 +20,17 @@
       "id": "shopping_munich",
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='stadt.muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ]
+      "status": "ok",
+      "events": 1,
+      "warnings": []
     },
     {
       "id": "weekly_markets",
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ConnectionError: HTTPSConnectionPool(host='maerkte-muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='maerkte-muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ]
+      "status": "ok",
+      "events": 91,
+      "warnings": []
     },
     {
       "id": "corso_leopold",
@@ -75,7 +71,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 306,
+      "events": 309,
       "warnings": []
     },
     {
@@ -155,38 +151,38 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "1caaf8943679cdb717fc",
-      "1322ac55921627ca54ba",
-      "0804c770a87bee247390",
-      "9cf715595d2aacf78095"
+      "8baea3f3df9e42fd7b08",
+      "ec2cff91079519308967",
+      "8da7d22a515b670675c2",
+      "2122b2c6969b60b798dd"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
       "0efe84da93326d2b4b0e",
+      "2e983bd542476abad89c",
       "9696b42a96047bc36da9",
-      "4421b7a7b91f522de01f",
-      "12e6550d0208f0ec935f"
+      "4421b7a7b91f522de01f"
     ],
     "weekend": [
       "cee8ca092aada06e07ed",
-      "1caaf8943679cdb717fc",
-      "1322ac55921627ca54ba",
-      "0804c770a87bee247390",
-      "9cf715595d2aacf78095"
+      "0efe84da93326d2b4b0e",
+      "ec2cff91079519308967",
+      "8da7d22a515b670675c2",
+      "2122b2c6969b60b798dd"
     ],
     "upcoming": [
       "0efe84da93326d2b4b0e",
+      "2e983bd542476abad89c",
+      "6d43bc1d2e316874ba13",
       "9696b42a96047bc36da9",
-      "4421b7a7b91f522de01f",
-      "f83278500bcc11989ae8",
-      "fc52d667d4d1a63b66e4"
+      "4421b7a7b91f522de01f"
     ],
     "new": [
-      "1caaf8943679cdb717fc",
       "0efe84da93326d2b4b0e",
-      "1322ac55921627ca54ba",
-      "0804c770a87bee247390",
-      "9cf715595d2aacf78095"
+      "2e983bd542476abad89c",
+      "ec2cff91079519308967",
+      "8da7d22a515b670675c2",
+      "2122b2c6969b60b798dd"
     ]
   },
   "heads_up": [
@@ -195,11 +191,11 @@
       "days_until": 1
     },
     {
-      "event_id": "fc52d667d4d1a63b66e4",
-      "days_until": 3
+      "event_id": "2e983bd542476abad89c",
+      "days_until": 1
     },
     {
-      "event_id": "68f0c0af6aac6d321a14",
+      "event_id": "fc52d667d4d1a63b66e4",
       "days_until": 3
     }
   ],
@@ -340,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "bfba91f2ede235c309fe85d920955258f967805d541d8899e8b85b855da94c2e"
+  "data_hash": "1dcb2b890a238b349a86e9f86d4b0c29d10491c557b5d3dc83f63a5e836fdd2f"
 }
