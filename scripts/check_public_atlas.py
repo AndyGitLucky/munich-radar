@@ -32,6 +32,60 @@ def endpoint(directory,url):
     finally:server.shutdown();server.server_close()
 
 
+def check_desktop_events(browser, base):
+    # Two sources for one performance, a later show and a different venue.
+    now = '2026-09-25T12:00:00+02:00'
+    def listing(index, place, hour):
+        source = {'name': f'Quelle {index}', 'url': f'https://example.org/{index}'}
+        return dict(id=f'{index:020x}', title='Loud & Open', series_id=str(index),
+                    source_name=source['name'], source_url=source['url'], sources=[source],
+                    start=f'2026-09-25T{hour}:00:00+02:00', end=None, location_name=place,
+                    category='concert', tags=[], relevance_reasons=[], discovered_at=now,
+                    address=None, all_day=False, status='scheduled', relevance_score=100-index)
+
+    events = [listing(1, None, 19), listing(2, 'Stadtbibliothek im HP8', 19),
+              listing(3, 'Stadtbibliothek im HP8', 21), listing(4, 'Anderer Konzertsaal', 19)]
+    events[1].update(title='LOUD  & Open', end='2026-09-25T20:00:00+02:00')
+    page = browser.new_page(viewport={'width':1440,'height':960}, timezone_id='Europe/Berlin')
+    page.clock.install(time=datetime.fromisoformat(now))
+    page.route('**/data/events.json', lambda route: route.fulfill(json=events))
+    page.goto(base)
+    page.wait_for_selector('.prototype-label:visible')
+    assert page.locator('.prototype-label').count() == 3
+    assert page.locator('.prototype-label .atlas-unmapped').count() == 1
+    assert page.evaluate('__isarSelection.candidates.length') == 3
+    card = page.locator(f'.prototype-label[data-event-id="{events[1]["id"]}"]')
+    assert card.locator('.atlas-unmapped').count() == 0
+    card.locator('.atlas-open').click()
+    dialog = page.locator('#prototype-detail')
+    assert dialog.locator('.source-label a').count() == 2
+    assert dialog.locator('[data-gpx-id]').is_enabled()
+    for width,height in [(1440,960),(1024,768),(701,720)]:
+        page.set_viewport_size({'width':width,'height':height})
+        page.wait_for_function('__atlasMap.getSize().x===innerWidth')
+        page.evaluate('() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))')
+        assert dialog.evaluate("""el => {
+            const box = el.getBoundingClientRect();
+            return Math.abs(box.left + box.right - innerWidth) <= 2 &&
+              box.top + box.bottom > innerHeight && box.bottom <= innerHeight &&
+              el.scrollWidth <= el.clientWidth &&
+              [...document.querySelectorAll('.prototype-label:not([hidden])')].every(card => {
+                const other = card.getBoundingClientRect();
+                return other.right <= box.left || other.left >= box.right;
+              });
+        }"""), (width,dialog.bounding_box())
+    dialog.locator('.sheet-close').click()
+    # A bookmark made before the fix still opens the mapped listing.
+    page.evaluate('event => RadarPersonal.toggle(event)',events[0])
+    page.reload()
+    page.wait_for_selector('.prototype-label:visible')
+    saved = page.locator(f'.prototype-label[data-event-id="{events[0]["id"]}"]')
+    assert saved.locator('.atlas-save').get_attribute('aria-pressed') == 'true'
+    assert saved.locator('.atlas-unmapped').count() == 0
+    assert page.evaluate('RadarPersonal.all().map(e => e.location_name)') == ['Stadtbibliothek im HP8']
+    page.close()
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--directory',type=Path,default=Path('dist'))
@@ -182,6 +236,8 @@ def main():
         assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
         assert not errors,errors
         assert not missing,missing
+        if not args.url:
+            check_desktop_events(browser, base)
         browser.close()
     save(output/f'{args.browser}-checks.json',{'status':'passed','url':args.url,'release':expected['release'],
          'projectSubpath':True,'originalEventViewAndRecommendations':True,'nativeTiles':True,

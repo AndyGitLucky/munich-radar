@@ -56,6 +56,46 @@
     }
     return Date.parse(event.end) <= now.getTime();
   }
+  // Two feeds can list the same performance under different IDs. Resolve it
+  // before ranking so the second listing doesn't consume a recommendation.
+  function combineListings(items) {
+    const groups = new Map();
+    for (const item of items) {
+      const start = Date.parse(item.start);
+      if (!Number.isFinite(start) || item.status !== "scheduled") continue;
+      const title = item.title.normalize("NFKC").trim().replace(/\s+/g," ").toLocaleLowerCase("de");
+      const key = JSON.stringify([title,start,item.all_day]);
+      if (!groups.has(key)) groups.set(key,[]);
+      groups.get(key).push(item);
+    }
+    const replacements = new Map();
+    for (const group of groups.values()) {
+      if (group.length < 2) continue;
+      const mapped = group.filter(item => RadarMap.locate(item));
+      if (mapped.length !== 1) continue;
+      const venue = mapped[0];
+      // An unrecognised named venue may be a different performance.
+      const matches = group.filter(item => {
+        const name = item.location_name?.trim();
+        return item === venue || (!item.address && (!name || /^(ort )?(noch )?(offen|unbekannt)$/i.test(name)));
+      });
+      const ends = new Set(matches.filter(item => item.end).map(item => Date.parse(item.end)));
+      if (matches.length < 2 || ends.size > 1) continue;
+      const preferred = matches.reduce((a,b) => a.relevance_score >= b.relevance_score ? a : b);
+      // Keep an existing bookmark attached even if it came from the other feed.
+      const saved = matches.find(item => personal.has(item.id));
+      const fact = field => preferred[field] ?? matches.find(item => item[field] != null)?.[field] ?? null;
+      const sources = new Map(matches.flatMap(item => item.sources).map(source => [source.url,source]));
+      for (const item of matches) replacements.set(item,null);
+      replacements.set(preferred,{
+        ...preferred, id:saved?.id || venue.id, location_name:venue.location_name, address:venue.address,
+        district:venue.district, end:fact("end"), sources:[...sources.values()],
+        tags:[...new Set(matches.flatMap(item => item.tags))],
+        is_free:fact("is_free"), family_friendly:fact("family_friendly"), description:fact("description")
+      });
+    }
+    return items.map(item => replacements.has(item) ? replacements.get(item) : item).filter(Boolean);
+  }
   function selected(candidates, now, today) {
     const sources = new Map(), series = new Map(), result = [];
     const ranked = candidates.filter(e => !ended(e,now,today)).sort((a,b) => b.relevance_score-a.relevance_score || a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
@@ -423,6 +463,7 @@
         if (!response.ok) throw new Error("Places unavailable");
         RadarMap.setPlaces(await response.json()); placesLoaded = true;
       } catch {placesLoaded = false;}
+      if (placesLoaded) events = combineListings(events);
       personal.refresh(events);
       renderInterests();
       const sources=$("#sources"); sources.replaceChildren();
