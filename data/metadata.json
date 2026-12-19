@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T19:22:57+01:00",
+  "last_updated": "2026-12-19T20:40:15+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
-  "events_collected": 663,
-  "events_after_deduplication": 549,
-  "stale_events": 0,
+  "events_collected": 353,
+  "events_after_deduplication": 548,
+  "stale_events": 251,
   "sources": [
     {
       "id": "oktoberfest",
@@ -36,18 +36,16 @@
       "id": "corso_leopold",
       "name": "Corso Leopold",
       "url": "https://www.corso-leopold.de/",
-      "status": "error",
+      "status": "ok",
       "events": 0,
-      "warnings": [
-        "ValueError: Keine eindeutige Festival-Ausgabe im Seitentitel"
-      ]
+      "warnings": []
     },
     {
       "id": "gasteig",
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 7,
+      "events": 6,
       "warnings": []
     },
     {
@@ -70,9 +68,11 @@
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 309,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ValueError: Keine datierten Kalendereinträge gefunden"
+      ]
     },
     {
       "id": "stadtbibliothek",
@@ -152,9 +152,9 @@
     "today": [
       "cee8ca092aada06e07ed",
       "8baea3f3df9e42fd7b08",
-      "ec2cff91079519308967",
       "8da7d22a515b670675c2",
-      "2122b2c6969b60b798dd"
+      "621e7e06bce8c7a8a93b",
+      "b3895e3046a5ce0bc79e"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -166,9 +166,9 @@
     "weekend": [
       "cee8ca092aada06e07ed",
       "0efe84da93326d2b4b0e",
-      "ec2cff91079519308967",
       "8da7d22a515b670675c2",
-      "2122b2c6969b60b798dd"
+      "621e7e06bce8c7a8a93b",
+      "b3895e3046a5ce0bc79e"
     ],
     "upcoming": [
       "0efe84da93326d2b4b0e",
@@ -180,9 +180,9 @@
     "new": [
       "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "ec2cff91079519308967",
       "8da7d22a515b670675c2",
-      "2122b2c6969b60b798dd"
+      "621e7e06bce8c7a8a93b",
+      "6d43bc1d2e316874ba13"
     ]
   },
   "heads_up": [
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "fc0193687e9c8415024beee9f0bba743cf8477d9d2188a0cc170f14475ecad18"
+  "data_hash": "d0530f8317728a7bfa5c37f78a1a2b75ad19c37b773676ace8f20443a394194b"
 }
