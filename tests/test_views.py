@@ -83,4 +83,6 @@ def test_reviewed_venue_aliases_are_unambiguous():
             assert key and key not in aliases
             aliases.add(key)
     assert {"backstage","marienplatz in münchen","museum fünf kontinente","botanischer garten"} <= aliases
-    assert "diverse orte in münchen" not in aliases
+    assert {"johannissaal", "bahnwärter thiel", "stadtbibliothek waldtrudering",
+            "georg-birk/ petra-kelly-straße", "züricher/ ecke winterthurer str."} <= aliases
+    assert aliases.isdisjoint({"diverse orte in münchen", "diverse orte in bayern", "in mehreren bibliotheken"})

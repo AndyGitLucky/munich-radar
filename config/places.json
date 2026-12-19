@@ -1670,6 +1670,178 @@
       "approximate": true,
       "source_url": "https://www.openstreetmap.org/node/3757065613",
       "checked_at": "2026-12-18"
+    },
+    {
+      "id": "osm-node-1337302617",
+      "name": "Johannissaal im Schloss Nymphenburg",
+      "aliases": [
+        "Johannissaal",
+        "Johannissaal im Schloss Nymphenburg"
+      ],
+      "lat": 48.1599654,
+      "lon": 11.5052327,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/1337302617",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-1188082132",
+      "name": "Bahnwärter Thiel",
+      "aliases": [
+        "Bahnwärter Thiel"
+      ],
+      "lat": 48.1222748,
+      "lon": 11.5548426,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/1188082132",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-node-291424303",
+      "name": "Stadtbibliothek Waldtrudering",
+      "aliases": [
+        "Stadtbibliothek Waldtrudering"
+      ],
+      "lat": 48.1122188,
+      "lon": 11.7065929,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/291424303",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-node-309292496",
+      "name": "Stadtbibliothek Hasenbergl",
+      "aliases": [
+        "Stadtbibliothek Hasenbergl"
+      ],
+      "lat": 48.2134119,
+      "lon": 11.5572469,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/309292496",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-node-348051346",
+      "name": "Stadtbibliothek Neuperlach",
+      "aliases": [
+        "Stadtbibliothek Neuperlach"
+      ],
+      "lat": 48.1018336,
+      "lon": 11.6442738,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/node/348051346",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-47515468",
+      "name": "Asamkirche",
+      "aliases": [
+        "Asamkirche"
+      ],
+      "lat": 48.1352103,
+      "lon": 11.5695229,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/47515468",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-36943165",
+      "name": "Jesuitenkirche St. Michael",
+      "aliases": [
+        "Jesuitenkirche St. Michael"
+      ],
+      "lat": 48.1389266,
+      "lon": 11.5704194,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/36943165",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-29257470",
+      "name": "Maria-Schutz-Kirche Pasing",
+      "aliases": [
+        "Maria-Schutz-Kirche Pasing"
+      ],
+      "lat": 48.1443435,
+      "lon": 11.4621258,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/way/29257470",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-28851253",
+      "name": "St. Markus",
+      "aliases": [
+        "St. Markus"
+      ],
+      "lat": 48.1460981,
+      "lon": 11.5743622,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/28851253",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-152093774",
+      "name": "Herz-Jesu-Kirche",
+      "aliases": [
+        "Herz-Jesu-Kirche"
+      ],
+      "lat": 48.1563722,
+      "lon": 11.5287505,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/152093774",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-way-4239284",
+      "name": "St. Matthäus am Sendlinger Tor",
+      "aliases": [
+        "St. Matthäus",
+        "St. Matthäus am Sendlinger Tor"
+      ],
+      "lat": 48.1331902,
+      "lon": 11.5648182,
+      "approximate": false,
+      "source_url": "https://www.openstreetmap.org/way/4239284",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-relation-6732402",
+      "name": "AMUSEUM of Contemporary Art",
+      "aliases": [
+        "AMUSEUM of Contemporary Art"
+      ],
+      "lat": 48.1488616,
+      "lon": 11.5793416,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/relation/6732402",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-node-4171890383",
+      "name": "Wochenmarkt Schwabing West",
+      "aliases": [
+        "Georg-Birk/ Petra-Kelly-Straße",
+        "Wochenmarkt Schwabing West"
+      ],
+      "lat": 48.1635188,
+      "lon": 11.5570147,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/4171890383",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "osm-node-1628989295",
+      "name": "Wochenmarkt Fürstenried Ost",
+      "aliases": [
+        "Züricher/ Ecke Winterthurer Str.",
+        "Wochenmarkt Fürstenried Ost"
+      ],
+      "lat": 48.095013,
+      "lon": 11.4966436,
+      "approximate": true,
+      "source_url": "https://www.openstreetmap.org/node/1628989295",
+      "checked_at": "2026-12-19"
     }
   ]
 }

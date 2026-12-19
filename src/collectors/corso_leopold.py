@@ -25,12 +25,33 @@ class CorsoLeopoldCollector(EventCollector):
                 return urlunsplit((target.scheme, target.netloc, target.path, "", ""))
         raise ValueError("Kein aktueller Corso-Programmlink gefunden")
 
+    def _program_pending(self, soup: BeautifulSoup, url: str) -> bool:
+        # A dated invitation replaces the regular programme before publication.
+        # Never treat a partial timetable or a different edition as an empty feed.
+        headings = [node.get_text(" ", strip=True) for node in soup.select("h2")]
+        notices = [text for text in headings if "Programm ist in Arbeit" in text]
+        if len(notices) != 1 or "Musik Ende" in soup.get_text(" ", strip=True):
+            return False
+        notice = re.match(r"(\d{1,2})\./(\d{1,2})\.\s+(\w+)\s+(20\d{2})\s*\|\s*Das Programm ist in Arbeit\b",
+                          notices[0])
+        if not notice:
+            return False
+        first, last, month, year = notice.groups()
+        if month not in MONTHS or urlsplit(url).path != f"/cl/programm/{year}-{month}.php":
+            return False
+        start = datetime(int(year), MONTHS[month], int(first)).date()
+        return self.now.date() < start <= start.replace(day=int(last))
+
     def parse(self, html: str, url: str) -> list[RawEvent]:
+        self.empty_is_valid = False
         soup = BeautifulSoup(html, "html.parser")
         heading = soup.select_one("h1")
         title = heading.get_text(" ", strip=True) if heading else ""
         edition = re.fullmatch(r"Corso Leopold (\w+) (20\d{2})", title)
         if not edition:
+            if self._program_pending(soup, url):
+                self.empty_is_valid = True
+                return []
             raise ValueError("Keine eindeutige Festival-Ausgabe im Seitentitel")
         edition_month, year = edition.groups()
         intro = next((node for node in soup.select(".elementText")

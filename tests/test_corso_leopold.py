@@ -11,6 +11,9 @@ from src.views import classify, select
 
 ROOT = Path(__file__).parents[1]
 URL = "https://www.corso-leopold.de/cl/programm/2026-September.php"
+PENDING_URL = "https://www.corso-leopold.de/cl/programm/2027-Mai.php"
+PENDING = """<h1>Du willst auch dabei sein?</h1>
+<h2>08./09. Mai 2027 | Das Programm ist in Arbeit. Diesmal mit Dir?</h2>"""
 
 
 @pytest.fixture
@@ -44,6 +47,27 @@ def test_discovers_current_edition_without_fixed_year_or_archive():
 def test_rejects_external_program_link():
     with pytest.raises(ValueError):
         CorsoLeopoldCollector.program_url('<a href="https://other.example/cl/programm/fake.php">Corso Leopold Mai 2027</a>', "https://www.corso-leopold.de/")
+
+
+def test_future_program_in_preparation_has_no_invented_hours(collector, html):
+    assert collector.parse(PENDING, PENDING_URL) == []
+    assert collector.empty_is_valid and not collector.warnings
+    assert len(collector.parse(html, URL)) == 2
+    assert not collector.empty_is_valid
+
+
+@pytest.mark.parametrize("page,url", [
+    (PENDING, URL),
+    (PENDING.replace("08./09.", "09./08."), PENDING_URL),
+    (PENDING.replace("2027", "2026"), PENDING_URL.replace("2027", "2026")),
+    (PENDING.replace("in Arbeit", "online"), PENDING_URL),
+    (PENDING + PENDING, PENDING_URL),
+    (PENDING + "<p>Musik Ende 23:00 Uhr</p>", PENDING_URL),
+])
+def test_unclear_program_is_still_an_error(collector, page, url):
+    with pytest.raises(ValueError):
+        collector.parse(page, url)
+    assert not collector.empty_is_valid
 
 
 def test_partial_schedule_fails_instead_of_inventing_hours(collector, html):
