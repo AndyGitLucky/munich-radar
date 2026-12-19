@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T19:13:34+01:00",
+  "last_updated": "2026-12-19T19:22:57+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 15,
@@ -336,5 +336,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "1dcb2b890a238b349a86e9f86d4b0c29d10491c557b5d3dc83f63a5e836fdd2f"
+  "data_hash": "fc0193687e9c8415024beee9f0bba743cf8477d9d2188a0cc170f14475ecad18"
 }
