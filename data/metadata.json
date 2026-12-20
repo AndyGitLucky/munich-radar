@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T11:01:37+01:00",
+  "last_updated": "2026-12-20T16:12:47+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 16,
-  "events_collected": 688,
-  "events_after_deduplication": 540,
+  "events_collected": 657,
+  "events_after_deduplication": 539,
   "stale_events": 0,
   "sources": [
     {
@@ -45,7 +45,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 7,
+      "events": 6,
       "warnings": []
     },
     {
@@ -69,7 +69,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 337,
+      "events": 307,
       "warnings": []
     },
     {
@@ -171,9 +171,9 @@
     "upcoming": [
       "cba5ec46fcfc1f6558a2",
       "bf783cc4b63f5c584cf6",
+      "6d43bc1d2e316874ba13",
       "f83278500bcc11989ae8",
-      "68f0c0af6aac6d321a14",
-      "98c9fd8c0a287dc5f1df"
+      "68f0c0af6aac6d321a14"
     ],
     "new": [
       "0efe84da93326d2b4b0e",
@@ -334,5 +334,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "29317646822a70a9ab60b84b009f801577ba1a24c51da0ab3a8a1161e2cbb7f6"
+  "data_hash": "6b373573fc1e9e4b3d534dbd06850b7ea3e329eb224d45db2425c92290c79094"
 }
