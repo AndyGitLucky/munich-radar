@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T19:15:38+01:00",
+  "last_updated": "2026-12-20T23:15:40+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 16,
-  "events_collected": 660,
-  "events_after_deduplication": 539,
+  "events_collected": 661,
+  "events_after_deduplication": 540,
   "stale_events": 0,
   "sources": [
     {
@@ -69,7 +69,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 310,
+      "events": 311,
       "warnings": []
     },
     {
@@ -148,39 +148,39 @@
   },
   "views": {
     "today": [
-      "2e983bd542476abad89c",
       "cee8ca092aada06e07ed",
-      "a86717775a25eee8c40b",
-      "a7258683af52fbb10de2",
-      "ab317b95f552e2369701"
+      "b17e04d53c9eb05ced76",
+      "42e1510dfaa1bc279a37",
+      "0b5c6ac2a19ebbe7730d",
+      "cf162c758633d1756a68"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
       "cba5ec46fcfc1f6558a2",
-      "bf783cc4b63f5c584cf6",
       "f83278500bcc11989ae8",
+      "bf783cc4b63f5c584cf6",
       "ef24a8a645c7f88cee80"
     ],
     "weekend": [
-      "2e983bd542476abad89c",
       "cee8ca092aada06e07ed",
-      "a86717775a25eee8c40b",
-      "a7258683af52fbb10de2",
-      "ab317b95f552e2369701"
+      "b17e04d53c9eb05ced76",
+      "42e1510dfaa1bc279a37",
+      "0b5c6ac2a19ebbe7730d",
+      "cf162c758633d1756a68"
     ],
     "upcoming": [
-      "cba5ec46fcfc1f6558a2",
-      "bf783cc4b63f5c584cf6",
+      "003255876396fff5282e",
+      "3a7b7b96aa5d96ffdf0c",
       "6d43bc1d2e316874ba13",
       "f83278500bcc11989ae8",
       "68f0c0af6aac6d321a14"
     ],
     "new": [
-      "2e983bd542476abad89c",
-      "cba5ec46fcfc1f6558a2",
-      "a86717775a25eee8c40b",
+      "003255876396fff5282e",
+      "3a7b7b96aa5d96ffdf0c",
       "6d43bc1d2e316874ba13",
-      "bf783cc4b63f5c584cf6"
+      "f83278500bcc11989ae8",
+      "68f0c0af6aac6d321a14"
     ]
   },
   "heads_up": [
@@ -334,5 +334,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "b4b92c2cdc7c2c75f64f40471ee63256efa476479bf8b42f9cd8daabd114055b"
+  "data_hash": "19bd325f7143c15cd02a0a17c8506b3534f2164228afc739466455eaba6a40fd"
 }
