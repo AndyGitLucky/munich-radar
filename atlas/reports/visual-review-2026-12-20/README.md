@@ -17,6 +17,17 @@ Die lokale Freigabe `922575a0d88baf9a` ändert 12.292 Pixel im festgelegten Auss
 
 Der aktive lokale Release `e06c782029327438` enthält beide Überarbeitungen. Die Reihenfolge für eine Rückkehr führt über `d5d671fe60085ed1` mit der Olympiapark-Korrektur zu `922575a0d88baf9a`, dem Stand vor beiden Änderungen. Die Pixelvergleiche der montierten Karten ergaben Änderungen ausschließlich in den freigegebenen Bearbeitungsflächen. Bei der Auslieferungsprüfung blieben alle 48 geschützten Wahrzeichen und die Wolkenmasken vollständig erhalten.
 
+## Öffentliche Freigabe am 20. Dezember 2026
+
+GitHub Pages liefert `e06c782029327438` aus. Das Paket `atlas-e06c782029327438-web-01.zip` umfasst 849.916.014 Bytes. Seine SHA-256-Prüfsumme `3f9f55668481193fee1a93fbf7601705a0115fc5dcbc2c9452bf97a5b03b1b4e` stimmt mit dem GitHub-Release-Asset und dem öffentlichen Manifest überein. Die CI-Prüfungen und der anschließende WebKit-Test direkt auf der veröffentlichten Website waren erfolgreich. [Veröffentlichte Karte](https://andygitlucky.github.io/munich-radar/) · [GitHub-Release](https://github.com/AndyGitLucky/munich-radar/releases/tag/atlas-e06c782029327438-web-01) · [Veröffentlichungslauf](https://github.com/AndyGitLucky/munich-radar/actions/runs/50641970936)
+
+```powershell
+.\.venv\Scripts\python.exe -m src.map_pipeline bundle --output atlas/distributions/atlas-e06c782029327438-web-01.zip
+.\.venv\Scripts\python.exe -m src.build --atlas --atlas-archive atlas/distributions/atlas-e06c782029327438-web-01.zip
+.\.venv\Scripts\python.exe scripts/check_public_atlas.py --browser webkit
+.\.venv\Scripts\python.exe scripts/check_public_atlas.py --browser webkit --directory .cache/live-atlas-e06c782029327438 --url 'https://andygitlucky.github.io/munich-radar/'
+```
+
 ## Weitere geprüfte Auffälligkeiten
 
 | Kacheln | Entscheidung nach Vergleich mit den ursprünglichen geografischen Vorlagen |
