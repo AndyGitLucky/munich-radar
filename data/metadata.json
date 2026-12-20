@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T16:12:47+01:00",
+  "last_updated": "2026-12-20T19:15:38+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 16,
-  "events_collected": 657,
+  "events_collected": 660,
   "events_after_deduplication": 539,
   "stale_events": 0,
   "sources": [
@@ -69,7 +69,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 307,
+      "events": 310,
       "warnings": []
     },
     {
@@ -148,11 +148,11 @@
   },
   "views": {
     "today": [
-      "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "ce8a2fdb3ab8cbd58460",
-      "d886f4046f8edeb53274",
-      "0c03472f5a6cfa293403"
+      "cee8ca092aada06e07ed",
+      "a86717775a25eee8c40b",
+      "a7258683af52fbb10de2",
+      "ab317b95f552e2369701"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -162,11 +162,11 @@
       "ef24a8a645c7f88cee80"
     ],
     "weekend": [
-      "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "ce8a2fdb3ab8cbd58460",
-      "d886f4046f8edeb53274",
-      "0c03472f5a6cfa293403"
+      "cee8ca092aada06e07ed",
+      "a86717775a25eee8c40b",
+      "a7258683af52fbb10de2",
+      "ab317b95f552e2369701"
     ],
     "upcoming": [
       "cba5ec46fcfc1f6558a2",
@@ -176,11 +176,11 @@
       "68f0c0af6aac6d321a14"
     ],
     "new": [
-      "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "ce8a2fdb3ab8cbd58460",
-      "d886f4046f8edeb53274",
-      "0c03472f5a6cfa293403"
+      "cba5ec46fcfc1f6558a2",
+      "a86717775a25eee8c40b",
+      "6d43bc1d2e316874ba13",
+      "bf783cc4b63f5c584cf6"
     ]
   },
   "heads_up": [
@@ -334,5 +334,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "6b373573fc1e9e4b3d534dbd06850b7ea3e329eb224d45db2425c92290c79094"
+  "data_hash": "b4b92c2cdc7c2c75f64f40471ee63256efa476479bf8b42f9cd8daabd114055b"
 }
