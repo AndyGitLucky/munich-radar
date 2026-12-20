@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T22:59:55+01:00",
+  "last_updated": "2026-12-20T11:01:37+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 16,
-  "events_collected": 663,
-  "events_after_deduplication": 549,
+  "events_collected": 688,
+  "events_after_deduplication": 540,
   "stale_events": 0,
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
       "status": "ok",
-      "events": 91,
+      "events": 87,
       "warnings": []
     },
     {
@@ -61,7 +61,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 56,
+      "events": 58,
       "warnings": []
     },
     {
@@ -69,7 +69,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 309,
+      "events": 337,
       "warnings": []
     },
     {
@@ -77,7 +77,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -85,7 +85,7 @@
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
       "status": "ok",
-      "events": 2,
+      "events": 1,
       "warnings": []
     },
     {
@@ -101,7 +101,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 36,
+      "events": 35,
       "warnings": []
     },
     {
@@ -148,53 +148,53 @@
   },
   "views": {
     "today": [
-      "cee8ca092aada06e07ed",
-      "a6fa74cad94629e31f8e",
-      "8da7d22a515b670675c2",
-      "b3895e3046a5ce0bc79e",
-      "6fb3fbddc52bf4c55108"
+      "0efe84da93326d2b4b0e",
+      "2e983bd542476abad89c",
+      "ce8a2fdb3ab8cbd58460",
+      "d886f4046f8edeb53274",
+      "0c03472f5a6cfa293403"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "0efe84da93326d2b4b0e",
-      "2e983bd542476abad89c",
-      "07e9fd4c9544cbd8266b",
-      "9696b42a96047bc36da9"
+      "cba5ec46fcfc1f6558a2",
+      "bf783cc4b63f5c584cf6",
+      "f83278500bcc11989ae8",
+      "ef24a8a645c7f88cee80"
     ],
     "weekend": [
-      "cee8ca092aada06e07ed",
-      "0efe84da93326d2b4b0e",
-      "8da7d22a515b670675c2",
-      "b3895e3046a5ce0bc79e",
-      "2e983bd542476abad89c"
-    ],
-    "upcoming": [
       "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "6d43bc1d2e316874ba13",
-      "07e9fd4c9544cbd8266b",
-      "9696b42a96047bc36da9"
+      "ce8a2fdb3ab8cbd58460",
+      "d886f4046f8edeb53274",
+      "0c03472f5a6cfa293403"
+    ],
+    "upcoming": [
+      "cba5ec46fcfc1f6558a2",
+      "bf783cc4b63f5c584cf6",
+      "f83278500bcc11989ae8",
+      "68f0c0af6aac6d321a14",
+      "98c9fd8c0a287dc5f1df"
     ],
     "new": [
       "0efe84da93326d2b4b0e",
       "2e983bd542476abad89c",
-      "8da7d22a515b670675c2",
-      "6d43bc1d2e316874ba13",
-      "07e9fd4c9544cbd8266b"
+      "ce8a2fdb3ab8cbd58460",
+      "d886f4046f8edeb53274",
+      "0c03472f5a6cfa293403"
     ]
   },
   "heads_up": [
     {
-      "event_id": "0efe84da93326d2b4b0e",
+      "event_id": "f83278500bcc11989ae8",
       "days_until": 1
     },
     {
-      "event_id": "2e983bd542476abad89c",
+      "event_id": "ef24a8a645c7f88cee80",
       "days_until": 1
     },
     {
-      "event_id": "07e9fd4c9544cbd8266b",
-      "days_until": 1
+      "event_id": "fd1f737ef24af2564663",
+      "days_until": 3
     }
   ],
   "heads_up_rules": {
@@ -334,5 +334,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "8aa0c87cda8bd4decd64971349ea4482f2a37041cd6edeed285c34258823bebb"
+  "data_hash": "29317646822a70a9ab60b84b009f801577ba1a24c51da0ab3a8a1161e2cbb7f6"
 }
