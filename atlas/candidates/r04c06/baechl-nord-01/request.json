@@ -1,0 +1,55 @@
+{
+  "id": "baechl-nord-01",
+  "tile": "r04c06",
+  "status": "visually rejected",
+  "task": "Correct the oversized invented river in the southeast of this tile. The entire broad turquoise ribbon and its wide gravel banks from about (800,870) down to the lower edge are dry land. Blend them into the existing olive tree belt, gardens and modest residential greens. Keep every existing road entry and connection at the same north-up position; bridge decks over the invented wide river can read as ordinary dry crossings without changing direction or spacing. The real Hartmannshofer Baechtl is only a hairline creek of about 2 or 3 native pixels, under foliage in the narrow green corridor to the west: its open northern end is at (720,1207), where it disappears into a culvert. From that end draw it gently south through (721,1241) at the map join and through (720,1254) at the native bottom edge. This brief creek is the only blue water in the edit region. Match the olive shade and tree detail directly beside the edited strip and preserve all outside features.",
+  "editRect": [
+    659,
+    831,
+    953,
+    1254
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r04c06.png",
+    "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r04c06.png",
+      "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+    },
+    {
+      "path": "baseline/references/59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed.png",
+      "sha256": "59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed"
+    },
+    {
+      "path": "baseline/images/r03c06.png",
+      "sha256": "eac700569863d2379ca050a275a017d20c8456ebd312b59d7e63c086d9b80518"
+    },
+    {
+      "path": "baseline/images/r04c05.png",
+      "sha256": "74e87e7e80ad13153e7b0891955cc03ff9c5b99e1e3a1754594e5663715178e7"
+    },
+    {
+      "path": "baseline/images/r04c07.png",
+      "sha256": "158071e893c8061a190d8ab7ed27da246d873687b1806b3494aed64a713d5029"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "48da4fbfd325292b4ba1f9d46e25ad1129e62ba89291bdfc6a9bf7c22fb554ea",
+  "created": "2026-12-20T14:15:07.173939+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-aa8bd582-c6ec-4686-b070-53817acb0c98.png",
+  "rawSha256": "da6042264c10daac7a283cd08a4a984358db438b01feba1d02a9a201920aacf9",
+  "imageSha256": "1b2bb939e685fa616d0eb1e135f8260fa354f2e3b3b86c9820a4a60a805eb696",
+  "qualitySha256": "143e410977e797b6833580db5276c5c9a3d70fc065a9bd07fab5a3c1a95de5c4",
+  "imported": "2026-12-20T14:20:59.369644+00:00",
+  "review": {
+    "decision": "reject",
+    "note": "The broad river is reduced, but the result still invents open water far north of the verified culvert and follows the old wide river bed.",
+    "imageSha256": "1b2bb939e685fa616d0eb1e135f8260fa354f2e3b3b86c9820a4a60a805eb696",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:28:04.824808+00:00"
+  }
+}

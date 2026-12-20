@@ -1,0 +1,56 @@
+{
+  "id": "lake-shore-01",
+  "tile": "r03c07",
+  "status": "visually accepted",
+  "task": "Replace only the conspicuous pale turquoise kidney-shaped side basin on the east side of the northern lake with finely painted parkland following the original geographic guide. Use a modest olive and sage meadow with loose clusters of small trees and keep the existing narrow cream shore path and its connections. The deep turquoise main lake must stay in the same position, with the same eastern shoreline and shape. Keep the existing path forks, trees on the perimeter, road entrances, houses, shadows and brush scale aligned to the edit target. Blend park texture into the original at all four edges.",
+  "editRect": [
+    438,
+    755,
+    603,
+    906
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r03c07.png",
+    "sha256": "64416338836b3fd3e444328df7ae968bf11388b4e95bd0b032cc2aceabb4dbd9",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r03c07.png",
+      "sha256": "64416338836b3fd3e444328df7ae968bf11388b4e95bd0b032cc2aceabb4dbd9"
+    },
+    {
+      "path": "baseline/references/9f9b08c3fe7617a6660280905c549b6679a351d1d9eb69308143531faf3e1885.png",
+      "sha256": "9f9b08c3fe7617a6660280905c549b6679a351d1d9eb69308143531faf3e1885"
+    },
+    {
+      "path": "baseline/images/r02c07.png",
+      "sha256": "dcd3d5944ae23d956cd55e7354136e895546e25f259af420fd49ce2d18442229"
+    },
+    {
+      "path": "baseline/images/r03c06.png",
+      "sha256": "eac700569863d2379ca050a275a017d20c8456ebd312b59d7e63c086d9b80518"
+    },
+    {
+      "path": "baseline/images/r03c08.png",
+      "sha256": "d4fde18ab2a64ef34c4ff59fb2fa43aa9102159c75790e98775f78ced6f82d42"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "72bce2486ee082d807cbbcabe66623f58767f26543fe3d11505688dde8adc09c",
+  "created": "2026-12-20T00:01:48.503198+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-0764b790-1ab6-4ab0-a4bf-d045a73b5b3f.png",
+  "rawSha256": "24a419ad951956e1326725d549b7fada06fb1521992f591d938af2b48ffa2a89",
+  "imageSha256": "2309477aceac28ac4849ff99899033a71159b68d29df9ecf07b247a5d50e365d",
+  "qualitySha256": "56b7e8074eb8ac08673ba3f6a3a2c80ba52f34b732a097d5e9bccaaafca1d6f4",
+  "imported": "2026-12-20T00:03:20.073827+00:00",
+  "previewRelease": "b01301b78baa2963",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the native bounded candidate against the original painting and geographic guide, and reviewed assembled release b01301b78baa2963 against 58c1cc3ca1979622 across all four adjoining sections. Olive meadow and individual trees replace the pale basin, with the main shoreline and cream path connections intact. Miniature tree scale, strokes and the surrounding olive palette match at map scale. The saturation warning is expected when pale sand and shallow water become vegetation; the new greens read as parkland in context. The checked masters differ at 24,878 pixels, all inside the approved rectangle, and the original source sections and cloud frame are retained.",
+    "imageSha256": "2309477aceac28ac4849ff99899033a71159b68d29df9ecf07b247a5d50e365d",
+    "allowWarnings": true,
+    "at": "2026-12-20T00:05:38.641939+00:00"
+  }
+}

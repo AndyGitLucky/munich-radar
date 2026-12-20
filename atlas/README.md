@@ -106,11 +106,16 @@ unveränderte Bodenbild (`ground.png`) und die Masken liegen beim Release.
 Ein früherer Release ohne Wolken lässt sich mit `rollback --release RELEASE_ID`
 vollständig zurückholen. Die Originalansicht bleibt die erste 75-Kachel-Karte.
 
-Die Überarbeitung vom 2026-11-02 ist als Release `58c1cc3ca1979622` lokal aktiv.
+Die Überarbeitung vom 2026-11-02 wurde als Release `58c1cc3ca1979622` festgehalten.
 [Vorher/Nachher und alle Bilddateien](reports/rework-2026-11-02/index.html),
 [tatsächliche Prompts, Befehle, Hashes und Freigaben](reports/rework-2026-11-02/audit.json).
 134 Tests sowie die zusätzliche Desktop-/Mobilprüfung und der vollständige
 Chromium-App-Test sind bestanden. Der Stand davor ist `3c9ad473da92be8a`.
+
+Release `e06c782029327438` enthält die Korrekturen vom 20.12.2026 am nördlichen
+Seeufer, in Zamdorf, im Olympiapark und am Hartmannshofer Bächl. Die
+[Sichtprüfung aller 75 Kacheln](reports/visual-review-2026-12-20/README.md)
+verlinkt die Vorher-Nachher-Vergleiche, Prüfprotokolle und Rücksetzstände.
 
 ## Rücksetzen und prüfen
 
@@ -201,7 +206,7 @@ Release-Metadaten und im Validierungsbericht. Diese Prüfung betraf den lokalen 
 
 ## Öffentliche Website auf dem Handy
 
-`python -m src.map_pipeline bundle --output atlas/distributions/atlas-58c1cc3ca1979622-web-01.zip`
+`python -m src.map_pipeline bundle --output atlas/distributions/atlas-e06c782029327438-web-01.zip`
 packt die bereits geprüften nativen Kacheln der aktuellen und ursprünglichen
 Karte, ihre Vorschauen und die ausgewählten Vergleichsdateien. Originalbilder,
 Event-Daten und Release-Master werden dabei nicht verändert. Das Paket und jede

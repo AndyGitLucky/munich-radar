@@ -1,0 +1,55 @@
+{
+  "id": "baechl-sued-01",
+  "tile": "r06c06",
+  "status": "visually accepted",
+  "task": "Near the north edge of Nymphenburg park, connect the narrow real Hartmannshofer Baechl through the wooded strip and beneath the big cream road into the existing small oval Kugelweiher. It is a quiet 2 to 4 pixel dark teal line, barely visible under miniature canopy. Use the existing olive brushwork and keep all crossings and road edges fixed. The line enters near x660 y190 at the atlas join, passes under the same road, meets the small pond at around (663,238), continues from the south of that pond via (669,275), (683,330), (673,371) and touches the upper shore of the existing Pagodenburger See around (689,423). Keep both existing ponds in their original places and size and texture. Leave buildings, paths, trees and terrain outside the narrow creek vicinity aligned. No broad open stream or new pond.",
+  "editRect": [
+    611,
+    125,
+    752,
+    447
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r06c06.png",
+    "sha256": "2e0d103832c2713572a51b285434c8ddc3695cd44393ec2ca0c3a27eecdde120",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r06c06.png",
+      "sha256": "2e0d103832c2713572a51b285434c8ddc3695cd44393ec2ca0c3a27eecdde120"
+    },
+    {
+      "path": "baseline/references/c2099126119aa3a5c2fcc3bae8d7d0de84241479615abc1646b9723840f61485.png",
+      "sha256": "c2099126119aa3a5c2fcc3bae8d7d0de84241479615abc1646b9723840f61485"
+    },
+    {
+      "path": "baseline/images/r05c06.png",
+      "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+    },
+    {
+      "path": "baseline/images/r06c05.png",
+      "sha256": "faf10546cf31f99d484c6eac3c2c5cf47ab19a6b592fbe6fde861aef48a582f5"
+    },
+    {
+      "path": "baseline/images/r06c07.png",
+      "sha256": "df3084c5aa12ba6e9448540fdaec6e803729c7bf1d05c99c1ae32f3cb3656fa0"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "f2a342b29ca17ec032f37aaeae56975d79dee8c4c866e922445db6949c798f5b",
+  "created": "2026-12-20T14:18:15.698565+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-8ea2025d-75f1-48f6-9e9b-d89e4ec5e22b.png",
+  "rawSha256": "25c21f9e5b75e2083e8bd05feef7eb404d4f85df42bcc76ca86ef9ec206eb971",
+  "imageSha256": "042dfe501140ec42f09429c35ebd6a911fc529e3892ea39cd3bf502525c25d75",
+  "qualitySha256": "b410d1b682ff968542bcebf7f6bd0f5280154fa08ab2db164bbca6d403ac07cd",
+  "imported": "2026-12-20T14:22:10.433174+00:00",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the south join against the updated middle section in e06c782029327438. The narrow creek passes beneath the road at Menzinger Strasse, and remains softly visible through the park toward the existing ponds. The ponds, fine paths and the scale of the surrounding grove were preserved.",
+    "imageSha256": "042dfe501140ec42f09429c35ebd6a911fc529e3892ea39cd3bf502525c25d75",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:33:39.610778+00:00"
+  }
+}

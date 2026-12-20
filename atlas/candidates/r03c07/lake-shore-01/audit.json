@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-20",
+  "tile": "r03c07",
+  "version": "lake-shore-01",
+  "localRelease": "b01301b78baa2963",
+  "previousLocalRelease": "58c1cc3ca1979622",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "prompt": "prompt.md",
+    "promptSha256": "72bce2486ee082d807cbbcabe66623f58767f26543fe3d11505688dde8adc09c",
+    "referencesInOrder": [
+      {
+        "path": "baseline/images/r03c07.png",
+        "sha256": "64416338836b3fd3e444328df7ae968bf11388b4e95bd0b032cc2aceabb4dbd9"
+      },
+      {
+        "path": "baseline/references/9f9b08c3fe7617a6660280905c549b6679a351d1d9eb69308143531faf3e1885.png",
+        "sha256": "9f9b08c3fe7617a6660280905c549b6679a351d1d9eb69308143531faf3e1885"
+      },
+      {
+        "path": "baseline/images/r02c07.png",
+        "sha256": "dcd3d5944ae23d956cd55e7354136e895546e25f259af420fd49ce2d18442229"
+      },
+      {
+        "path": "baseline/images/r03c06.png",
+        "sha256": "eac700569863d2379ca050a275a017d20c8456ebd312b59d7e63c086d9b80518"
+      },
+      {
+        "path": "baseline/images/r03c08.png",
+        "sha256": "d4fde18ab2a64ef34c4ff59fb2fa43aa9102159c75790e98775f78ced6f82d42"
+      }
+    ],
+    "transparentBackground": false,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "rawOutput": "raw.png",
+    "rawSha256": "24a419ad951956e1326725d549b7fada06fb1521992f591d938af2b48ffa2a89",
+    "boundedImage": "image.png",
+    "boundedImageSha256": "2309477aceac28ac4849ff99899033a71159b68d29df9ecf07b247a5d50e365d"
+  },
+  "commands": [
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "inspect"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "prepare",
+      "r03c07",
+      "lake-shore-01",
+      "--task",
+      "Replace only the conspicuous pale turquoise kidney-shaped side basin on the east side of the northern lake with finely painted parkland following the original geographic guide. Use a modest olive and sage meadow with loose clusters of small trees and keep the existing narrow cream shore path and its connections. The deep turquoise main lake must stay in the same position, with the same eastern shoreline and shape. Keep the existing path forks, trees on the perimeter, road entrances, houses, shadows and brush scale aligned to the edit target. Blend park texture into the original at all four edges.",
+      "--rect",
+      "438",
+      "755",
+      "603",
+      "906"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "import",
+      "r03c07",
+      "lake-shore-01",
+      "--image",
+      "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-0764b790-1ab6-4ab0-a4bf-d045a73b5b3f.png"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "preview",
+      "r03c07",
+      "lake-shore-01"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "review",
+      "r03c07",
+      "lake-shore-01",
+      "--decision",
+      "accept",
+      "--note",
+      "Reviewed the native bounded candidate against the original painting and geographic guide, and reviewed assembled release b01301b78baa2963 against 58c1cc3ca1979622 across all four adjoining sections. Olive meadow and individual trees replace the pale basin, with the main shoreline and cream path connections intact. Miniature tree scale, strokes and the surrounding olive palette match at map scale. The saturation warning is expected when pale sand and shallow water become vegetation; the new greens read as parkland in context. The checked masters differ at 24,878 pixels, all inside the approved rectangle, and the original source sections and cloud frame are retained.",
+      "--allow-warnings"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "activate-set",
+      "--candidate",
+      "r03c07",
+      "lake-shore-01",
+      "--release",
+      "b01301b78baa2963"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "scripts/check_atlas.py",
+      "--browser",
+      "chromium",
+      "--variant",
+      "painted"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "inspect"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "scripts/check_atlas.py",
+      "--browser",
+      "webkit",
+      "--variant",
+      "painted"
+    ]
+  ],
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the native bounded candidate against the original painting and geographic guide, and reviewed assembled release b01301b78baa2963 against 58c1cc3ca1979622 across all four adjoining sections. Olive meadow and individual trees replace the pale basin, with the main shoreline and cream path connections intact. Miniature tree scale, strokes and the surrounding olive palette match at map scale. The saturation warning is expected when pale sand and shallow water become vegetation; the new greens read as parkland in context. The checked masters differ at 24,878 pixels, all inside the approved rectangle, and the original source sections and cloud frame are retained.",
+    "imageSha256": "2309477aceac28ac4849ff99899033a71159b68d29df9ecf07b247a5d50e365d",
+    "allowWarnings": true,
+    "at": "2026-12-20T00:05:38.641939+00:00"
+  },
+  "checks": {
+    "nativeCandidateDiagnostics": {
+      "outsideEditMaxChannelDifference": 0,
+      "generatedInteriorMaxChannelDifference": 0,
+      "original": {
+        "saturation": 0.366212022838435,
+        "brightness": 0.660958631897471,
+        "detailContrast": 0.07201392913812271
+      },
+      "editTarget": {
+        "saturation": 0.366212022838435,
+        "brightness": 0.660958631897471,
+        "detailContrast": 0.07201392913812271
+      },
+      "candidate": {
+        "saturation": 0.5494631551195633,
+        "brightness": 0.6494626042269205,
+        "detailContrast": 0.06193478198903532
+      },
+      "saturationDifference": 0.18325113228112833,
+      "brightnessDifference": -0.011496027670550468,
+      "detailRatio": 0.8600389220569317,
+      "warnings": [
+        "Saturation differs by more than eight percentage points"
+      ],
+      "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+    },
+    "atlasRelease": {
+      "nativeChannelsCompared": 454719096,
+      "maximumNativeChannelDifference": 0,
+      "sourceCoresChecked": 75,
+      "protectedLandmarks": 48,
+      "unpaintedCityPixels": 0,
+      "cloudLayerChangeToCityPixels": 0
+    },
+    "beforeAfterMasterComparison": {
+      "oldRelease": "58c1cc3ca1979622",
+      "previewRelease": "b01301b78baa2963",
+      "changedSections": [
+        "r03c07"
+      ],
+      "frameIdentical": true,
+      "allowedMasterRect": [
+        5443,
+        2032,
+        5608,
+        2183
+      ],
+      "actualChangedPixelBounds": [
+        5443,
+        2032,
+        5608,
+        2183
+      ],
+      "changedPixels": 24878,
+      "changedPixelsOutsideEditRect": 0,
+      "oldMasterSha256": "2b06a6013811bc94e8efc6d3c11b575b8d1bd0c6e0feeb2970991ca85db53eba",
+      "newMasterSha256": "d75a56330af78f8895591a26dc85625abe11f2fef9cabcfc71f79da6b1f4dc53"
+    },
+    "beforeAfterMasterComparisonMethod": "Compared every RGBA pixel in 256-row strips in Python with Pillow and NumPy. Asserted every changed coordinate was inside the registered section rectangle and compared both release tile and frame selections.",
+    "inspectAfterActivation": "Passed. Original sources and selected versions intact.",
+    "webkit": "Passed. Painted atlas and event-app browser checks.",
+    "chromium": "Passed. Painted atlas and event-app browser checks."
+  },
+  "comparison": {
+    "path": "comparison.jpg",
+    "sha256": "85ebb768a0cc4b7c9d7ea3f32f6ceddec798225106c3ec9dc5c9008649d17fbb"
+  }
+}

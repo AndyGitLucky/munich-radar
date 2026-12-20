@@ -1,0 +1,55 @@
+{
+  "id": "olympia-south-field-01",
+  "tile": "r06c08",
+  "status": "visually accepted",
+  "task": "Correct the copied miniature Olympic venues and erroneous lake outside the south side of the actual Olympic Park. In the upper left remove the small duplicate tent-roof football oval around (260,130), the extra pale fabric pavilion below it around (315,240), and the broad invented blue S-shaped lake from about (331,90) through (467,270). This is dry land south of the real diagonal canal. Follow the registered guide for the diagonal road at lower left and the topographic neighborhood pattern: quiet small irregular blocks of low cream, terracotta and restrained warm-gray roofs and gardens in the west; a few simpler low buildings and open green grounds to the east. Include a small plain green sports field with an understated narrow path toward the southeast, without any stadium canopy or grandstands. Preserve the original treed margins, existing perimeter roads and their exact crossings, the actual canal at the top-left edge, the slim tower and its grounds at the right edge, and the original architecture outside this patch. Continue the northern edge with small olive trees, low buildings and fine paths, to mesh with the neighboring tile. At the southeast edge transition into existing buildings and fields. Keep the existing rich olive and miniature brushwork. No water band, copied tent roof, or new monument in the replacement area.",
+  "editRect": [
+    151,
+    47,
+    535,
+    366
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r06c08.png",
+    "sha256": "375670041ab9e8cb1c31fbc5d078c236096336c345d06653817287009f2cc41d",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r06c08.png",
+      "sha256": "375670041ab9e8cb1c31fbc5d078c236096336c345d06653817287009f2cc41d"
+    },
+    {
+      "path": "baseline/references/d13256ec46aef850ab652426e39a954ae7f9dafd4bf1fc0a7243be0565dcf767.png",
+      "sha256": "d13256ec46aef850ab652426e39a954ae7f9dafd4bf1fc0a7243be0565dcf767"
+    },
+    {
+      "path": "baseline/images/r05c08.png",
+      "sha256": "3e4a14288c21fe9a27a13a3b32f6ff4d3bd67e6ae30776e0559e0c5c34b3814f"
+    },
+    {
+      "path": "baseline/images/r06c07.png",
+      "sha256": "df3084c5aa12ba6e9448540fdaec6e803729c7bf1d05c99c1ae32f3cb3656fa0"
+    },
+    {
+      "path": "baseline/images/r06c09.png",
+      "sha256": "9e591b4144a7a11c9572e02f2d6e525d2253a7de94035627f6d5d56ceedad7db"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "34b3bc05d31cde873548a86d43076c19c44805680c302e1a2589da72fc6e761b",
+  "created": "2026-12-20T14:18:15.989600+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-59657d7f-62d5-49fe-a5cc-c821ed479391.png",
+  "rawSha256": "7f26cea108c2515464513a7ffa96815f678ab840d7e1eda917d814f481ee7e8e",
+  "imageSha256": "d93963aff169aad3fece77599ffda253367a510da0ff842645418adbefc14fea",
+  "qualitySha256": "d322749991ce43419de963c066f668c2932ff2d8578a90a123954e7570c3fb8c",
+  "imported": "2026-12-20T14:22:46.211784+00:00",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated open stadium and broad southern water band have become dry wooded ground, smaller buildings and a modest playfield. The tower, canal and perimeter roads remain continuous, with miniature scale and muted olive tones retained.",
+    "imageSha256": "d93963aff169aad3fece77599ffda253367a510da0ff842645418adbefc14fea",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:27:57.952684+00:00"
+  }
+}

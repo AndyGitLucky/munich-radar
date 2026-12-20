@@ -4,7 +4,7 @@ Eine kleine tägliche Auswahl aus Münchens offiziellen Veranstaltungskalendern.
 
 **Website:** [München Radar öffnen](https://andygitlucky.github.io/munich-radar/) · [GitHub-Repository](https://github.com/AndyGitLucky/munich-radar)
 
-**Illustrierte Karte:** [Originalkarte, Pipeline und einzelne Kacheln austauschen](atlas/README.md).
+**Illustrierte Karte:** [Originalkarte und Kartenpipeline](atlas/README.md) · [Sichtprüfung, Korrekturen und Vorher-Nachher-Vergleiche](atlas/reports/visual-review-2026-12-20/README.md).
 
 Die Website zeigt den gemalten Atlas mit Wolkenrand. Am Desktop passt sich der
 Startausschnitt den Empfehlungen an. Bis zu fünf cremefarbene Terminkarten

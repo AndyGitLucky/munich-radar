@@ -1,0 +1,312 @@
+{
+  "before": "922575a0d88baf9a",
+  "after": "d5d671fe60085ed1",
+  "approvedMasterRectangles": {
+    "r05c08": [
+      6077,
+      3990,
+      6357,
+      4159
+    ],
+    "r06c08": [
+      6052,
+      4012,
+      6436,
+      4331
+    ]
+  },
+  "pixelDifference": {
+    "total": 122815,
+    "withinEachRectangle": {
+      "r05c08": 47289,
+      "r06c08": 116677
+    },
+    "outsideApprovedRectangles": 0
+  },
+  "masterSha256": {
+    "922575a0d88baf9a": "8effdb56fc794087cb83344535b8c30c491351338e7e17ef5f9e1ad198ad2cd3",
+    "d5d671fe60085ed1": "1125e022b9bc6e3152c892703bfa42a7aec845bebee0ee2302f2c2aa4a63a13f"
+  },
+  "cloudFrameAndMasksIdentical": true,
+  "pipelineVerification": {
+    "nativeChannelsCompared": 454719096,
+    "nativeMaxChannelDifference": 0,
+    "protectedLandmarks": 48,
+    "sourceCoresChecked": 75,
+    "unpaintedCityPixels": 0
+  },
+  "candidates": [
+    {
+      "tile": "r05c08",
+      "version": "olympia-south-edge-01",
+      "request": "atlas/candidates/r05c08/olympia-south-edge-01/request.json",
+      "prompt": "atlas/candidates/r05c08/olympia-south-edge-01/prompt.md",
+      "promptSha256": "cc6430dddcdb1b3ce321eee9e5174a797422c158c8351a6a457c4bdcf8443ca5",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r05c08.png",
+          "sha256": "3e4a14288c21fe9a27a13a3b32f6ff4d3bd67e6ae30776e0559e0c5c34b3814f"
+        },
+        {
+          "path": "baseline/references/fbf1f6c30aafadf258eee99c32f1cdf2c084abe81a99f4c8590f20272d9d7be3.png",
+          "sha256": "fbf1f6c30aafadf258eee99c32f1cdf2c084abe81a99f4c8590f20272d9d7be3"
+        },
+        {
+          "path": "candidates/r04c08/transition-01/image.png",
+          "sha256": "565c9a624e526ce78ef4c2e26c4ba88a92c0709a427bcd7ba4dfa4a7ff0a9137"
+        },
+        {
+          "path": "baseline/images/r05c07.png",
+          "sha256": "b68e4e53b320c029ae6103b63f953a217047e5b1fccb230fe418e5f77735a0aa"
+        },
+        {
+          "path": "baseline/images/r05c09.png",
+          "sha256": "da22ad87c7040235570f2f00d7a665582d009738e93247b6c05829204e7c547f"
+        }
+      ],
+      "placementGuide": null,
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "1dfa8b39384cfe1eff0e2ad218e3b240d2f202670571fa73f36c3efa836f8cfb",
+      "imageSha256": "fbba639988d3e2ac22a15650b442dfcb2831751b5110c158197fdbb6c539b9ba",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r05c08",
+          "olympia-south-edge-01",
+          "--task",
+          "Along this tile lower edge remove the northern crown of the SMALL DUPLICATED football stadium south of the diagonal turquoise canal and close the invented widening water branch that leads south beside it. The original, large Olympiastadion well north of this edit and the real northern Olympic lake stay exactly as supplied. Preserve the real diagonal canal, its x/y shoreline and adjoining longitudinal paths. The old smaller crown and false south branch in x210..440 y965..1060 become a quiet landscaped edge just below the canal with olive tree belts, subtle paths and the first scattered low cream residential/workshop buildings farther south; roofs terracotta or restrained warm gray, same miniature scale. Keep actual canal continuously connected diagonally across the upper left of the edit, and its crossing, road endpoints and surrounding landscape aligned. Continue planting and low buildings south along the tile join near y985; no duplicate stadium canopies and no water flowing off the bottom of the edit.",
+          "--rect",
+          "176",
+          "921",
+          "456",
+          "1090"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r05c08",
+          "olympia-south-edge-01",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-ceaadf22-50ec-4afe-b769-e8e9024e0758.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r05c08",
+          "olympia-south-edge-01",
+          "--decision",
+          "accept",
+          "--note",
+          "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated southern stadium crown and the invented water lead-in are gone. The authentic stadium, upper lagoon and diagonal canal remain continuous. Olive detail and the seam to the south read coherently."
+        ]
+      },
+      "review": {
+        "decision": "accept",
+        "note": "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated southern stadium crown and the invented water lead-in are gone. The authentic stadium, upper lagoon and diagonal canal remain continuous. Olive detail and the seam to the south read coherently.",
+        "imageSha256": "fbba639988d3e2ac22a15650b442dfcb2831751b5110c158197fdbb6c539b9ba",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:27:57.784643+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.3615278537450483,
+          "brightness": 0.6585594119304526,
+          "detailContrast": 0.0697081258751088
+        },
+        "editTarget": {
+          "saturation": 0.3615278537450483,
+          "brightness": 0.6585594119304526,
+          "detailContrast": 0.0697081258751088
+        },
+        "candidate": {
+          "saturation": 0.4300999453035652,
+          "brightness": 0.6200648069878839,
+          "detailContrast": 0.06505166338767272
+        },
+        "saturationDifference": 0.0685720915585169,
+        "brightnessDifference": -0.03849460494256873,
+        "detailRatio": 0.9332005784264128,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r06c08",
+      "version": "olympia-south-field-01",
+      "request": "atlas/candidates/r06c08/olympia-south-field-01/request.json",
+      "prompt": "atlas/candidates/r06c08/olympia-south-field-01/prompt.md",
+      "promptSha256": "34b3bc05d31cde873548a86d43076c19c44805680c302e1a2589da72fc6e761b",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r06c08.png",
+          "sha256": "375670041ab9e8cb1c31fbc5d078c236096336c345d06653817287009f2cc41d"
+        },
+        {
+          "path": "baseline/references/d13256ec46aef850ab652426e39a954ae7f9dafd4bf1fc0a7243be0565dcf767.png",
+          "sha256": "d13256ec46aef850ab652426e39a954ae7f9dafd4bf1fc0a7243be0565dcf767"
+        },
+        {
+          "path": "baseline/images/r05c08.png",
+          "sha256": "3e4a14288c21fe9a27a13a3b32f6ff4d3bd67e6ae30776e0559e0c5c34b3814f"
+        },
+        {
+          "path": "baseline/images/r06c07.png",
+          "sha256": "df3084c5aa12ba6e9448540fdaec6e803729c7bf1d05c99c1ae32f3cb3656fa0"
+        },
+        {
+          "path": "baseline/images/r06c09.png",
+          "sha256": "9e591b4144a7a11c9572e02f2d6e525d2253a7de94035627f6d5d56ceedad7db"
+        }
+      ],
+      "placementGuide": null,
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "7f26cea108c2515464513a7ffa96815f678ab840d7e1eda917d814f481ee7e8e",
+      "imageSha256": "d93963aff169aad3fece77599ffda253367a510da0ff842645418adbefc14fea",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r06c08",
+          "olympia-south-field-01",
+          "--task",
+          "Correct the copied miniature Olympic venues and erroneous lake outside the south side of the actual Olympic Park. In the upper left remove the small duplicate tent-roof football oval around (260,130), the extra pale fabric pavilion below it around (315,240), and the broad invented blue S-shaped lake from about (331,90) through (467,270). This is dry land south of the real diagonal canal. Follow the registered guide for the diagonal road at lower left and the topographic neighborhood pattern: quiet small irregular blocks of low cream, terracotta and restrained warm-gray roofs and gardens in the west; a few simpler low buildings and open green grounds to the east. Include a small plain green sports field with an understated narrow path toward the southeast, without any stadium canopy or grandstands. Preserve the original treed margins, existing perimeter roads and their exact crossings, the actual canal at the top-left edge, the slim tower and its grounds at the right edge, and the original architecture outside this patch. Continue the northern edge with small olive trees, low buildings and fine paths, to mesh with the neighboring tile. At the southeast edge transition into existing buildings and fields. Keep the existing rich olive and miniature brushwork. No water band, copied tent roof, or new monument in the replacement area.",
+          "--rect",
+          "151",
+          "47",
+          "535",
+          "366"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r06c08",
+          "olympia-south-field-01",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-59657d7f-62d5-49fe-a5cc-c821ed479391.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r06c08",
+          "olympia-south-field-01",
+          "--decision",
+          "accept",
+          "--note",
+          "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated open stadium and broad southern water band have become dry wooded ground, smaller buildings and a modest playfield. The tower, canal and perimeter roads remain continuous, with miniature scale and muted olive tones retained."
+        ]
+      },
+      "review": {
+        "decision": "accept",
+        "note": "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated open stadium and broad southern water band have become dry wooded ground, smaller buildings and a modest playfield. The tower, canal and perimeter roads remain continuous, with miniature scale and muted olive tones retained.",
+        "imageSha256": "d93963aff169aad3fece77599ffda253367a510da0ff842645418adbefc14fea",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:27:57.952684+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.32573135641403894,
+          "brightness": 0.6810364996312005,
+          "detailContrast": 0.07424532103616306
+        },
+        "editTarget": {
+          "saturation": 0.32573135641403894,
+          "brightness": 0.6810364996312005,
+          "detailContrast": 0.07424532103616306
+        },
+        "candidate": {
+          "saturation": 0.4030849506730592,
+          "brightness": 0.6689762738951379,
+          "detailContrast": 0.0657341398135492
+        },
+        "saturationDifference": 0.07735359425902028,
+        "brightnessDifference": -0.01206022573606258,
+        "detailRatio": 0.88536407272765,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    }
+  ],
+  "releaseCommands": {
+    "preview": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "preview-set",
+      "--candidate",
+      "r05c08",
+      "olympia-south-edge-01",
+      "--candidate",
+      "r06c08",
+      "olympia-south-field-01"
+    ],
+    "activation": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "activate-set",
+      "--candidate",
+      "r05c08",
+      "olympia-south-edge-01",
+      "--candidate",
+      "r06c08",
+      "olympia-south-field-01",
+      "--release",
+      "d5d671fe60085ed1"
+    ],
+    "pixelComparison": [
+      ".\\.venv\\Scripts\\python.exe",
+      ".cache/atlas-2026-12-20-fixes/verify_pair.py",
+      "922575a0d88baf9a",
+      "d5d671fe60085ed1",
+      "--candidate",
+      "r05c08",
+      "olympia-south-edge-01",
+      "--candidate",
+      "r06c08",
+      "olympia-south-field-01",
+      "--output",
+      ".cache/atlas-2026-12-20-fixes/olympia-diff.json"
+    ]
+  },
+  "geographicComparison": {
+    "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+    "request": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk25?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=by_dtk25&STYLES=&CRS=EPSG:3857&BBOX=1283970.374121,6133658.975659,1287090.374121,6136378.975659&WIDTH=780&HEIGHT=680&FORMAT=image/png",
+    "sourceCropSha256": "cfa4efd991bfddd40e9bf92e8db8d2adb8766b8c96edd35ca8b1074c575726f5"
+  },
+  "comparison": {
+    "path": "olympiapark-vorher-nachher.jpg",
+    "sha256": "23655fee603b4e5bdcd5157f7068fafe37568cff0e08b8f027204baef637085a"
+  },
+  "browserChecks": {
+    "webkit": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/check_atlas.py",
+        "--browser",
+        "webkit",
+        "--variant",
+        "painted"
+      ],
+      "status": "Passed"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "outsideEditMaxChannelDifference": 0,
+  "generatedInteriorMaxChannelDifference": 0,
+  "original": {
+    "saturation": 0.4056419124414424,
+    "brightness": 0.6022728792670228,
+    "detailContrast": 0.06886236000128365
+  },
+  "editTarget": {
+    "saturation": 0.4056419124414424,
+    "brightness": 0.6022728792670228,
+    "detailContrast": 0.06886236000128365
+  },
+  "candidate": {
+    "saturation": 0.5051049817360759,
+    "brightness": 0.621233284608305,
+    "detailContrast": 0.06655948140303584
+  },
+  "saturationDifference": 0.0994630692946335,
+  "brightnessDifference": 0.018960405341282183,
+  "detailRatio": 0.9665582388084742,
+  "warnings": [
+    "Saturation differs by more than eight percentage points"
+  ],
+  "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+}

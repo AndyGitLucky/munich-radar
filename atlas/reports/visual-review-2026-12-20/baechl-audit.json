@@ -1,0 +1,899 @@
+{
+  "before": "d5d671fe60085ed1",
+  "after": "e06c782029327438",
+  "approvedMasterRectangles": {
+    "r04c06": [
+      4768,
+      3004,
+      5062,
+      3427
+    ],
+    "r05c06": [
+      4683,
+      3321,
+      5074,
+      4250
+    ],
+    "r06c06": [
+      4720,
+      4090,
+      4861,
+      4412
+    ]
+  },
+  "pixelDifference": {
+    "total": 459344,
+    "withinEachRectangle": {
+      "r04c06": 123440,
+      "r05c06": 344351,
+      "r06c06": 45213
+    },
+    "outsideApprovedRectangles": 0
+  },
+  "masterSha256": {
+    "d5d671fe60085ed1": "1125e022b9bc6e3152c892703bfa42a7aec845bebee0ee2302f2c2aa4a63a13f",
+    "e06c782029327438": "fd7f9e8b5f023c511880e0107b2141a9c1625c30e31b20be3bea23d7c53f4589"
+  },
+  "cloudFrameAndMasksIdentical": true,
+  "pipelineVerification": {
+    "nativeChannelsCompared": 454719096,
+    "nativeMaxChannelDifference": 0,
+    "protectedLandmarks": 48,
+    "sourceCoresChecked": 75,
+    "unpaintedCityPixels": 0
+  },
+  "candidates": [
+    {
+      "tile": "r04c06",
+      "version": "baechl-nord-01",
+      "request": "atlas/candidates/r04c06/baechl-nord-01/request.json",
+      "prompt": "atlas/candidates/r04c06/baechl-nord-01/prompt.md",
+      "promptSha256": "48da4fbfd325292b4ba1f9d46e25ad1129e62ba89291bdfc6a9bf7c22fb554ea",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r04c06.png",
+          "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+        },
+        {
+          "path": "baseline/references/59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed.png",
+          "sha256": "59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed"
+        },
+        {
+          "path": "baseline/images/r03c06.png",
+          "sha256": "eac700569863d2379ca050a275a017d20c8456ebd312b59d7e63c086d9b80518"
+        },
+        {
+          "path": "baseline/images/r04c05.png",
+          "sha256": "74e87e7e80ad13153e7b0891955cc03ff9c5b99e1e3a1754594e5663715178e7"
+        },
+        {
+          "path": "baseline/images/r04c07.png",
+          "sha256": "158071e893c8061a190d8ab7ed27da246d873687b1806b3494aed64a713d5029"
+        }
+      ],
+      "placementGuide": null,
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "da6042264c10daac7a283cd08a4a984358db438b01feba1d02a9a201920aacf9",
+      "imageSha256": "1b2bb939e685fa616d0eb1e135f8260fa354f2e3b3b86c9820a4a60a805eb696",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r04c06",
+          "baechl-nord-01",
+          "--task",
+          "Correct the oversized invented river in the southeast of this tile. The entire broad turquoise ribbon and its wide gravel banks from about (800,870) down to the lower edge are dry land. Blend them into the existing olive tree belt, gardens and modest residential greens. Keep every existing road entry and connection at the same north-up position; bridge decks over the invented wide river can read as ordinary dry crossings without changing direction or spacing. The real Hartmannshofer Baechtl is only a hairline creek of about 2 or 3 native pixels, under foliage in the narrow green corridor to the west: its open northern end is at (720,1207), where it disappears into a culvert. From that end draw it gently south through (721,1241) at the map join and through (720,1254) at the native bottom edge. This brief creek is the only blue water in the edit region. Match the olive shade and tree detail directly beside the edited strip and preserve all outside features.",
+          "--rect",
+          "659",
+          "831",
+          "953",
+          "1254"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r04c06",
+          "baechl-nord-01",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-aa8bd582-c6ec-4686-b070-53817acb0c98.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r04c06",
+          "baechl-nord-01",
+          "--decision",
+          "reject",
+          "--note",
+          "The broad river is reduced, but the result still invents open water far north of the verified culvert and follows the old wide river bed."
+        ]
+      },
+      "review": {
+        "decision": "reject",
+        "note": "The broad river is reduced, but the result still invents open water far north of the verified culvert and follows the old wide river bed.",
+        "imageSha256": "1b2bb939e685fa616d0eb1e135f8260fa354f2e3b3b86c9820a4a60a805eb696",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:28:04.824808+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.4098948326375467,
+          "brightness": 0.6494281873505903,
+          "detailContrast": 0.08343674441997004
+        },
+        "editTarget": {
+          "saturation": 0.4098948326375467,
+          "brightness": 0.6494281873505903,
+          "detailContrast": 0.08343674441997004
+        },
+        "candidate": {
+          "saturation": 0.4588374672169892,
+          "brightness": 0.6303866227342,
+          "detailContrast": 0.08282872868041187
+        },
+        "saturationDifference": 0.04894263457944248,
+        "brightnessDifference": -0.019041564616390283,
+        "detailRatio": 0.992712853985556,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r05c06",
+      "version": "baechl-mitte-01",
+      "request": "atlas/candidates/r05c06/baechl-mitte-01/request.json",
+      "prompt": "atlas/candidates/r05c06/baechl-mitte-01/prompt.md",
+      "promptSha256": "7ba489de393f2bf292b41c55d1fb54617a7df2abd94df63fd8b3e6c1ff8b6e10",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r05c06.png",
+          "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+        },
+        {
+          "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+          "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+        },
+        {
+          "path": "baseline/images/r04c06.png",
+          "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+        },
+        {
+          "path": "baseline/images/r05c05.png",
+          "sha256": "503b1b85a363863e5da816fd4ab4c40dfb995b06b732c3c10521d2d84b1ae0b5"
+        },
+        {
+          "path": "baseline/images/r05c07.png",
+          "sha256": "b68e4e53b320c029ae6103b63f953a217047e5b1fccb230fe418e5f77735a0aa"
+        }
+      ],
+      "placementGuide": null,
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "244a1573eac9c7dec042ece5ba004a9139bca7bd836b114e8b3baa248331517a",
+      "imageSha256": "c8e9919f9ca015eda78a0d8ae2e51446ed091a197601ae787f01aaf93fa6de42",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r05c06",
+          "baechl-mitte-01",
+          "--task",
+          "Replace the broad invented double river running right of center with dry olive-green parkland, clustered trees, modest gardens and matched small residential edges. Convert the wide gravel banks and islands into connected land. Preserve the course, endpoints, spacing and scale of existing roads and the lower-left diagonal railway. Render their former river bridges as ordinary continuous ground crossings. Paint the actual Hartmannshofer Baechl as a subdued dark turquoise thread 2 to 4 pixels wide shaded by trees, with no large water surfaces or wide banks. Its registered north-to-south centerline, in this tile pixels, is approximately (721,304), (721,339), (702,431), (709,508), (726,585), (718,652), (706,735), (708,757), (647,778), (635,822), (637,917), (640,1001), (649,1052), (655,1092), (660,1128), (662,1145). Match x 721 at y 339 at the north join and x 660 at y 1128 at the south join; pass under existing roads and railway and keep it hairline at both joins. Keep all foliage and paths on the edge aligned to the original. The supplied pale guide governs the dry land, road and rail layout, and these coordinates locate the real small creek.",
+          "--rect",
+          "574",
+          "252",
+          "965",
+          "1181"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r05c06",
+          "baechl-mitte-01",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-42805d67-7fcb-415c-8601-e1be345694e9.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r05c06",
+          "baechl-mitte-01",
+          "--decision",
+          "reject",
+          "--note",
+          "The lower creek alignment is improved, but the new northern reach follows the old broad river bed and misses the verified creek axis and join."
+        ]
+      },
+      "review": {
+        "decision": "reject",
+        "note": "The lower creek alignment is improved, but the new northern reach follows the old broad river bed and misses the verified creek axis and join.",
+        "imageSha256": "c8e9919f9ca015eda78a0d8ae2e51446ed091a197601ae787f01aaf93fa6de42",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:28:04.988324+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "editTarget": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "candidate": {
+          "saturation": 0.48334428328909357,
+          "brightness": 0.64385186029681,
+          "detailContrast": 0.08263825637345551
+        },
+        "saturationDifference": 0.10983381600047376,
+        "brightnessDifference": -0.0063575059881980645,
+        "detailRatio": 1.1193458510633307,
+        "warnings": [
+          "Saturation differs by more than eight percentage points"
+        ],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r06c06",
+      "version": "baechl-sued-01",
+      "request": "atlas/candidates/r06c06/baechl-sued-01/request.json",
+      "prompt": "atlas/candidates/r06c06/baechl-sued-01/prompt.md",
+      "promptSha256": "f2a342b29ca17ec032f37aaeae56975d79dee8c4c866e922445db6949c798f5b",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r06c06.png",
+          "sha256": "2e0d103832c2713572a51b285434c8ddc3695cd44393ec2ca0c3a27eecdde120"
+        },
+        {
+          "path": "baseline/references/c2099126119aa3a5c2fcc3bae8d7d0de84241479615abc1646b9723840f61485.png",
+          "sha256": "c2099126119aa3a5c2fcc3bae8d7d0de84241479615abc1646b9723840f61485"
+        },
+        {
+          "path": "baseline/images/r05c06.png",
+          "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+        },
+        {
+          "path": "baseline/images/r06c05.png",
+          "sha256": "faf10546cf31f99d484c6eac3c2c5cf47ab19a6b592fbe6fde861aef48a582f5"
+        },
+        {
+          "path": "baseline/images/r06c07.png",
+          "sha256": "df3084c5aa12ba6e9448540fdaec6e803729c7bf1d05c99c1ae32f3cb3656fa0"
+        }
+      ],
+      "placementGuide": null,
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "25c21f9e5b75e2083e8bd05feef7eb404d4f85df42bcc76ca86ef9ec206eb971",
+      "imageSha256": "042dfe501140ec42f09429c35ebd6a911fc529e3892ea39cd3bf502525c25d75",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r06c06",
+          "baechl-sued-01",
+          "--task",
+          "Near the north edge of Nymphenburg park, connect the narrow real Hartmannshofer Baechl through the wooded strip and beneath the big cream road into the existing small oval Kugelweiher. It is a quiet 2 to 4 pixel dark teal line, barely visible under miniature canopy. Use the existing olive brushwork and keep all crossings and road edges fixed. The line enters near x660 y190 at the atlas join, passes under the same road, meets the small pond at around (663,238), continues from the south of that pond via (669,275), (683,330), (673,371) and touches the upper shore of the existing Pagodenburger See around (689,423). Keep both existing ponds in their original places and size and texture. Leave buildings, paths, trees and terrain outside the narrow creek vicinity aligned. No broad open stream or new pond.",
+          "--rect",
+          "611",
+          "125",
+          "752",
+          "447"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r06c06",
+          "baechl-sued-01",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-8ea2025d-75f1-48f6-9e9b-d89e4ec5e22b.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r06c06",
+          "baechl-sued-01",
+          "--decision",
+          "accept",
+          "--note",
+          "Reviewed the south join against the updated middle section in e06c782029327438. The narrow creek passes beneath the road at Menzinger Strasse, and remains softly visible through the park toward the existing ponds. The ponds, fine paths and the scale of the surrounding grove were preserved."
+        ]
+      },
+      "review": {
+        "decision": "accept",
+        "note": "Reviewed the south join against the updated middle section in e06c782029327438. The narrow creek passes beneath the road at Menzinger Strasse, and remains softly visible through the park toward the existing ponds. The ponds, fine paths and the scale of the surrounding grove were preserved.",
+        "imageSha256": "042dfe501140ec42f09429c35ebd6a911fc529e3892ea39cd3bf502525c25d75",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:33:39.610778+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.39801934958380514,
+          "brightness": 0.63755678034396,
+          "detailContrast": 0.07168737060041408
+        },
+        "editTarget": {
+          "saturation": 0.39801934958380514,
+          "brightness": 0.63755678034396,
+          "detailContrast": 0.07168737060041408
+        },
+        "candidate": {
+          "saturation": 0.43092582083712305,
+          "brightness": 0.6418260921389832,
+          "detailContrast": 0.06433251561494163
+        },
+        "saturationDifference": 0.032906471253317915,
+        "brightnessDifference": 0.004269311795023212,
+        "detailRatio": 0.8974037557261172,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r04c06",
+      "version": "baechl-nord-02",
+      "request": "atlas/candidates/r04c06/baechl-nord-02/request.json",
+      "prompt": "atlas/candidates/r04c06/baechl-nord-02/prompt.md",
+      "promptSha256": "01550f0f6ee1757d312fb086cbfd41b40352d02f2fcc8c6d7f58f7255527e875",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r04c06.png",
+          "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+        },
+        {
+          "path": "baseline/references/59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed.png",
+          "sha256": "59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed"
+        },
+        {
+          "path": "candidates/r04c06/baechl-nord-02/creek-placement.png",
+          "sha256": "ff3b630af9e54863dfaab284427595d855c01171420319ba4566586b7f646adc"
+        },
+        {
+          "path": "baseline/images/r05c06.png",
+          "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+        },
+        {
+          "path": "baseline/images/r04c05.png",
+          "sha256": "74e87e7e80ad13153e7b0891955cc03ff9c5b99e1e3a1754594e5663715178e7"
+        }
+      ],
+      "placementGuide": {
+        "referenceIndex": 3,
+        "tilePixelCenterline": [
+          [
+            720,
+            1207
+          ],
+          [
+            721,
+            1241
+          ],
+          [
+            720,
+            1253
+          ]
+        ],
+        "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+        "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+        "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78",
+        "method": "Reviewed the registered DTK25 crop and traced the approximate creek centerline onto the original geographic guide. The magenta line marks placement only."
+      },
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "12cb7462e5dddc8bfc1a9d42560269db6c46b264e3b3d6edd9a2bfc202e20a72",
+      "imageSha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r04c06",
+          "baechl-nord-02",
+          "--task",
+          "Replace the broad north-south water ribbon and its banks in this edit with continuous DRY olive woodland, small garden yards and grass as in the direct neighbors. Reuse the surrounding woodland scale, tiny footpaths, houses and every cream road and crossing at the same location and angles as image 1. Remove all traces of the old river, including thin decorative blue lines on the old bed. Image 3 is a registered geographic placement guide in the same full tile coordinates, with a bright magenta marking for the actual small creek: this very short line at the extreme bottom left of the edit is the only permitted water. Paint the mark as a subdued dark teal thread 2 to 3 native pixels wide among miniature trees, from the culvert endpoint near (720,1207) south to the bottom at (720,1254), and leave the rest of the replacement completely dry. Copy the position from image 3 and ignore its markup color. Images 4 and 5 are original adjacent sections only for edge matching. This localized geographic correction supersedes the general instruction about preserving the painted river course.",
+          "--rect",
+          "659",
+          "831",
+          "953",
+          "1254"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r04c06",
+          "baechl-nord-02",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-ded91ba3-8ce0-40ca-a605-2f4eba120038.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r04c06",
+          "baechl-nord-02",
+          "--decision",
+          "accept",
+          "--note",
+          "Reviewed the native bounded painting and the northern join in combined release e06c782029327438. The former full-sized river is dry woodland. The remaining short narrow creek starts at the documented open endpoint and connects to the revised middle section. Palette, paths, and road entries read continuously."
+        ]
+      },
+      "review": {
+        "decision": "accept",
+        "note": "Reviewed the native bounded painting and the northern join in combined release e06c782029327438. The former full-sized river is dry woodland. The remaining short narrow creek starts at the documented open endpoint and connects to the revised middle section. Palette, paths, and road entries read continuously.",
+        "imageSha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:33:39.277721+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.4098948326375467,
+          "brightness": 0.6494281873505903,
+          "detailContrast": 0.08343674441997004
+        },
+        "editTarget": {
+          "saturation": 0.4098948326375467,
+          "brightness": 0.6494281873505903,
+          "detailContrast": 0.08343674441997004
+        },
+        "candidate": {
+          "saturation": 0.4528260476767539,
+          "brightness": 0.629794991282565,
+          "detailContrast": 0.07812230210022673
+        },
+        "saturationDifference": 0.04293121503920716,
+        "brightnessDifference": -0.01963319606802527,
+        "detailRatio": 0.9363057324840766,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r05c06",
+      "version": "baechl-mitte-02",
+      "request": "atlas/candidates/r05c06/baechl-mitte-02/request.json",
+      "prompt": "atlas/candidates/r05c06/baechl-mitte-02/prompt.md",
+      "promptSha256": "936d9f506cefe35f57fe5b5ea34bb7a11e63c85c00c3211b3fc712a5d1a67781",
+      "referenceOrder": [
+        {
+          "path": "baseline/images/r05c06.png",
+          "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+        },
+        {
+          "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+          "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+        },
+        {
+          "path": "candidates/r05c06/baechl-mitte-02/creek-placement.png",
+          "sha256": "089aa98a23a68dbd42d6ae86b3b83aa9315d227e800cb5b3e7899378d454799e"
+        },
+        {
+          "path": "baseline/images/r04c06.png",
+          "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+        },
+        {
+          "path": "baseline/images/r06c06.png",
+          "sha256": "2e0d103832c2713572a51b285434c8ddc3695cd44393ec2ca0c3a27eecdde120"
+        }
+      ],
+      "placementGuide": {
+        "referenceIndex": 3,
+        "tilePixelCenterline": [
+          [
+            721,
+            304
+          ],
+          [
+            721,
+            339
+          ],
+          [
+            702,
+            431
+          ],
+          [
+            709,
+            508
+          ],
+          [
+            726,
+            585
+          ],
+          [
+            718,
+            652
+          ],
+          [
+            706,
+            735
+          ],
+          [
+            708,
+            757
+          ],
+          [
+            647,
+            778
+          ],
+          [
+            635,
+            822
+          ],
+          [
+            637,
+            917
+          ],
+          [
+            640,
+            1001
+          ],
+          [
+            649,
+            1052
+          ],
+          [
+            655,
+            1092
+          ],
+          [
+            660,
+            1128
+          ],
+          [
+            662,
+            1145
+          ]
+        ],
+        "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+        "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+        "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78",
+        "method": "Reviewed the registered DTK25 crop and traced the approximate creek centerline onto the original geographic guide. The magenta line marks placement only."
+      },
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "adb4fee54df5cddbfbec1e18a8d84e1e8a714efc4548e9fd05d55c378fd047be",
+      "imageSha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r05c06",
+          "baechl-mitte-02",
+          "--task",
+          "Remove the broad central painted river completely, including its channels, islands and gravel banks. Fill the old river bed with dry muted olive trees, fine paths and a few small garden yards matching image 1. Keep the existing foreground railway, existing cream road directions and endpoint connections, gardens, and perimeter buildings at the same positions. Image 3 is the geographic placement guide for the real, narrow creek in this exact full tile coordinate system. Draw only along its magenta trace, in subdued dark teal 2 to 4 pixels wide shaded by trees, hiding short sections under foliage and beneath the existing crossings. The creek follows the green strip notably left of the old painted river in the upper half, then bends west near the rectangular park. It enters the north join near x721 y339 and passes the south join near x660 y1128. Ignore the bright marking color. Everywhere else in the edit stays dry, including the old river bed. Images 4 and 5 are direct neighbors for transitions only. This local geographic correction supersedes the instruction about preserving the oversized painted flow.",
+          "--rect",
+          "574",
+          "252",
+          "965",
+          "1181"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r05c06",
+          "baechl-mitte-02",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-5f3f73b2-12bc-4a13-b0cf-d42ffb5c346a.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r05c06",
+          "baechl-mitte-02",
+          "--decision",
+          "reject",
+          "--note",
+          "The southern section follows the verified route more closely, but the upper creek remains east of the registered green strip and does not connect to the corrected north section. Retained as the starting painting for the targeted alignment revision."
+        ]
+      },
+      "review": {
+        "decision": "reject",
+        "note": "The southern section follows the verified route more closely, but the upper creek remains east of the registered green strip and does not connect to the corrected north section. Retained as the starting painting for the targeted alignment revision.",
+        "imageSha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56",
+        "allowWarnings": false,
+        "at": "2026-12-20T14:30:22.662820+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "editTarget": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "candidate": {
+          "saturation": 0.44739010220084663,
+          "brightness": 0.6485438394177786,
+          "detailContrast": 0.07180628007323378
+        },
+        "saturationDifference": 0.07387963491222682,
+        "brightnessDifference": -0.0016655268672294277,
+        "detailRatio": 0.9726253336836326,
+        "warnings": [],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    },
+    {
+      "tile": "r05c06",
+      "version": "baechl-mitte-03",
+      "request": "atlas/candidates/r05c06/baechl-mitte-03/request.json",
+      "prompt": "atlas/candidates/r05c06/baechl-mitte-03/prompt.md",
+      "promptSha256": "4d16002593305fb30e7f912b151688faba55028900f2405957f866d905b9d5b7",
+      "referenceOrder": [
+        {
+          "path": "candidates/r05c06/baechl-mitte-02/image.png",
+          "sha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56"
+        },
+        {
+          "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+          "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+        },
+        {
+          "path": "candidates/r05c06/baechl-mitte-03/upper-creek-placement.png",
+          "sha256": "5e4c1a52aaf8731d763e379ae2fdca0da0a0a70e50660425740c3642880724ce"
+        },
+        {
+          "path": "candidates/r04c06/baechl-nord-02/image.png",
+          "sha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9"
+        },
+        {
+          "path": "baseline/images/r05c06.png",
+          "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+        }
+      ],
+      "placementGuide": {
+        "referenceIndex": 3,
+        "tilePixelCenterline": [
+          [
+            721,
+            304
+          ],
+          [
+            721,
+            339
+          ],
+          [
+            711,
+            397
+          ],
+          [
+            702,
+            431
+          ],
+          [
+            708,
+            505
+          ],
+          [
+            726,
+            585
+          ],
+          [
+            719,
+            652
+          ],
+          [
+            710,
+            710
+          ],
+          [
+            705,
+            742
+          ],
+          [
+            699,
+            762
+          ]
+        ],
+        "method": "Annotated the previous candidate to indicate the northern segment traced from the registered Bavarian DTK25 crop. Markup is a placement reference only.",
+        "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+        "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78"
+      },
+      "generationTool": "image_gen.imagegen",
+      "transparentBackground": false,
+      "rawSha256": "0b3e7d4bf954e25bb34a9c44c7583ccbed3bee94a82dffc306b150caff420c35",
+      "imageSha256": "ce0eee3f50fb862d80ef9bf0023df624e4910d280f80054f767b934b0d0700c3",
+      "commands": {
+        "prepare": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "prepare",
+          "r05c06",
+          "baechl-mitte-03",
+          "--task",
+          "Refine Image 1, the already repainted middle section. Only relocate the narrow creek in the upper half of the repainted strip above y770. The existing upper dark teal line runs roughly 65 pixels too far right, near the middle of the woods. Paint its old upper route dry with matching trees and fine parked grounds. Move this one thin creek to the LEFT EDGE OF THE WOODS alongside the long straight eastern boundary of the large yellow fields. Image 3 is an exact registered placement diagram on the same painting and shows the new upper alignment as a magenta line. Paint that line as a soft muted-dark-teal thread 2 to 4 pixels wide; the magenta mark itself never appears in the art. At the top this creek must meet the straight road precisely at the left wooded edge around (721,339), directly south of the open creek endpoint in Image 4, the corrected northern neighbor. Continue along the eastern edge of the large rectangular yellow fields, pass under the slanting road at approximately (726,585), and join the existing westward bend around (699,760). Hold the lower half of Image 1 visually fixed, particularly its correct lower creek, straight railway and footpaths. Keep all existing roads paths buildings and ground north-up. No second parallel stream or widened water. Image 5 is the binding original local tile for palette and detail only; its broad painted river is the geography being corrected.",
+          "--rect",
+          "574",
+          "252",
+          "965",
+          "1181"
+        ],
+        "import": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "import",
+          "r05c06",
+          "baechl-mitte-03",
+          "--image",
+          "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-5950aced-5d06-436b-b05c-28eba3dd9dc0.png"
+        ],
+        "review": [
+          ".\\.venv\\Scripts\\python.exe",
+          "-m",
+          "src.map_pipeline",
+          "review",
+          "r05c06",
+          "baechl-mitte-03",
+          "--decision",
+          "accept",
+          "--note",
+          "Reviewed the registered DTK25 creek trace and both native joins in e06c782029327438. The relocated northern line follows the western green strip instead of the invented wide channel. The lower wooded bends, path junctions and railway crossing stay coherent. The saturation warning is expected when broad turquoise water and pale banks become olive trees and lawns; the bounded material change was reviewed at native and map scale.",
+          "--allow-warnings"
+        ]
+      },
+      "review": {
+        "decision": "accept",
+        "note": "Reviewed the registered DTK25 creek trace and both native joins in e06c782029327438. The relocated northern line follows the western green strip instead of the invented wide channel. The lower wooded bends, path junctions and railway crossing stay coherent. The saturation warning is expected when broad turquoise water and pale banks become olive trees and lawns; the bounded material change was reviewed at native and map scale.",
+        "imageSha256": "ce0eee3f50fb862d80ef9bf0023df624e4910d280f80054f767b934b0d0700c3",
+        "allowWarnings": true,
+        "at": "2026-12-20T14:33:39.447749+00:00"
+      },
+      "diagnostics": {
+        "outsideEditMaxChannelDifference": 0,
+        "generatedInteriorMaxChannelDifference": 0,
+        "original": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "editTarget": {
+          "saturation": 0.3735104672886198,
+          "brightness": 0.650209366285008,
+          "detailContrast": 0.07382727715026835
+        },
+        "candidate": {
+          "saturation": 0.463969031571014,
+          "brightness": 0.6644740844479374,
+          "detailContrast": 0.06568507848062081
+        },
+        "saturationDifference": 0.09045856428239418,
+        "brightnessDifference": 0.014264718162929402,
+        "detailRatio": 0.8897128678730103,
+        "warnings": [
+          "Saturation differs by more than eight percentage points"
+        ],
+        "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+      }
+    }
+  ],
+  "releaseCommands": {
+    "preview": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "preview-set",
+      "--candidate",
+      "r04c06",
+      "baechl-nord-02",
+      "--candidate",
+      "r05c06",
+      "baechl-mitte-03",
+      "--candidate",
+      "r06c06",
+      "baechl-sued-01"
+    ],
+    "activation": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "activate-set",
+      "--candidate",
+      "r04c06",
+      "baechl-nord-02",
+      "--candidate",
+      "r05c06",
+      "baechl-mitte-03",
+      "--candidate",
+      "r06c06",
+      "baechl-sued-01",
+      "--release",
+      "e06c782029327438"
+    ],
+    "pixelComparison": [
+      ".\\.venv\\Scripts\\python.exe",
+      ".cache/atlas-2026-12-20-fixes/verify_pair.py",
+      "d5d671fe60085ed1",
+      "e06c782029327438",
+      "--candidate",
+      "r04c06",
+      "baechl-nord-02",
+      "--candidate",
+      "r05c06",
+      "baechl-mitte-03",
+      "--candidate",
+      "r06c06",
+      "baechl-sued-01",
+      "--output",
+      ".cache/atlas-2026-12-20-fixes/baechl-diff.json"
+    ]
+  },
+  "geographicComparison": {
+    "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+    "request": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk25?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=by_dtk25&STYLES=&CRS=EPSG:3857&BBOX=1277530.374121,6133538.975659,1281890.374121,6141778.975659&WIDTH=1090&HEIGHT=2060&FORMAT=image/png",
+    "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78"
+  },
+  "comparison": {
+    "path": "hartmannshofen-vorher-nachher.jpg",
+    "sha256": "48d497a8c48b657c466df1458827471447436d1337847e9f5f8a38c54162617e"
+  },
+  "browserChecks": {
+    "webkit": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/check_atlas.py",
+        "--browser",
+        "webkit",
+        "--variant",
+        "painted"
+      ],
+      "status": "Passed"
+    },
+    "chromium": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/check_atlas.py",
+        "--browser",
+        "chromium",
+        "--variant",
+        "painted"
+      ],
+      "status": "Passed"
+    }
+  }
+}

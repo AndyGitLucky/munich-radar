@@ -1,0 +1,128 @@
+{
+  "id": "baechl-mitte-02",
+  "tile": "r05c06",
+  "status": "visually rejected",
+  "task": "Remove the broad central painted river completely, including its channels, islands and gravel banks. Fill the old river bed with dry muted olive trees, fine paths and a few small garden yards matching image 1. Keep the existing foreground railway, existing cream road directions and endpoint connections, gardens, and perimeter buildings at the same positions. Image 3 is the geographic placement guide for the real, narrow creek in this exact full tile coordinate system. Draw only along its magenta trace, in subdued dark teal 2 to 4 pixels wide shaded by trees, hiding short sections under foliage and beneath the existing crossings. The creek follows the green strip notably left of the old painted river in the upper half, then bends west near the rectangular park. It enters the north join near x721 y339 and passes the south join near x660 y1128. Ignore the bright marking color. Everywhere else in the edit stays dry, including the old river bed. Images 4 and 5 are direct neighbors for transitions only. This local geographic correction supersedes the instruction about preserving the oversized painted flow.",
+  "editRect": [
+    574,
+    252,
+    965,
+    1181
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r05c06.png",
+    "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r05c06.png",
+      "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+    },
+    {
+      "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+      "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+    },
+    {
+      "path": "candidates/r05c06/baechl-mitte-02/creek-placement.png",
+      "sha256": "089aa98a23a68dbd42d6ae86b3b83aa9315d227e800cb5b3e7899378d454799e"
+    },
+    {
+      "path": "baseline/images/r04c06.png",
+      "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+    },
+    {
+      "path": "baseline/images/r06c06.png",
+      "sha256": "2e0d103832c2713572a51b285434c8ddc3695cd44393ec2ca0c3a27eecdde120"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "936d9f506cefe35f57fe5b5ea34bb7a11e63c85c00c3211b3fc712a5d1a67781",
+  "created": "2026-12-20T14:23:04.918825+00:00",
+  "placementGuide": {
+    "referenceIndex": 3,
+    "tilePixelCenterline": [
+      [
+        721,
+        304
+      ],
+      [
+        721,
+        339
+      ],
+      [
+        702,
+        431
+      ],
+      [
+        709,
+        508
+      ],
+      [
+        726,
+        585
+      ],
+      [
+        718,
+        652
+      ],
+      [
+        706,
+        735
+      ],
+      [
+        708,
+        757
+      ],
+      [
+        647,
+        778
+      ],
+      [
+        635,
+        822
+      ],
+      [
+        637,
+        917
+      ],
+      [
+        640,
+        1001
+      ],
+      [
+        649,
+        1052
+      ],
+      [
+        655,
+        1092
+      ],
+      [
+        660,
+        1128
+      ],
+      [
+        662,
+        1145
+      ]
+    ],
+    "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+    "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+    "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78",
+    "method": "Reviewed the registered DTK25 crop and traced the approximate creek centerline onto the original geographic guide. The magenta line marks placement only."
+  },
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-5f3f73b2-12bc-4a13-b0cf-d42ffb5c346a.png",
+  "rawSha256": "adb4fee54df5cddbfbec1e18a8d84e1e8a714efc4548e9fd05d55c378fd047be",
+  "imageSha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56",
+  "qualitySha256": "f6099319922d85b835f25ea733c7cb527abb63c5672e2972b5808f56b9286c0a",
+  "imported": "2026-12-20T14:28:40.955828+00:00",
+  "review": {
+    "decision": "reject",
+    "note": "The southern section follows the verified route more closely, but the upper creek remains east of the registered green strip and does not connect to the corrected north section. Retained as the starting painting for the targeted alignment revision.",
+    "imageSha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:30:22.662820+00:00"
+  }
+}

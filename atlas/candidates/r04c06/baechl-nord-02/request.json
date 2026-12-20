@@ -1,0 +1,76 @@
+{
+  "id": "baechl-nord-02",
+  "tile": "r04c06",
+  "status": "visually accepted",
+  "task": "Replace the broad north-south water ribbon and its banks in this edit with continuous DRY olive woodland, small garden yards and grass as in the direct neighbors. Reuse the surrounding woodland scale, tiny footpaths, houses and every cream road and crossing at the same location and angles as image 1. Remove all traces of the old river, including thin decorative blue lines on the old bed. Image 3 is a registered geographic placement guide in the same full tile coordinates, with a bright magenta marking for the actual small creek: this very short line at the extreme bottom left of the edit is the only permitted water. Paint the mark as a subdued dark teal thread 2 to 3 native pixels wide among miniature trees, from the culvert endpoint near (720,1207) south to the bottom at (720,1254), and leave the rest of the replacement completely dry. Copy the position from image 3 and ignore its markup color. Images 4 and 5 are original adjacent sections only for edge matching. This localized geographic correction supersedes the general instruction about preserving the painted river course.",
+  "editRect": [
+    659,
+    831,
+    953,
+    1254
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r04c06.png",
+    "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r04c06.png",
+      "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+    },
+    {
+      "path": "baseline/references/59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed.png",
+      "sha256": "59527df9cfe7f6ad2a37ce0273e6c0453a7be2f77cb73c40de584377ba1be3ed"
+    },
+    {
+      "path": "candidates/r04c06/baechl-nord-02/creek-placement.png",
+      "sha256": "ff3b630af9e54863dfaab284427595d855c01171420319ba4566586b7f646adc"
+    },
+    {
+      "path": "baseline/images/r05c06.png",
+      "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+    },
+    {
+      "path": "baseline/images/r04c05.png",
+      "sha256": "74e87e7e80ad13153e7b0891955cc03ff9c5b99e1e3a1754594e5663715178e7"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "01550f0f6ee1757d312fb086cbfd41b40352d02f2fcc8c6d7f58f7255527e875",
+  "created": "2026-12-20T14:23:04.763309+00:00",
+  "placementGuide": {
+    "referenceIndex": 3,
+    "tilePixelCenterline": [
+      [
+        720,
+        1207
+      ],
+      [
+        721,
+        1241
+      ],
+      [
+        720,
+        1253
+      ]
+    ],
+    "source": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung, CC BY 4.0",
+    "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+    "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78",
+    "method": "Reviewed the registered DTK25 crop and traced the approximate creek centerline onto the original geographic guide. The magenta line marks placement only."
+  },
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-ded91ba3-8ce0-40ca-a605-2f4eba120038.png",
+  "rawSha256": "12cb7462e5dddc8bfc1a9d42560269db6c46b264e3b3d6edd9a2bfc202e20a72",
+  "imageSha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9",
+  "qualitySha256": "337e84bdcc842ffa1febbccff6b231faa308a074ac867f9ec0146b7b5d416b3f",
+  "imported": "2026-12-20T14:28:22.920402+00:00",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the native bounded painting and the northern join in combined release e06c782029327438. The former full-sized river is dry woodland. The remaining short narrow creek starts at the documented open endpoint and connects to the revised middle section. Palette, paths, and road entries read continuously.",
+    "imageSha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:33:39.277721+00:00"
+  }
+}

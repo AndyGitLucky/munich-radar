@@ -1,0 +1,103 @@
+{
+  "id": "baechl-mitte-03",
+  "tile": "r05c06",
+  "status": "visually accepted",
+  "task": "Refine Image 1, the already repainted middle section. Only relocate the narrow creek in the upper half of the repainted strip above y770. The existing upper dark teal line runs roughly 65 pixels too far right, near the middle of the woods. Paint its old upper route dry with matching trees and fine parked grounds. Move this one thin creek to the LEFT EDGE OF THE WOODS alongside the long straight eastern boundary of the large yellow fields. Image 3 is an exact registered placement diagram on the same painting and shows the new upper alignment as a magenta line. Paint that line as a soft muted-dark-teal thread 2 to 4 pixels wide; the magenta mark itself never appears in the art. At the top this creek must meet the straight road precisely at the left wooded edge around (721,339), directly south of the open creek endpoint in Image 4, the corrected northern neighbor. Continue along the eastern edge of the large rectangular yellow fields, pass under the slanting road at approximately (726,585), and join the existing westward bend around (699,760). Hold the lower half of Image 1 visually fixed, particularly its correct lower creek, straight railway and footpaths. Keep all existing roads paths buildings and ground north-up. No second parallel stream or widened water. Image 5 is the binding original local tile for palette and detail only; its broad painted river is the geography being corrected.",
+  "editRect": [
+    574,
+    252,
+    965,
+    1181
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r05c06.png",
+    "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "candidates/r05c06/baechl-mitte-02/image.png",
+      "sha256": "237703b116e0d2870b4dfe22f96c38e9c7698733d1e54208648167a5a8b94e56"
+    },
+    {
+      "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+      "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+    },
+    {
+      "path": "candidates/r05c06/baechl-mitte-03/upper-creek-placement.png",
+      "sha256": "5e4c1a52aaf8731d763e379ae2fdca0da0a0a70e50660425740c3642880724ce"
+    },
+    {
+      "path": "candidates/r04c06/baechl-nord-02/image.png",
+      "sha256": "325c03c75a3efec49c230689e3a5f589cb7f147898f6b97eaf0630a2309f38d9"
+    },
+    {
+      "path": "baseline/images/r05c06.png",
+      "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "4d16002593305fb30e7f912b151688faba55028900f2405957f866d905b9d5b7",
+  "created": "2026-12-20T14:29:08.255064+00:00",
+  "placementGuide": {
+    "referenceIndex": 3,
+    "tilePixelCenterline": [
+      [
+        721,
+        304
+      ],
+      [
+        721,
+        339
+      ],
+      [
+        711,
+        397
+      ],
+      [
+        702,
+        431
+      ],
+      [
+        708,
+        505
+      ],
+      [
+        726,
+        585
+      ],
+      [
+        719,
+        652
+      ],
+      [
+        710,
+        710
+      ],
+      [
+        705,
+        742
+      ],
+      [
+        699,
+        762
+      ]
+    ],
+    "method": "Annotated the previous candidate to indicate the northern segment traced from the registered Bavarian DTK25 crop. Markup is a placement reference only.",
+    "sourcePage": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dtk25",
+    "sourceCropSha256": "e7d5cb6c1eda8b6ee9133516f8024d2b655e67953f178e9bd30b77a6d1fced78"
+  },
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-5950aced-5d06-436b-b05c-28eba3dd9dc0.png",
+  "rawSha256": "0b3e7d4bf954e25bb34a9c44c7583ccbed3bee94a82dffc306b150caff420c35",
+  "imageSha256": "ce0eee3f50fb862d80ef9bf0023df624e4910d280f80054f767b934b0d0700c3",
+  "qualitySha256": "7302c23cc2e9fd166d75b46c005f056ee1b94389855581f009277b7d2a27a0b6",
+  "imported": "2026-12-20T14:30:40.695213+00:00",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the registered DTK25 creek trace and both native joins in e06c782029327438. The relocated northern line follows the western green strip instead of the invented wide channel. The lower wooded bends, path junctions and railway crossing stay coherent. The saturation warning is expected when broad turquoise water and pale banks become olive trees and lawns; the bounded material change was reviewed at native and map scale.",
+    "imageSha256": "ce0eee3f50fb862d80ef9bf0023df624e4910d280f80054f767b934b0d0700c3",
+    "allowWarnings": true,
+    "at": "2026-12-20T14:33:39.447749+00:00"
+  }
+}

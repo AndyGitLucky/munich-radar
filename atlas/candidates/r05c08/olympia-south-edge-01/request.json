@@ -1,0 +1,55 @@
+{
+  "id": "olympia-south-edge-01",
+  "tile": "r05c08",
+  "status": "visually accepted",
+  "task": "Along this tile lower edge remove the northern crown of the SMALL DUPLICATED football stadium south of the diagonal turquoise canal and close the invented widening water branch that leads south beside it. The original, large Olympiastadion well north of this edit and the real northern Olympic lake stay exactly as supplied. Preserve the real diagonal canal, its x/y shoreline and adjoining longitudinal paths. The old smaller crown and false south branch in x210..440 y965..1060 become a quiet landscaped edge just below the canal with olive tree belts, subtle paths and the first scattered low cream residential/workshop buildings farther south; roofs terracotta or restrained warm gray, same miniature scale. Keep actual canal continuously connected diagonally across the upper left of the edit, and its crossing, road endpoints and surrounding landscape aligned. Continue planting and low buildings south along the tile join near y985; no duplicate stadium canopies and no water flowing off the bottom of the edit.",
+  "editRect": [
+    176,
+    921,
+    456,
+    1090
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r05c08.png",
+    "sha256": "3e4a14288c21fe9a27a13a3b32f6ff4d3bd67e6ae30776e0559e0c5c34b3814f",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r05c08.png",
+      "sha256": "3e4a14288c21fe9a27a13a3b32f6ff4d3bd67e6ae30776e0559e0c5c34b3814f"
+    },
+    {
+      "path": "baseline/references/fbf1f6c30aafadf258eee99c32f1cdf2c084abe81a99f4c8590f20272d9d7be3.png",
+      "sha256": "fbf1f6c30aafadf258eee99c32f1cdf2c084abe81a99f4c8590f20272d9d7be3"
+    },
+    {
+      "path": "candidates/r04c08/transition-01/image.png",
+      "sha256": "565c9a624e526ce78ef4c2e26c4ba88a92c0709a427bcd7ba4dfa4a7ff0a9137"
+    },
+    {
+      "path": "baseline/images/r05c07.png",
+      "sha256": "b68e4e53b320c029ae6103b63f953a217047e5b1fccb230fe418e5f77735a0aa"
+    },
+    {
+      "path": "baseline/images/r05c09.png",
+      "sha256": "da22ad87c7040235570f2f00d7a665582d009738e93247b6c05829204e7c547f"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "cc6430dddcdb1b3ce321eee9e5174a797422c158c8351a6a457c4bdcf8443ca5",
+  "created": "2026-12-20T14:18:15.846080+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-ceaadf22-50ec-4afe-b769-e8e9024e0758.png",
+  "rawSha256": "1dfa8b39384cfe1eff0e2ad218e3b240d2f202670571fa73f36c3efa836f8cfb",
+  "imageSha256": "fbba639988d3e2ac22a15650b442dfcb2831751b5110c158197fdbb6c539b9ba",
+  "qualitySha256": "82c278f917899a5e07545f0282d512cceeb793c508a6a2b71963d1f1c2c64502",
+  "imported": "2026-12-20T14:22:28.334159+00:00",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed at native scale and in the combined preview d5d671fe60085ed1. The repeated southern stadium crown and the invented water lead-in are gone. The authentic stadium, upper lagoon and diagonal canal remain continuous. Olive detail and the seam to the south read coherently.",
+    "imageSha256": "fbba639988d3e2ac22a15650b442dfcb2831751b5110c158197fdbb6c539b9ba",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:27:57.784643+00:00"
+  }
+}

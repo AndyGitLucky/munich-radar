@@ -1,0 +1,56 @@
+{
+  "id": "rail-green-01",
+  "tile": "r07c11",
+  "status": "visually accepted",
+  "task": "Replace only the small open turquoise side pond in the middle of the edit area near the Zamdorfer Gleisdreieck with a muted olive and sage planted patch, in the same miniature watercolor detail as the immediately neighboring green ground. The registered geographic guide shows this island as land. Preserve the thin diagonal ground corridor north of the pond, the branching cream paths, their endpoint positions, perimeter trees and shadows. Maintain the existing north-up scene, dry gravel and grass around the new planting, and make any miniature trees scattered and in the same scale as those already present. Preserve the Hüllgraben corridor just north of the edit. Keep the existing paths, slopes and tree belts continuous at each edit edge.",
+  "editRect": [
+    521,
+    546,
+    652,
+    640
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r07c11.png",
+    "sha256": "8512ef4fd9a8b9d2c5620b979626134f5efd09119513206796e0e192a7ac1b00",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r07c11.png",
+      "sha256": "8512ef4fd9a8b9d2c5620b979626134f5efd09119513206796e0e192a7ac1b00"
+    },
+    {
+      "path": "baseline/references/0d2179e41899e74a7ad09446bfab8ca4ac9e8bfca2c494bcb56f4caa085ed8b8.png",
+      "sha256": "0d2179e41899e74a7ad09446bfab8ca4ac9e8bfca2c494bcb56f4caa085ed8b8"
+    },
+    {
+      "path": "baseline/images/r06c11.png",
+      "sha256": "3054c149ce8e1d064af5f25194c31363a858ddb303aec29b3339329451cd9dee"
+    },
+    {
+      "path": "baseline/images/r07c10.png",
+      "sha256": "2ff68f389ba52932ed9a2f5d28f4b1b6fc8976da48ff0ab9dfc0ed816d16230e"
+    },
+    {
+      "path": "baseline/images/r07c12.png",
+      "sha256": "baa54d32408287e099bf2cab9778291c9c1c4164aa969b396e8e6f3bb139115b"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "0b6e40eaf4a652ac511a24368a8fc67a4b4df5318b83bd37dfff8ff9f37984ff",
+  "created": "2026-12-20T14:02:16.348977+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-2e96fe75-8406-4211-9387-597e64a52006.png",
+  "rawSha256": "249b969a521c3107e7a5a8a9fccdb5f0b819186ecb8dc7843e109c132e987f5d",
+  "imageSha256": "a4e524bb0ff0d1f569b62dfeae4bd020bb4ecc668ea483ff91188438bce0450c",
+  "qualitySha256": "8f2cf318b72f89d02cd2ea2b6c139ea29eb43db96d41e1816dd2ea81b84bd475",
+  "imported": "2026-12-20T14:05:40.057468+00:00",
+  "previewRelease": "922575a0d88baf9a",
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the bounded native tile, original guide, DTK25 and LfU context, and assembled release 922575a0d88baf9a with its neighboring sections. The disconnected small painted side pond becomes a planted patch within the existing path loop. The diagonal planted corridor, path junctions and perimeter tree belt still read continuously. The small increase in saturation is acceptable where matte olive and sage vegetation replaces open water and light bank pixels. The two master images differ at 12,292 pixels, all within the approved rectangle. Neither the cloud paint nor its masks changed.",
+    "imageSha256": "a4e524bb0ff0d1f569b62dfeae4bd020bb4ecc668ea483ff91188438bce0450c",
+    "allowWarnings": true,
+    "at": "2026-12-20T14:08:43.506570+00:00"
+  }
+}

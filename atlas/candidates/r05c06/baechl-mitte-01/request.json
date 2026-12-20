@@ -1,0 +1,55 @@
+{
+  "id": "baechl-mitte-01",
+  "tile": "r05c06",
+  "status": "visually rejected",
+  "task": "Replace the broad invented double river running right of center with dry olive-green parkland, clustered trees, modest gardens and matched small residential edges. Convert the wide gravel banks and islands into connected land. Preserve the course, endpoints, spacing and scale of existing roads and the lower-left diagonal railway. Render their former river bridges as ordinary continuous ground crossings. Paint the actual Hartmannshofer Baechl as a subdued dark turquoise thread 2 to 4 pixels wide shaded by trees, with no large water surfaces or wide banks. Its registered north-to-south centerline, in this tile pixels, is approximately (721,304), (721,339), (702,431), (709,508), (726,585), (718,652), (706,735), (708,757), (647,778), (635,822), (637,917), (640,1001), (649,1052), (655,1092), (660,1128), (662,1145). Match x 721 at y 339 at the north join and x 660 at y 1128 at the south join; pass under existing roads and railway and keep it hairline at both joins. Keep all foliage and paths on the edge aligned to the original. The supplied pale guide governs the dry land, road and rail layout, and these coordinates locate the real small creek.",
+  "editRect": [
+    574,
+    252,
+    965,
+    1181
+  ],
+  "allowLandmarks": false,
+  "base": {
+    "path": "baseline/images/r05c06.png",
+    "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab",
+    "version": "original"
+  },
+  "references": [
+    {
+      "path": "baseline/images/r05c06.png",
+      "sha256": "82f041b41d4cec4120d0cd83bba2fc17f1fc1e520f2284d47107e6dfcda16fab"
+    },
+    {
+      "path": "baseline/references/d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df.png",
+      "sha256": "d1238e437eb16ea79cca4d3898a0a05a64882fd42ffe47dcc0c0051e99aa58df"
+    },
+    {
+      "path": "baseline/images/r04c06.png",
+      "sha256": "06d0879a07e023a6a56d57489b754924ec0a96a6dd304af5c65beecbe53f0b30"
+    },
+    {
+      "path": "baseline/images/r05c05.png",
+      "sha256": "503b1b85a363863e5da816fd4ab4c40dfb995b06b732c3c10521d2d84b1ae0b5"
+    },
+    {
+      "path": "baseline/images/r05c07.png",
+      "sha256": "b68e4e53b320c029ae6103b63f953a217047e5b1fccb230fe418e5f77735a0aa"
+    }
+  ],
+  "prompt": "prompt.md",
+  "promptSha256": "7ba489de393f2bf292b41c55d1fb54617a7df2abd94df63fd8b3e6c1ff8b6e10",
+  "created": "2026-12-20T14:15:07.339458+00:00",
+  "generatedSource": "C:\\Users\\andre\\.codex\\generated_images\\01a2908a-83c7-7370-8f94-db9930b3928a\\exec-42805d67-7fcb-415c-8601-e1be345694e9.png",
+  "rawSha256": "244a1573eac9c7dec042ece5ba004a9139bca7bd836b114e8b3baa248331517a",
+  "imageSha256": "c8e9919f9ca015eda78a0d8ae2e51446ed091a197601ae787f01aaf93fa6de42",
+  "qualitySha256": "b846b25464e6020b75b6552feeb84f9f825f75630d285c2e622a9162ee0054b7",
+  "imported": "2026-12-20T14:21:17.331012+00:00",
+  "review": {
+    "decision": "reject",
+    "note": "The lower creek alignment is improved, but the new northern reach follows the old broad river bed and misses the verified creek axis and join.",
+    "imageSha256": "c8e9919f9ca015eda78a0d8ae2e51446ed091a197601ae787f01aaf93fa6de42",
+    "allowWarnings": false,
+    "at": "2026-12-20T14:28:04.988324+00:00"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-20",
+  "tile": "r07c11",
+  "version": "rail-green-01",
+  "localRelease": "922575a0d88baf9a",
+  "previousLocalRelease": "b01301b78baa2963",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "prompt": "prompt.md",
+    "promptSha256": "0b6e40eaf4a652ac511a24368a8fc67a4b4df5318b83bd37dfff8ff9f37984ff",
+    "referencesInOrder": [
+      {
+        "path": "baseline/images/r07c11.png",
+        "sha256": "8512ef4fd9a8b9d2c5620b979626134f5efd09119513206796e0e192a7ac1b00"
+      },
+      {
+        "path": "baseline/references/0d2179e41899e74a7ad09446bfab8ca4ac9e8bfca2c494bcb56f4caa085ed8b8.png",
+        "sha256": "0d2179e41899e74a7ad09446bfab8ca4ac9e8bfca2c494bcb56f4caa085ed8b8"
+      },
+      {
+        "path": "baseline/images/r06c11.png",
+        "sha256": "3054c149ce8e1d064af5f25194c31363a858ddb303aec29b3339329451cd9dee"
+      },
+      {
+        "path": "baseline/images/r07c10.png",
+        "sha256": "2ff68f389ba52932ed9a2f5d28f4b1b6fc8976da48ff0ab9dfc0ed816d16230e"
+      },
+      {
+        "path": "baseline/images/r07c12.png",
+        "sha256": "baa54d32408287e099bf2cab9778291c9c1c4164aa969b396e8e6f3bb139115b"
+      }
+    ],
+    "transparentBackground": false,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "rawOutput": "raw.png",
+    "rawSha256": "249b969a521c3107e7a5a8a9fccdb5f0b819186ecb8dc7843e109c132e987f5d",
+    "boundedImage": "image.png",
+    "boundedImageSha256": "a4e524bb0ff0d1f569b62dfeae4bd020bb4ecc668ea483ff91188438bce0450c"
+  },
+  "geographicChecks": {
+    "reviewAreaMasterRect": [
+      8970,
+      5270,
+      9370,
+      5700
+    ],
+    "externalMapsUsedForVisualVerification": [
+      {
+        "name": "Digitale Topographische Karte 1:25.000, Bayerische Vermessungsverwaltung",
+        "request": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk25?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=by_dtk25&STYLES=&CRS=EPSG:3857&BBOX=1296090.374121,6128338.975659,1297690.374121,6130058.975659&WIDTH=400&HEIGHT=430&FORMAT=image/png",
+        "responseSha256": "a61b15b36d48c421d1a6185b5bb297a1462faa3a0023c97a54c6b89303f240d3"
+      },
+      {
+        "name": "Fließgewässernetz 1:25.000, Bayerisches Landesamt für Umwelt",
+        "request": "https://www.lfu.bayern.de/gdi/wms/wasser/grundlagen_fliessgewaesser?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=fgn25_achsen_by&STYLES=&CRS=EPSG:3857&BBOX=1296090.374121,6128338.975659,1297690.374121,6130058.975659&WIDTH=400&HEIGHT=430&FORMAT=image/png&TRANSPARENT=TRUE",
+        "responseSha256": "4180569927b8106923af05ec5c4f5a13a9f19d54116a04710e457b329e425f24"
+      }
+    ],
+    "observation": "The official maps locate the Hüllgraben north of the side pond and show the side pond location as land. The original section guide also shows land at the pond location.",
+    "atlasSurvey": "atlas/reports/visual-review-2026-12-20/README.md",
+    "surveySections": 75
+  },
+  "commands": [
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "inspect"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "prepare",
+      "r07c11",
+      "rail-green-01",
+      "--task",
+      "Replace only the small open turquoise side pond in the middle of the edit area near the Zamdorfer Gleisdreieck with a muted olive and sage planted patch, in the same miniature watercolor detail as the immediately neighboring green ground. The registered geographic guide shows this island as land. Preserve the thin diagonal ground corridor north of the pond, the branching cream paths, their endpoint positions, perimeter trees and shadows. Maintain the existing north-up scene, dry gravel and grass around the new planting, and make any miniature trees scattered and in the same scale as those already present. Preserve the Hüllgraben corridor just north of the edit. Keep the existing paths, slopes and tree belts continuous at each edit edge.",
+      "--rect",
+      "521",
+      "546",
+      "652",
+      "640"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "import",
+      "r07c11",
+      "rail-green-01",
+      "--image",
+      "C:/Users/andre/.codex/generated_images/01a2908a-83c7-7370-8f94-db9930b3928a/exec-2e96fe75-8406-4211-9387-597e64a52006.png"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "preview",
+      "r07c11",
+      "rail-green-01"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "review",
+      "r07c11",
+      "rail-green-01",
+      "--decision",
+      "accept",
+      "--note",
+      "Reviewed the bounded native tile, original guide, DTK25 and LfU context, and assembled release 922575a0d88baf9a with its neighboring sections. The disconnected small painted side pond becomes a planted patch within the existing path loop. The diagonal planted corridor, path junctions and perimeter tree belt still read continuously. The small increase in saturation is acceptable where matte olive and sage vegetation replaces open water and light bank pixels. The two master images differ at 12,292 pixels, all within the approved rectangle. Neither the cloud paint nor its masks changed.",
+      "--allow-warnings"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "activate-set",
+      "--candidate",
+      "r07c11",
+      "rail-green-01",
+      "--release",
+      "922575a0d88baf9a"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "scripts/check_atlas.py",
+      "--browser",
+      "chromium",
+      "--variant",
+      "painted"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "scripts/check_atlas.py",
+      "--browser",
+      "webkit",
+      "--variant",
+      "painted"
+    ],
+    [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "src.map_pipeline",
+      "inspect"
+    ]
+  ],
+  "review": {
+    "decision": "accept",
+    "note": "Reviewed the bounded native tile, original guide, DTK25 and LfU context, and assembled release 922575a0d88baf9a with its neighboring sections. The disconnected small painted side pond becomes a planted patch within the existing path loop. The diagonal planted corridor, path junctions and perimeter tree belt still read continuously. The small increase in saturation is acceptable where matte olive and sage vegetation replaces open water and light bank pixels. The two master images differ at 12,292 pixels, all within the approved rectangle. Neither the cloud paint nor its masks changed.",
+    "imageSha256": "a4e524bb0ff0d1f569b62dfeae4bd020bb4ecc668ea483ff91188438bce0450c",
+    "allowWarnings": true,
+    "at": "2026-12-20T14:08:43.506570+00:00"
+  },
+  "checks": {
+    "nativeCandidateDiagnostics": {
+      "outsideEditMaxChannelDifference": 0,
+      "generatedInteriorMaxChannelDifference": 0,
+      "original": {
+        "saturation": 0.4056419124414424,
+        "brightness": 0.6022728792670228,
+        "detailContrast": 0.06886236000128365
+      },
+      "editTarget": {
+        "saturation": 0.4056419124414424,
+        "brightness": 0.6022728792670228,
+        "detailContrast": 0.06886236000128365
+      },
+      "candidate": {
+        "saturation": 0.5051049817360759,
+        "brightness": 0.621233284608305,
+        "detailContrast": 0.06655948140303584
+      },
+      "saturationDifference": 0.0994630692946335,
+      "brightnessDifference": 0.018960405341282183,
+      "detailRatio": 0.9665582388084742,
+      "warnings": [
+        "Saturation differs by more than eight percentage points"
+      ],
+      "note": "Diagnostics only; visual comparison of palette, structure and seams is required."
+    },
+    "atlasRelease": {
+      "nativeChannelsCompared": 454719096,
+      "maximumNativeChannelDifference": 0,
+      "sourceCoresChecked": 75,
+      "protectedLandmarks": 48,
+      "unpaintedCityPixels": 0,
+      "cloudLayerChangeToCityPixels": 0
+    },
+    "beforeAfterMasterComparison": {
+      "oldRelease": "b01301b78baa2963",
+      "previewRelease": "922575a0d88baf9a",
+      "changedSections": [
+        "r07c11"
+      ],
+      "frameAndMaskIdentical": true,
+      "allowedMasterRect": [
+        9110,
+        5407,
+        9241,
+        5501
+      ],
+      "actualChangedPixelBounds": [
+        9110,
+        5407,
+        9241,
+        5501
+      ],
+      "changedPixels": 12292,
+      "changedPixelsOutsideEditRect": 0,
+      "oldMasterSha256": "d75a56330af78f8895591a26dc85625abe11f2fef9cabcfc71f79da6b1f4dc53",
+      "newMasterSha256": "8effdb56fc794087cb83344535b8c30c491351338e7e17ef5f9e1ad198ad2cd3"
+    },
+    "beforeAfterMasterComparisonMethod": "Compared every RGBA pixel in 256-row strips in Python with Pillow and NumPy. Asserted every changed coordinate was inside the registered section rectangle and compared both release tile selections and the cloud masks.",
+    "inspectAfterActivation": "Passed. Original sources and selected versions intact.",
+    "webkit": "Passed. Painted atlas and event-app browser checks.",
+    "chromium": "Passed. Painted atlas and event-app browser checks."
+  },
+  "comparison": {
+    "path": "comparison.jpg",
+    "sha256": "3572fc091bbaad426cc6fc215c8f3cd4cbc7c70a8ee28f5f4b41455ccb9d84e4"
+  }
+}
