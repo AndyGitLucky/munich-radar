@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T23:15:40+01:00",
+  "last_updated": "2026-12-21T12:41:28+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 16,
-  "events_collected": 661,
+  "sources_successful": 14,
+  "events_collected": 573,
   "events_after_deduplication": 540,
-  "stale_events": 0,
+  "stale_events": 87,
   "sources": [
     {
       "id": "oktoberfest",
@@ -21,16 +21,52 @@
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
       "status": "ok",
-      "events": 1,
+      "events": 0,
       "warnings": []
     },
     {
       "id": "weekly_markets",
       "name": "Märkte München",
       "url": "https://maerkte-muenchen.de/unsere-maerkte/wochenmaerkte.html",
-      "status": "ok",
-      "events": 87,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
+        "ValueError: Keine gültigen Termine geliefert; vorherigen Stand beibehalten"
+      ]
     },
     {
       "id": "corso_leopold",
@@ -61,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 58,
+      "events": 55,
       "warnings": []
     },
     {
@@ -69,7 +105,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 311,
+      "events": 314,
       "warnings": []
     },
     {
@@ -84,9 +120,11 @@
       "id": "stadtmuseum",
       "name": "Münchner Stadtmuseum",
       "url": "https://www.muenchner-stadtmuseum.de/veranstaltungen/details",
-      "status": "ok",
-      "events": 1,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ValueError: Keine datierten Kalendereinträge gefunden"
+      ]
     },
     {
       "id": "haus_der_kunst",
@@ -125,7 +163,7 @@
       "name": "Messe München",
       "url": "https://messe-muenchen.de/de/veranstaltungen/",
       "status": "ok",
-      "events": 2,
+      "events": 3,
       "warnings": []
     },
     {
@@ -149,52 +187,52 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "b17e04d53c9eb05ced76",
-      "42e1510dfaa1bc279a37",
-      "0b5c6ac2a19ebbe7730d",
-      "cf162c758633d1756a68"
+      "806f40cf7785f82883c1",
+      "790d7a67fbd6f4a1e2c3",
+      "52b877a717d83b8664c0",
+      "db72c4fa09ee02d7f0f1"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
-      "cba5ec46fcfc1f6558a2",
-      "f83278500bcc11989ae8",
-      "bf783cc4b63f5c584cf6",
-      "ef24a8a645c7f88cee80"
+      "3a7b7b96aa5d96ffdf0c",
+      "68f0c0af6aac6d321a14",
+      "98c9fd8c0a287dc5f1df",
+      "42e1510dfaa1bc279a37"
     ],
     "weekend": [
-      "cee8ca092aada06e07ed",
-      "b17e04d53c9eb05ced76",
-      "42e1510dfaa1bc279a37",
-      "0b5c6ac2a19ebbe7730d",
-      "cf162c758633d1756a68"
+      "5adb08bf971edf87771a",
+      "990be6aa5b11ebcc0c2e",
+      "9f0e56da45c9fafa0815",
+      "de33dfa1c8ec45256552",
+      "43308ec307bc586b5b85"
     ],
     "upcoming": [
       "003255876396fff5282e",
       "3a7b7b96aa5d96ffdf0c",
-      "6d43bc1d2e316874ba13",
-      "f83278500bcc11989ae8",
-      "68f0c0af6aac6d321a14"
+      "9f0e56da45c9fafa0815",
+      "de33dfa1c8ec45256552",
+      "43308ec307bc586b5b85"
     ],
     "new": [
       "003255876396fff5282e",
-      "3a7b7b96aa5d96ffdf0c",
-      "6d43bc1d2e316874ba13",
-      "f83278500bcc11989ae8",
-      "68f0c0af6aac6d321a14"
+      "806f40cf7785f82883c1",
+      "790d7a67fbd6f4a1e2c3",
+      "52b877a717d83b8664c0",
+      "db72c4fa09ee02d7f0f1"
     ]
   },
   "heads_up": [
     {
-      "event_id": "f83278500bcc11989ae8",
-      "days_until": 1
-    },
-    {
-      "event_id": "ef24a8a645c7f88cee80",
-      "days_until": 1
-    },
-    {
-      "event_id": "fd1f737ef24af2564663",
+      "event_id": "003255876396fff5282e",
       "days_until": 3
+    },
+    {
+      "event_id": "68f0c0af6aac6d321a14",
+      "days_until": 1
+    },
+    {
+      "event_id": "98c9fd8c0a287dc5f1df",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -334,5 +372,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "19bd325f7143c15cd02a0a17c8506b3534f2164228afc739466455eaba6a40fd"
+  "data_hash": "53386786b0e7cd8b2227a851995f47c128d750646b8b07fa6832f4fd96927748"
 }
