@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T12:41:28+01:00",
+  "last_updated": "2026-12-21T23:01:55+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 14,
-  "events_collected": 573,
+  "sources_successful": 12,
+  "events_collected": 229,
   "events_after_deduplication": 540,
-  "stale_events": 87,
+  "stale_events": 376,
   "sources": [
     {
       "id": "oktoberfest",
@@ -20,9 +20,11 @@
       "id": "shopping_munich",
       "name": "München – Shopping & Sonderöffnungen",
       "url": "https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen",
-      "status": "ok",
+      "status": "error",
       "events": 0,
-      "warnings": []
+      "warnings": [
+        "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='stadt.muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      ]
     },
     {
       "id": "weekly_markets",
@@ -31,41 +33,7 @@
       "status": "error",
       "events": 0,
       "warnings": [
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "Marktseite nicht verarbeitet: Öffnungszeiten nicht eindeutig; Sonderregelung manuell prüfen",
-        "ValueError: Keine gültigen Termine geliefert; vorherigen Stand beibehalten"
+        "ConnectionError: HTTPSConnectionPool(host='maerkte-muenchen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='maerkte-muenchen.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
       ]
     },
     {
@@ -81,7 +49,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 6,
+      "events": 7,
       "warnings": []
     },
     {
@@ -104,9 +72,11 @@
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 314,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ValueError: Keine datierten Kalendereinträge gefunden"
+      ]
     },
     {
       "id": "stadtbibliothek",
@@ -138,9 +108,15 @@
       "id": "pinakotheken",
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
-      "status": "ok",
-      "events": 35,
-      "warnings": []
+      "status": "partial",
+      "events": 4,
+      "warnings": [
+        "Pinakotheken-Kalendertag 2026-12-23 nicht verarbeitet: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "Pinakotheken-Kalendertag 2026-12-24 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-24&locale=de (Caused by NewConnectionError(\"HTTPSConnection(host='www.pinakothek.de', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+        "Pinakotheken-Kalendertag 2026-12-25 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-25&locale=de (Caused by NewConnectionError(\"HTTPSConnection(host='www.pinakothek.de', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+        "Pinakotheken-Kalendertag 2026-12-26 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-26&locale=de (Caused by NewConnectionError(\"HTTPSConnection(host='www.pinakothek.de', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+        "Pinakotheken-Kalendertag 2026-12-27 nicht verarbeitet: HTTPSConnectionPool(host='www.pinakothek.de', port=443): Max retries exceeded with url: /_proxy_calendar?date=2026-12-27&locale=de (Caused by NewConnectionError(\"HTTPSConnection(host='www.pinakothek.de', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+      ]
     },
     {
       "id": "olympiapark",
@@ -187,17 +163,17 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "806f40cf7785f82883c1",
-      "790d7a67fbd6f4a1e2c3",
-      "52b877a717d83b8664c0",
-      "db72c4fa09ee02d7f0f1"
+      "f83278500bcc11989ae8",
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
       "3a7b7b96aa5d96ffdf0c",
       "68f0c0af6aac6d321a14",
       "98c9fd8c0a287dc5f1df",
-      "42e1510dfaa1bc279a37"
+      "d7d143417b4775753c47"
     ],
     "weekend": [
       "5adb08bf971edf87771a",
@@ -208,17 +184,17 @@
     ],
     "upcoming": [
       "003255876396fff5282e",
-      "3a7b7b96aa5d96ffdf0c",
+      "5adb08bf971edf87771a",
+      "6d43bc1d2e316874ba13",
       "9f0e56da45c9fafa0815",
-      "de33dfa1c8ec45256552",
-      "43308ec307bc586b5b85"
+      "de33dfa1c8ec45256552"
     ],
     "new": [
       "003255876396fff5282e",
-      "806f40cf7785f82883c1",
-      "790d7a67fbd6f4a1e2c3",
-      "52b877a717d83b8664c0",
-      "db72c4fa09ee02d7f0f1"
+      "5adb08bf971edf87771a",
+      "f83278500bcc11989ae8",
+      "6d43bc1d2e316874ba13",
+      "9f0e56da45c9fafa0815"
     ]
   },
   "heads_up": [
@@ -372,5 +348,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "53386786b0e7cd8b2227a851995f47c128d750646b8b07fa6832f4fd96927748"
+  "data_hash": "2ac7defd8cb064829f490d5718a146b3d738f3421e30259ca2b4f5bc65baff61"
 }
