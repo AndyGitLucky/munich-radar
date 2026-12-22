@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T12:18:38+01:00",
+  "last_updated": "2026-12-22T21:20:33+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 14,
-  "events_collected": 606,
+  "events_collected": 776,
   "events_after_deduplication": 536,
   "stale_events": 87,
   "sources": [
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 7,
+      "events": 5,
       "warnings": []
     },
     {
@@ -97,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 56,
+      "events": 228,
       "warnings": []
     },
     {
@@ -105,7 +105,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 347,
+      "events": 346,
       "warnings": []
     },
     {
@@ -139,7 +139,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 34,
+      "events": 35,
       "warnings": []
     },
     {
@@ -187,10 +187,10 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "30e44ef791e517c88ea3",
-      "61a3390dbd5350044c8b",
-      "c50762cead3f6946bfd2",
-      "0fdae35ba5e1db9622eb"
+      "706e983145bb40e3ccb2",
+      "d7d143417b4775753c47",
+      "fb32e44ae9a97236a521",
+      "42e1510dfaa1bc279a37"
     ],
     "tomorrow": [
       "cee8ca092aada06e07ed",
@@ -202,23 +202,23 @@
     "weekend": [
       "5adb08bf971edf87771a",
       "446ffeaee72442266e6d",
-      "9f0e56da45c9fafa0815",
-      "de33dfa1c8ec45256552",
-      "43308ec307bc586b5b85"
-    ],
-    "upcoming": [
-      "003255876396fff5282e",
-      "5adb08bf971edf87771a",
-      "6d43bc1d2e316874ba13",
+      "36d94b50e182b303d0ed",
       "9f0e56da45c9fafa0815",
       "de33dfa1c8ec45256552"
     ],
+    "upcoming": [
+      "003255876396fff5282e",
+      "6e5fec8fd3f4846dff95",
+      "6d43bc1d2e316874ba13",
+      "36d94b50e182b303d0ed",
+      "9f0e56da45c9fafa0815"
+    ],
     "new": [
       "003255876396fff5282e",
-      "30e44ef791e517c88ea3",
-      "61a3390dbd5350044c8b",
-      "c50762cead3f6946bfd2",
-      "0fdae35ba5e1db9622eb"
+      "6e5fec8fd3f4846dff95",
+      "6d43bc1d2e316874ba13",
+      "d7d143417b4775753c47",
+      "36d94b50e182b303d0ed"
     ]
   },
   "heads_up": [
@@ -372,5 +372,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "81b19f19c72bd407ce1c1d97952fe8cc91a52fd7695d884bf7e5ca44782918ae"
+  "data_hash": "57c8b5319ebe88febff395983ed9516ced3722b590ee190e4c912cbadfad9019"
 }
