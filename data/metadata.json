@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T21:20:33+01:00",
+  "last_updated": "2026-12-23T12:21:07+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 14,
-  "events_collected": 776,
-  "events_after_deduplication": 536,
-  "stale_events": 87,
+  "events_collected": 608,
+  "events_after_deduplication": 535,
+  "stale_events": 85,
   "sources": [
     {
       "id": "oktoberfest",
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 5,
+      "events": 6,
       "warnings": []
     },
     {
@@ -97,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 228,
+      "events": 57,
       "warnings": []
     },
     {
@@ -113,7 +113,7 @@
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -139,7 +139,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 35,
+      "events": 36,
       "warnings": []
     },
     {
@@ -187,51 +187,51 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "706e983145bb40e3ccb2",
-      "d7d143417b4775753c47",
-      "fb32e44ae9a97236a521",
-      "42e1510dfaa1bc279a37"
+      "575aac15094a2434ae2e",
+      "371f25c601a07d5968cd",
+      "a226da1b3bb9c2c1c325",
+      "ae102637858987229a20"
     ],
     "tomorrow": [
-      "cee8ca092aada06e07ed",
-      "705be8ce7351b20d4899",
-      "fd1f737ef24af2564663",
-      "1ebf5e238b2be38b759d",
-      "42e1510dfaa1bc279a37"
+      "003255876396fff5282e",
+      "3ad64999f2d29f273439",
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817"
     ],
     "weekend": [
       "5adb08bf971edf87771a",
       "446ffeaee72442266e6d",
       "36d94b50e182b303d0ed",
-      "9f0e56da45c9fafa0815",
-      "de33dfa1c8ec45256552"
+      "405d3865a536b292485c",
+      "659de7f445483d52fa28"
     ],
     "upcoming": [
       "003255876396fff5282e",
       "6e5fec8fd3f4846dff95",
       "6d43bc1d2e316874ba13",
       "36d94b50e182b303d0ed",
-      "9f0e56da45c9fafa0815"
+      "405d3865a536b292485c"
     ],
     "new": [
       "003255876396fff5282e",
-      "6e5fec8fd3f4846dff95",
-      "6d43bc1d2e316874ba13",
-      "d7d143417b4775753c47",
-      "36d94b50e182b303d0ed"
+      "575aac15094a2434ae2e",
+      "371f25c601a07d5968cd",
+      "a226da1b3bb9c2c1c325",
+      "ae102637858987229a20"
     ]
   },
   "heads_up": [
     {
-      "event_id": "fd1f737ef24af2564663",
+      "event_id": "003255876396fff5282e",
       "days_until": 1
     },
     {
-      "event_id": "1ebf5e238b2be38b759d",
-      "days_until": 1
+      "event_id": "36d94b50e182b303d0ed",
+      "days_until": 3
     },
     {
-      "event_id": "37f0bf16d20e7ad43e49",
+      "event_id": "9f0e56da45c9fafa0815",
       "days_until": 3
     }
   ],
@@ -372,5 +372,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "57c8b5319ebe88febff395983ed9516ced3722b590ee190e4c912cbadfad9019"
+  "data_hash": "703cc7c7f708d28a3e5831aa4971ab975e5537290561d8798c6239804459eda8"
 }
