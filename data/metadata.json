@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T12:21:07+01:00",
+  "last_updated": "2026-12-23T20:54:26+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 14,
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 6,
+      "events": 5,
       "warnings": []
     },
     {
@@ -97,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 57,
+      "events": 58,
       "warnings": []
     },
     {
@@ -187,10 +187,10 @@
   "views": {
     "today": [
       "cee8ca092aada06e07ed",
-      "575aac15094a2434ae2e",
-      "371f25c601a07d5968cd",
-      "a226da1b3bb9c2c1c325",
-      "ae102637858987229a20"
+      "1ebf5e238b2be38b759d",
+      "6cf92cec2f4c6c232247",
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68"
     ],
     "tomorrow": [
       "003255876396fff5282e",
@@ -202,23 +202,23 @@
     "weekend": [
       "5adb08bf971edf87771a",
       "446ffeaee72442266e6d",
-      "36d94b50e182b303d0ed",
-      "405d3865a536b292485c",
-      "659de7f445483d52fa28"
-    ],
-    "upcoming": [
-      "003255876396fff5282e",
-      "6e5fec8fd3f4846dff95",
-      "6d43bc1d2e316874ba13",
+      "c794f257164837156e42",
       "36d94b50e182b303d0ed",
       "405d3865a536b292485c"
     ],
+    "upcoming": [
+      "003255876396fff5282e",
+      "27799adf5936ea1ad9b2",
+      "6d43bc1d2e316874ba13",
+      "c794f257164837156e42",
+      "36d94b50e182b303d0ed"
+    ],
     "new": [
       "003255876396fff5282e",
-      "575aac15094a2434ae2e",
-      "371f25c601a07d5968cd",
-      "a226da1b3bb9c2c1c325",
-      "ae102637858987229a20"
+      "27799adf5936ea1ad9b2",
+      "6d43bc1d2e316874ba13",
+      "c794f257164837156e42",
+      "6cf92cec2f4c6c232247"
     ]
   },
   "heads_up": [
@@ -372,5 +372,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "703cc7c7f708d28a3e5831aa4971ab975e5537290561d8798c6239804459eda8"
+  "data_hash": "65af7ba2887fa8b454fc6fcf70fd70061ac00d71a3065f08228b04b395a16e36"
 }
