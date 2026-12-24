@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T20:54:26+01:00",
+  "last_updated": "2026-12-24T12:20:06+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 14,
-  "events_collected": 608,
-  "events_after_deduplication": 535,
-  "stale_events": 85,
+  "sources_successful": 13,
+  "events_collected": 548,
+  "events_after_deduplication": 516,
+  "stale_events": 93,
   "sources": [
     {
       "id": "oktoberfest",
@@ -105,16 +105,18 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 346,
+      "events": 317,
       "warnings": []
     },
     {
       "id": "stadtbibliothek",
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
-      "status": "ok",
-      "events": 40,
-      "warnings": []
+      "status": "partial",
+      "events": 10,
+      "warnings": [
+        "Kalenderseite nicht verarbeitet: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     {
       "id": "stadtmuseum",
@@ -154,9 +156,11 @@
       "id": "tollwood",
       "name": "Tollwood",
       "url": "https://www.tollwood.de/tollwood-winterfestival/",
-      "status": "ok",
-      "events": 1,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ValueError: Datierter Tollwood-Festivalblock fehlt"
+      ]
     },
     {
       "id": "messe",
@@ -186,52 +190,52 @@
   },
   "views": {
     "today": [
-      "cee8ca092aada06e07ed",
-      "1ebf5e238b2be38b759d",
-      "6cf92cec2f4c6c232247",
-      "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68"
+      "003255876396fff5282e",
+      "0cff670199ca694d2a2c",
+      "a8328ba8279a946b5a43",
+      "b97b7f9afaf56ba52fa5",
+      "42e1510dfaa1bc279a37"
     ],
     "tomorrow": [
-      "003255876396fff5282e",
-      "3ad64999f2d29f273439",
+      "fc2a510da149de5082d7",
+      "d9e9aa85811df7d2a984",
+      "b45b75fc6d99254f9abd",
       "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817"
+      "37f0bf16d20e7ad43e49"
     ],
     "weekend": [
       "5adb08bf971edf87771a",
       "446ffeaee72442266e6d",
       "c794f257164837156e42",
-      "36d94b50e182b303d0ed",
-      "405d3865a536b292485c"
+      "0a572c00d30469238e31",
+      "36d94b50e182b303d0ed"
     ],
     "upcoming": [
-      "003255876396fff5282e",
-      "27799adf5936ea1ad9b2",
-      "6d43bc1d2e316874ba13",
+      "5adb08bf971edf87771a",
+      "fc2a510da149de5082d7",
       "c794f257164837156e42",
+      "0a572c00d30469238e31",
       "36d94b50e182b303d0ed"
     ],
     "new": [
-      "003255876396fff5282e",
-      "27799adf5936ea1ad9b2",
-      "6d43bc1d2e316874ba13",
-      "c794f257164837156e42",
-      "6cf92cec2f4c6c232247"
+      "0cff670199ca694d2a2c",
+      "9ac040f1b1989b4212b4",
+      "a8328ba8279a946b5a43",
+      "b97b7f9afaf56ba52fa5",
+      "c794f257164837156e42"
     ]
   },
   "heads_up": [
     {
-      "event_id": "003255876396fff5282e",
-      "days_until": 1
-    },
-    {
-      "event_id": "36d94b50e182b303d0ed",
+      "event_id": "c794f257164837156e42",
       "days_until": 3
     },
     {
-      "event_id": "9f0e56da45c9fafa0815",
+      "event_id": "0a572c00d30469238e31",
+      "days_until": 3
+    },
+    {
+      "event_id": "405d3865a536b292485c",
       "days_until": 3
     }
   ],
@@ -372,5 +376,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "65af7ba2887fa8b454fc6fcf70fd70061ac00d71a3065f08228b04b395a16e36"
+  "data_hash": "5fc819b67646bccc3416dbd5b9cde2f29418be5580fca05ae63b8c1f239d3baa"
 }
