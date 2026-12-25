@@ -41,7 +41,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Seefahrt tut Not",
@@ -85,7 +85,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Verschlüsselte Botschaften",
@@ -129,7 +129,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Die Superkräfte der Kreisel",
@@ -173,7 +173,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Flüssiger Stickstoff",
@@ -217,7 +217,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Raketen-Show",
@@ -261,7 +261,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Mit Chemie durch das Jahr",
@@ -305,7 +305,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Modellbahn Führung – Hinter den Kulissen",
@@ -349,7 +349,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Drucktechnik und Medienrevolution",
@@ -393,7 +393,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Science Show Robotik",
@@ -437,7 +437,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Von Ruderknechten und Pulveraffen",
@@ -481,7 +481,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Schon gehört?",
@@ -525,7 +525,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Handmelken",
@@ -569,7 +569,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Willkommen an Bord unserer Maschine",
@@ -613,7 +613,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Drunter und Drüber",
@@ -657,7 +657,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Modellbahn Vorführung",
@@ -701,7 +701,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Physik im Advent",
@@ -745,7 +745,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Musikinstrumente",
@@ -789,7 +789,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Die Technik der Bilder",
@@ -833,7 +833,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Reise ins All",
@@ -877,7 +877,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Es geht aufwärts",
@@ -921,7 +921,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Mit Chemie durch das Jahr",
@@ -965,7 +965,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Hier kommen die Roboter!",
@@ -1009,7 +1009,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Schwungvolle Kurven",
@@ -1053,7 +1053,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Verschlüsselte Botschaften",
@@ -1097,7 +1097,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Segelflugsimulator",
@@ -1141,7 +1141,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Drucktechnik und Medienrevolution",
@@ -1185,7 +1185,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Einblicke in die Welt der Optik",
@@ -1229,7 +1229,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Mikroskopisches Theater",
@@ -1273,7 +1273,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Mitmachprogramm für 3- bis 8-Jährige",
@@ -1317,7 +1317,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Flugsimulator DA 42",
@@ -1361,7 +1361,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Handmelken",
@@ -1405,7 +1405,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Modellbahn Vorführung",
@@ -1449,7 +1449,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Geschlossen an Heiligabend + Weihnachten",
@@ -1490,7 +1490,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Liebe braucht keine Ferien – in Concert",
@@ -1517,7 +1517,7 @@
     "status": "scheduled",
     "id": "b45b75fc6d99254f9abd",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 60.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -1559,7 +1559,7 @@
     "status": "scheduled",
     "id": "e2baefee108c9ab4913a",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 60.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -1601,7 +1601,7 @@
     "status": "scheduled",
     "id": "c794f257164837156e42",
     "discovered_at": "2026-12-23T20:54:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 60.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -1643,7 +1643,7 @@
     "status": "scheduled",
     "id": "0a572c00d30469238e31",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 60.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -1684,7 +1684,7 @@
     "status": "scheduled",
     "id": "37f0bf16d20e7ad43e49",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 56.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -1725,7 +1725,7 @@
     "status": "scheduled",
     "id": "36d94b50e182b303d0ed",
     "discovered_at": "2026-12-22T21:20:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 55.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -1788,7 +1788,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Luft und Auftrieb",
@@ -1831,7 +1831,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Panoramatour auf den Museumsturm",
@@ -1874,7 +1874,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Ernährung – Überfluss und Mangel",
@@ -1917,7 +1917,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Bausteine der Informationsgesellschaft",
@@ -1960,7 +1960,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Was die Welt antreibt",
@@ -2003,7 +2003,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Deutscher Zukunftpreis",
@@ -2046,7 +2046,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Chemie im Alltag",
@@ -2089,7 +2089,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Landwirtschaft – Idyll und Wirklichkeit",
@@ -2132,7 +2132,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Gesundheit von Kopf bis Fuß",
@@ -2175,7 +2175,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Die Welt der kleinsten Teilchen",
@@ -2218,7 +2218,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Die Pumpe für unser Leben",
@@ -2261,7 +2261,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Operation gelungen?",
@@ -2304,7 +2304,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Weihnachtsrallye im Museum",
@@ -2347,7 +2347,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Kids Factory | Ich und „Felix the cat“",
@@ -2373,7 +2373,7 @@
     "status": "scheduled",
     "id": "9f0e56da45c9fafa0815",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2413,7 +2413,7 @@
     "status": "scheduled",
     "id": "de33dfa1c8ec45256552",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2453,7 +2453,7 @@
     "status": "scheduled",
     "id": "43308ec307bc586b5b85",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2494,7 +2494,7 @@
     "status": "scheduled",
     "id": "405d3865a536b292485c",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -2535,7 +2535,7 @@
     "status": "scheduled",
     "id": "659de7f445483d52fa28",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -2576,7 +2576,7 @@
     "status": "scheduled",
     "id": "f0df3ae8e2d9f6d9ec13",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -2616,7 +2616,7 @@
     "status": "scheduled",
     "id": "f201b2b20a7761091aaa",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2656,7 +2656,7 @@
     "status": "scheduled",
     "id": "43c7bd499e363ad76be6",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2696,7 +2696,7 @@
     "status": "scheduled",
     "id": "f1156072e9697c29baa6",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2736,7 +2736,7 @@
     "status": "scheduled",
     "id": "e223235ace273dca893a",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2776,7 +2776,7 @@
     "status": "scheduled",
     "id": "131dbdcc05d790b8a70a",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2816,7 +2816,7 @@
     "status": "scheduled",
     "id": "24cf46af4f36a59109f0",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2856,7 +2856,7 @@
     "status": "scheduled",
     "id": "a2faedbbba2cbcf05099",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2896,7 +2896,7 @@
     "status": "scheduled",
     "id": "c7aeac9b57189daa6f07",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2936,7 +2936,7 @@
     "status": "scheduled",
     "id": "4f931df60bceeeab890f",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -2976,7 +2976,7 @@
     "status": "scheduled",
     "id": "039ef75597c3a896ff17",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3016,7 +3016,7 @@
     "status": "scheduled",
     "id": "9a1ffa4278d28a2f4557",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3056,7 +3056,7 @@
     "status": "scheduled",
     "id": "bb67d6ee41cb8f87c064",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3097,7 +3097,7 @@
     "status": "scheduled",
     "id": "8e2f7a49964f4cc3fb1c",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -3137,7 +3137,7 @@
     "status": "scheduled",
     "id": "3d1f08bf20b407f84ea1",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3177,7 +3177,7 @@
     "status": "scheduled",
     "id": "dbce56649438e1272e9a",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 51.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3233,7 +3233,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Das Münchner Rudelsingen",
@@ -3260,7 +3260,7 @@
     "status": "scheduled",
     "id": "2f23991f3fd7007a8d80",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 50.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -3300,7 +3300,7 @@
     "status": "scheduled",
     "id": "42e1510dfaa1bc279a37",
     "discovered_at": "2026-12-01T09:56:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 46.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -3340,7 +3340,7 @@
     "status": "scheduled",
     "id": "7da3aecf51ca840144da",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -3380,7 +3380,7 @@
     "status": "scheduled",
     "id": "3a569722b0e19e97dff6",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -3420,7 +3420,7 @@
     "status": "scheduled",
     "id": "94bc0e28547c11caf55c",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -3460,7 +3460,7 @@
     "status": "scheduled",
     "id": "865db445968cf1f658bd",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3500,7 +3500,7 @@
     "status": "scheduled",
     "id": "c61c189f6ac3ba19cfda",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3542,7 +3542,7 @@
     "status": "scheduled",
     "id": "2e4559854d53af51c2ea",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3582,7 +3582,7 @@
     "status": "scheduled",
     "id": "35ffc44d7ccf5c915e38",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3622,7 +3622,7 @@
     "status": "scheduled",
     "id": "b8a8f27e68ceaeb1c223",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3662,7 +3662,7 @@
     "status": "scheduled",
     "id": "c7e99f6ace741d6e9fe3",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3685,7 +3685,7 @@
     "start": "2027-01-23T13:30:00+01:00",
     "end": "2027-01-23T16:00:00+01:00",
     "description": null,
-    "location_name": "Alte Kongresshalle",
+    "location_name": "Werk 7 - Theater im Werksviertel",
     "address": null,
     "district": null,
     "category": "family",
@@ -3700,9 +3700,9 @@
     "source_priority": 100,
     "series_id": "conni - das musical",
     "status": "scheduled",
-    "id": "6f674041601a378af8fc",
-    "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "id": "bcc90a931fcd1be11006",
+    "discovered_at": "2026-12-25T20:43:24+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3742,7 +3742,7 @@
     "status": "scheduled",
     "id": "94829edf85c4f29cfdfb",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3782,7 +3782,7 @@
     "status": "scheduled",
     "id": "2f55850c58919e273adc",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 45.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -3838,7 +3838,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Research Playground",
@@ -3880,7 +3880,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Übersichtsführung (Englisch)",
@@ -3922,7 +3922,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Übersichtsführung",
@@ -3964,7 +3964,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Maria Theresia 23. Biografie einer Münchner Villa",
@@ -3990,7 +3990,7 @@
     "status": "scheduled",
     "id": "cf162c758633d1756a68",
     "discovered_at": "2026-09-13T21:01:24+02:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -4029,7 +4029,7 @@
     "status": "scheduled",
     "id": "e8b16961a9d702dbf817",
     "discovered_at": "2026-10-31T12:05:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -4070,7 +4070,7 @@
     "status": "scheduled",
     "id": "4e2f5e00aeb09610bb65",
     "discovered_at": "2026-11-09T13:44:13+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -4111,7 +4111,7 @@
     "status": "scheduled",
     "id": "e6089d48e11a712e0a6c",
     "discovered_at": "2026-12-04T09:31:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -4152,7 +4152,7 @@
     "status": "scheduled",
     "id": "e93d48da7d999c03112f",
     "discovered_at": "2026-12-02T07:46:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4192,7 +4192,7 @@
     "status": "scheduled",
     "id": "5997355ebcc5c9086241",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4231,7 +4231,7 @@
     "status": "scheduled",
     "id": "2e97f73fe04fd25b349a",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4270,7 +4270,7 @@
     "status": "scheduled",
     "id": "6894e8c28518ea25a2e1",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4309,7 +4309,7 @@
     "status": "scheduled",
     "id": "53d492e953a06cbed9c2",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4348,7 +4348,7 @@
     "status": "scheduled",
     "id": "14ada8eaffcb6b275415",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4387,7 +4387,7 @@
     "status": "scheduled",
     "id": "8292c16a95ca41b05482",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4426,7 +4426,7 @@
     "status": "scheduled",
     "id": "4406b70fce0021d6e7d7",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4465,7 +4465,7 @@
     "status": "scheduled",
     "id": "7f21ff262de8e7df50e5",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -4504,7 +4504,7 @@
     "status": "scheduled",
     "id": "997763c54ea696d43da9",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4543,7 +4543,7 @@
     "status": "scheduled",
     "id": "a63a825005a8d39fe5ca",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4582,7 +4582,7 @@
     "status": "scheduled",
     "id": "e89d423774ac59f22c58",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4621,7 +4621,7 @@
     "status": "scheduled",
     "id": "8154d604821a0e678286",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4660,7 +4660,7 @@
     "status": "scheduled",
     "id": "99c0e83ba0b064813daf",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4699,7 +4699,7 @@
     "status": "scheduled",
     "id": "a4fde82e193d2e629792",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4738,7 +4738,7 @@
     "status": "scheduled",
     "id": "459d35ace2dfae51ba9b",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4777,7 +4777,7 @@
     "status": "scheduled",
     "id": "6e3f67db3f611957eb22",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4816,7 +4816,7 @@
     "status": "scheduled",
     "id": "d451a29ea6feaf0b9d21",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4855,7 +4855,7 @@
     "status": "scheduled",
     "id": "9c3a993d6c08a13109c3",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4899,7 +4899,7 @@
     "status": "scheduled",
     "id": "31b37e8755cb8b6b7338",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4943,7 +4943,7 @@
     "status": "scheduled",
     "id": "660780f269124e3efd8e",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -4987,7 +4987,7 @@
     "status": "scheduled",
     "id": "cb95db01f3a176da292d",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5031,7 +5031,7 @@
     "status": "scheduled",
     "id": "022fded619de9f33c1a4",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5075,7 +5075,7 @@
     "status": "scheduled",
     "id": "0b8dfeb94a0968d52748",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5119,7 +5119,7 @@
     "status": "scheduled",
     "id": "eff43818839777cb61a0",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5163,7 +5163,7 @@
     "status": "scheduled",
     "id": "6f9c01882d189def99f1",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5173,11 +5173,6 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-        "priority": 100
-      },
-      {
-        "name": "muenchen.de",
-        "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=1",
         "priority": 100
       }
     ],
@@ -5207,7 +5202,7 @@
     "status": "scheduled",
     "id": "e7c7ff20a1d1368d130c",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5217,6 +5212,11 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
+        "priority": 100
+      },
+      {
+        "name": "muenchen.de",
+        "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder?search=1&type=intro&field_category_one_target_id%5B0%5D=27895&field_category_two_target_id=Familie%20/%20Kinder%20%2827895%29&field_subevent_tags_target_id=&page=1",
         "priority": 100
       }
     ],
@@ -5246,7 +5246,7 @@
     "status": "scheduled",
     "id": "f9496ab2212ff47708fb",
     "discovered_at": "2026-12-15T07:28:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5285,7 +5285,7 @@
     "status": "scheduled",
     "id": "3b0e3a1792acff119536",
     "discovered_at": "2026-12-18T19:45:44+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5324,7 +5324,7 @@
     "status": "scheduled",
     "id": "adf1cad96d3bc3eec411",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5363,7 +5363,7 @@
     "status": "scheduled",
     "id": "ed70c78cc48962f69ab7",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5402,7 +5402,7 @@
     "status": "scheduled",
     "id": "3c6e98e1074aa03ded0c",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5441,7 +5441,7 @@
     "status": "scheduled",
     "id": "36802273e07cb8e185c2",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5481,7 +5481,7 @@
     "status": "scheduled",
     "id": "6dedc5a743b640b6420d",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5520,7 +5520,7 @@
     "status": "scheduled",
     "id": "5c1096716b2c4ff91cb4",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5560,7 +5560,7 @@
     "status": "scheduled",
     "id": "027964701181aa393341",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5599,7 +5599,7 @@
     "status": "scheduled",
     "id": "4e803cbe6ad91cc99c46",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 41.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -5653,7 +5653,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Nächtliche Welten - Fotoausstellung",
@@ -5694,7 +5694,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Research Playground",
@@ -5735,7 +5735,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Übersichtsführung (Englisch)",
@@ -5776,7 +5776,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Übersichtsführung",
@@ -5817,7 +5817,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Nächtliche Welten - Fotoausstellung",
@@ -5858,7 +5858,7 @@
         "priority": 10
       }
     ],
-    "stale": false
+    "stale": true
   },
   {
     "title": "Einführungsworkshop zu KlimaUNgerechtigkeit",
@@ -5884,7 +5884,7 @@
     "status": "scheduled",
     "id": "fc4bf15cbd2321afb455",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 40.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -5922,7 +5922,7 @@
     "status": "scheduled",
     "id": "b7516e0a607f53f06cd2",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 39.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -5962,7 +5962,7 @@
     "status": "scheduled",
     "id": "dad29467d19ceeceb5b0",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 36.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -5999,7 +5999,7 @@
     "status": "scheduled",
     "id": "fc8057df8c91f6b34c19",
     "discovered_at": "2026-10-31T12:05:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -6039,7 +6039,7 @@
     "status": "scheduled",
     "id": "b4e8e5793b4b9f0ebcc4",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6080,7 +6080,7 @@
     "status": "scheduled",
     "id": "0165f0e596ab729e05b9",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6121,7 +6121,7 @@
     "status": "scheduled",
     "id": "27ca787ce4d3b5b0eb91",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6162,7 +6162,7 @@
     "status": "scheduled",
     "id": "591a58f722eb15fc89b5",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6203,7 +6203,7 @@
     "status": "scheduled",
     "id": "1d2a83392b1da650b6b8",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6244,7 +6244,7 @@
     "status": "scheduled",
     "id": "272dd5209e8de00f09d7",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6285,7 +6285,7 @@
     "status": "scheduled",
     "id": "2b31d2cf93508404cd52",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6326,7 +6326,7 @@
     "status": "scheduled",
     "id": "5d56b1829b7f8ec39bed",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6367,7 +6367,7 @@
     "status": "scheduled",
     "id": "64f9ce0dba29f9aaa65e",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6408,7 +6408,7 @@
     "status": "scheduled",
     "id": "66ade3f66ec991357f7b",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6449,7 +6449,7 @@
     "status": "scheduled",
     "id": "98b369b873274db165ee",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6490,7 +6490,7 @@
     "status": "scheduled",
     "id": "db80a809d4c209466544",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6531,7 +6531,7 @@
     "status": "scheduled",
     "id": "3b7ae8a374a6f416ba2d",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -6542,47 +6542,6 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo",
-        "priority": 100
-      }
-    ],
-    "stale": false
-  },
-  {
-    "title": "Future, now!",
-    "source_name": "muenchen.de",
-    "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/future-now",
-    "start": "2026-12-25T11:00:00+01:00",
-    "end": "2026-12-25T17:00:00+01:00",
-    "description": null,
-    "location_name": "Deutsches Theatermuseum",
-    "address": null,
-    "district": null,
-    "category": "exhibition",
-    "tags": [
-      "exhibition",
-      "recurring"
-    ],
-    "price_text": null,
-    "is_free": null,
-    "family_friendly": null,
-    "image_url": null,
-    "all_day": false,
-    "source_priority": 100,
-    "series_id": "future, now!",
-    "status": "scheduled",
-    "id": "d5c8516c485a17fe1ddc",
-    "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
-    "relevance_score": 35.0,
-    "relevance_reasons": [
-      "Dein Schwerpunkt: Ausstellungen",
-      "Heute im Programm",
-      "Neu im Radar"
-    ],
-    "sources": [
-      {
-        "name": "muenchen.de",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/future-now",
         "priority": 100
       }
     ],
@@ -6610,7 +6569,7 @@
     "status": "scheduled",
     "id": "a2a7ec00cbe4f4562896",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -6649,7 +6608,7 @@
     "status": "scheduled",
     "id": "a9e9c3ee540d41d8bf50",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -6689,7 +6648,7 @@
     "status": "scheduled",
     "id": "91a2b593f6292887e160",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -6728,7 +6687,7 @@
     "status": "scheduled",
     "id": "03212f7af8c3418f43f5",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -6767,7 +6726,7 @@
     "status": "scheduled",
     "id": "818544d6e52869ea53d7",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -6807,7 +6766,7 @@
     "status": "scheduled",
     "id": "499f6be3d5825276ff21",
     "discovered_at": "2026-12-23T20:54:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -6847,7 +6806,7 @@
     "status": "scheduled",
     "id": "741eb846547c1cb53131",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -6888,7 +6847,7 @@
     "status": "scheduled",
     "id": "dc378191513500a33b70",
     "discovered_at": "2026-12-22T21:20:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -6929,7 +6888,7 @@
     "status": "scheduled",
     "id": "73992c3d6d46d3e53315",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -6970,7 +6929,7 @@
     "status": "scheduled",
     "id": "dcb7ade8982676628250",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7012,7 +6971,7 @@
     "status": "scheduled",
     "id": "c8a36af977804e41309c",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -7053,7 +7012,7 @@
     "status": "scheduled",
     "id": "294c6e9c2b1e50afc5d5",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7093,7 +7052,7 @@
     "status": "scheduled",
     "id": "1233367fd8989517b965",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -7134,7 +7093,7 @@
     "status": "scheduled",
     "id": "cdb703e9049b856d95b8",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -7175,7 +7134,7 @@
     "status": "scheduled",
     "id": "39f084d65719b97e222f",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 35.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -7215,7 +7174,7 @@
     "status": "scheduled",
     "id": "188437383936a3bf51c0",
     "discovered_at": "2026-10-31T12:05:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7255,7 +7214,7 @@
     "status": "scheduled",
     "id": "03c45059bd04b6da1cfe",
     "discovered_at": "2026-11-29T14:10:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7295,7 +7254,7 @@
     "status": "scheduled",
     "id": "d1b0fdc2ca52045cfbda",
     "discovered_at": "2026-12-03T12:12:15+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -7334,7 +7293,7 @@
     "status": "scheduled",
     "id": "71d86843cce59c51637d",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7378,7 +7337,7 @@
     "status": "scheduled",
     "id": "2f8f34127ae6158c6b23",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7417,7 +7376,7 @@
     "status": "scheduled",
     "id": "8fe4ed97d7deb85a2648",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7456,7 +7415,7 @@
     "status": "scheduled",
     "id": "a922e685c75badf94d48",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7497,7 +7456,7 @@
     "status": "scheduled",
     "id": "7f5cb2f2d4e156126cf2",
     "discovered_at": "2026-12-03T12:12:15+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7537,7 +7496,7 @@
     "status": "scheduled",
     "id": "898c1dec40a543e35b16",
     "discovered_at": "2026-12-03T12:12:15+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7577,7 +7536,7 @@
     "status": "scheduled",
     "id": "990be6aa5b11ebcc0c2e",
     "discovered_at": "2026-12-04T09:31:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7622,7 +7581,7 @@
     "status": "scheduled",
     "id": "c2ed90212bd1617caa5e",
     "discovered_at": "2026-12-03T12:12:15+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7662,7 +7621,7 @@
     "status": "scheduled",
     "id": "c8a39f3418cfce5e8ccb",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7701,7 +7660,7 @@
     "status": "scheduled",
     "id": "446ffeaee72442266e6d",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7740,7 +7699,7 @@
     "status": "scheduled",
     "id": "8a8a800ae5dd5a45faf5",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7780,7 +7739,7 @@
     "status": "scheduled",
     "id": "20a60bc9d533315ebe1e",
     "discovered_at": "2026-12-04T09:31:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7819,7 +7778,7 @@
     "status": "scheduled",
     "id": "e6cfdce4f7fe31c3ca58",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -7860,7 +7819,7 @@
     "status": "scheduled",
     "id": "35e7f06bb02fe102f3dd",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7900,7 +7859,7 @@
     "status": "scheduled",
     "id": "f07a7c63a507453a1f57",
     "discovered_at": "2026-12-04T09:31:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7945,7 +7904,7 @@
     "status": "scheduled",
     "id": "1f39f0ea5968ccb5aedb",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -7985,7 +7944,7 @@
     "status": "scheduled",
     "id": "be65de3c0c7e1ade146d",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8030,7 +7989,7 @@
     "status": "scheduled",
     "id": "cf51876df7d59bea66e5",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8074,7 +8033,7 @@
     "status": "scheduled",
     "id": "263bb47a505bc7f03ae2",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -8113,7 +8072,7 @@
     "status": "scheduled",
     "id": "f0a11c28d50602c73d89",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -8153,7 +8112,7 @@
     "status": "scheduled",
     "id": "dc42897e0c1e3f9f99aa",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8197,7 +8156,7 @@
     "status": "scheduled",
     "id": "9c246efa4838ee5bbefb",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -8237,7 +8196,7 @@
     "status": "scheduled",
     "id": "b7776d4992f5fbb0f604",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8277,7 +8236,7 @@
     "status": "scheduled",
     "id": "d22958f7f82a4a6d0b96",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8322,7 +8281,7 @@
     "status": "scheduled",
     "id": "f016d8aca4664a6cd8e8",
     "discovered_at": "2026-11-29T14:10:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -8361,7 +8320,7 @@
     "status": "scheduled",
     "id": "42c1503e926e020646bf",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8402,7 +8361,7 @@
     "status": "scheduled",
     "id": "059d263c175e3cc04a14",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8442,7 +8401,7 @@
     "status": "scheduled",
     "id": "f1867fe4f204f1a31f95",
     "discovered_at": "2026-12-08T07:26:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8482,7 +8441,7 @@
     "status": "scheduled",
     "id": "6a6de27f572ff3305c1b",
     "discovered_at": "2026-12-09T18:48:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8522,7 +8481,7 @@
     "status": "scheduled",
     "id": "93d684bd9945cc45208d",
     "discovered_at": "2026-12-08T22:18:12+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8566,7 +8525,7 @@
     "status": "scheduled",
     "id": "042cb6d740605c4f5679",
     "discovered_at": "2026-12-04T09:31:29+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -8606,7 +8565,7 @@
     "status": "scheduled",
     "id": "ba9b0b5ac5fc6008b58a",
     "discovered_at": "2026-12-09T18:48:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8646,7 +8605,7 @@
     "status": "scheduled",
     "id": "46f9be3b1d8e28578f1c",
     "discovered_at": "2026-12-09T18:48:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8691,7 +8650,7 @@
     "status": "scheduled",
     "id": "214666c91317aceb3714",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8742,7 +8701,7 @@
     "status": "scheduled",
     "id": "33fb4f76f20639e26a7a",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8783,7 +8742,7 @@
     "status": "scheduled",
     "id": "3a311e8272d05ab2acc8",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8823,7 +8782,7 @@
     "status": "scheduled",
     "id": "c872fb030ca6b62233c1",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8873,7 +8832,7 @@
     "status": "scheduled",
     "id": "150d44be0ebea920caa0",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8923,7 +8882,7 @@
     "status": "scheduled",
     "id": "af431d0d7d4430922099",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -8973,7 +8932,7 @@
     "status": "scheduled",
     "id": "9dbef164a31fb5de234d",
     "discovered_at": "2026-12-03T12:12:15+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -9012,7 +8971,7 @@
     "status": "scheduled",
     "id": "418abdec164bb54b0972",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9058,7 +9017,7 @@
     "status": "scheduled",
     "id": "b1e680b65caaf5924cd4",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9098,7 +9057,7 @@
     "status": "scheduled",
     "id": "0ee8dabda56fd45e3f16",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9148,7 +9107,7 @@
     "status": "scheduled",
     "id": "77ca87b898a41011e03a",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9193,7 +9152,7 @@
     "status": "scheduled",
     "id": "d17c3a1758e73f70b4f3",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9238,7 +9197,7 @@
     "status": "scheduled",
     "id": "5c3247442ed2b8109723",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9283,7 +9242,7 @@
     "status": "scheduled",
     "id": "8dcaa319a1974af31355",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9328,7 +9287,7 @@
     "status": "scheduled",
     "id": "9bed56e08838ea140122",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9374,7 +9333,7 @@
     "status": "scheduled",
     "id": "e945729db9092d161ae3",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9414,7 +9373,7 @@
     "status": "scheduled",
     "id": "87b441da7779321713a0",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9464,7 +9423,7 @@
     "status": "scheduled",
     "id": "d36e15650ea89161260f",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9510,7 +9469,7 @@
     "status": "scheduled",
     "id": "edd4e17c6e5a5f8a9b10",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9550,7 +9509,7 @@
     "status": "scheduled",
     "id": "8da302ce19dc07bcb1c2",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9595,7 +9554,7 @@
     "status": "scheduled",
     "id": "3b6a9bb74a26f01add60",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9646,7 +9605,7 @@
     "status": "scheduled",
     "id": "8bd101763831c14e1804",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -9686,7 +9645,7 @@
     "status": "scheduled",
     "id": "d509d9f55e019d868903",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9737,7 +9696,7 @@
     "status": "scheduled",
     "id": "4ebd7208e510ac7d6cf8",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9777,7 +9736,7 @@
     "status": "scheduled",
     "id": "95b045411f0f6f938134",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9817,7 +9776,7 @@
     "status": "scheduled",
     "id": "8af5c17ea32763de4b35",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9858,7 +9817,7 @@
     "status": "scheduled",
     "id": "e0c65dd4b055c9b3689b",
     "discovered_at": "2026-12-18T19:45:44+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9898,7 +9857,7 @@
     "status": "scheduled",
     "id": "fa11be15b952017ee245",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9938,7 +9897,7 @@
     "status": "scheduled",
     "id": "e6233b1a1a2fd01aad58",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -9979,7 +9938,7 @@
     "status": "scheduled",
     "id": "9a1418bdad4d6134f379",
     "discovered_at": "2026-12-09T18:48:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -10020,7 +9979,7 @@
     "status": "scheduled",
     "id": "52bcc32251eee2788daf",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10060,7 +10019,7 @@
     "status": "scheduled",
     "id": "9975c08a49cb58fb7302",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10100,7 +10059,7 @@
     "status": "scheduled",
     "id": "a6ed23f6db36ce772310",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10139,7 +10098,7 @@
     "status": "scheduled",
     "id": "0db9a0fbc7a10b5d9a67",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10185,7 +10144,7 @@
     "status": "scheduled",
     "id": "8b1a726ec5dd05988d86",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -10225,7 +10184,7 @@
     "status": "scheduled",
     "id": "1dcd18972cc7896ebdce",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10265,7 +10224,7 @@
     "status": "scheduled",
     "id": "7e77e1f3fb6f74b43672",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10311,7 +10270,7 @@
     "status": "scheduled",
     "id": "b7fa16f5b0def0534774",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10351,7 +10310,7 @@
     "status": "scheduled",
     "id": "8700af36bc1e56fbe4a5",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10391,7 +10350,7 @@
     "status": "scheduled",
     "id": "f2adcba7fafe71ace115",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10435,7 +10394,7 @@
     "status": "scheduled",
     "id": "c7d58dde6ffed1c0596d",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10474,7 +10433,7 @@
     "status": "scheduled",
     "id": "65eae90ae0186968d486",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10513,7 +10472,7 @@
     "status": "scheduled",
     "id": "a7f461caf44628665ae5",
     "discovered_at": "2026-12-13T19:58:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10552,7 +10511,7 @@
     "status": "scheduled",
     "id": "478d4d267f5348d840e0",
     "discovered_at": "2026-12-15T07:28:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10591,7 +10550,7 @@
     "status": "scheduled",
     "id": "1b4261b98da060cd2b6c",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10632,7 +10591,7 @@
     "status": "scheduled",
     "id": "6203022242ae3123ff46",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -10672,7 +10631,7 @@
     "status": "scheduled",
     "id": "0079610f8ff042e623c3",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10711,7 +10670,7 @@
     "status": "scheduled",
     "id": "160483ef5adf776ef7d6",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10750,7 +10709,7 @@
     "status": "scheduled",
     "id": "ce8d3fbdaabe5d9f2b69",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10790,7 +10749,7 @@
     "status": "scheduled",
     "id": "9092a0fb217a3a248712",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10830,7 +10789,7 @@
     "status": "scheduled",
     "id": "db8ebdc853f7a2bb0a4b",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10869,7 +10828,7 @@
     "status": "scheduled",
     "id": "6df90db289dd674b169d",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -10909,7 +10868,7 @@
     "status": "scheduled",
     "id": "7e5d2d2772a40a0bb135",
     "discovered_at": "2026-12-17T11:54:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -10949,7 +10908,7 @@
     "status": "scheduled",
     "id": "b225da69db8c5bcf4d95",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -10989,7 +10948,7 @@
     "status": "scheduled",
     "id": "392005909d152fc0c6ec",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -11029,7 +10988,7 @@
     "status": "scheduled",
     "id": "434513c00a8c2b254138",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -11069,7 +11028,7 @@
     "status": "scheduled",
     "id": "8b59001d2da0f49f8b08",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Familie",
@@ -11108,7 +11067,7 @@
     "status": "scheduled",
     "id": "cefe464c0f78d0a50666",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11147,7 +11106,7 @@
     "status": "scheduled",
     "id": "5dbee1a6198769bc917e",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11186,7 +11145,7 @@
     "status": "scheduled",
     "id": "9a7a4741b69c0a5b4070",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11224,7 +11183,7 @@
     "status": "scheduled",
     "id": "cb741a3649b1187fe0b6",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11263,7 +11222,7 @@
     "status": "scheduled",
     "id": "cbd60639c16beb5fed86",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11302,7 +11261,7 @@
     "status": "scheduled",
     "id": "1bbed453255ba2d87050",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 31.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -11341,7 +11300,7 @@
     "status": "scheduled",
     "id": "82d43baad4caccf9b2da",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -11381,7 +11340,7 @@
     "status": "scheduled",
     "id": "e060391e6b17524fe844",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11421,7 +11380,7 @@
     "status": "scheduled",
     "id": "9d8054f530819836e797",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11461,7 +11420,47 @@
     "status": "scheduled",
     "id": "763c11a2f18e812562c5",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
+    "relevance_score": 29.0,
+    "relevance_reasons": [
+      "Dein Schwerpunkt: Kultur",
+      "Heute im Programm",
+      "Neu im Radar"
+    ],
+    "sources": [
+      {
+        "name": "muenchen.de",
+        "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27884&search=true",
+        "priority": 100
+      }
+    ],
+    "stale": false
+  },
+  {
+    "title": "Future, now!",
+    "source_name": "muenchen.de",
+    "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27884&search=true",
+    "start": "2026-12-25T11:00:00+01:00",
+    "end": "2026-12-25T17:00:00+01:00",
+    "description": null,
+    "location_name": "Deutsches Theatermuseum",
+    "address": null,
+    "district": null,
+    "category": "culture",
+    "tags": [
+      "recurring"
+    ],
+    "price_text": null,
+    "is_free": null,
+    "family_friendly": null,
+    "image_url": null,
+    "all_day": false,
+    "source_priority": 100,
+    "series_id": "future, now!",
+    "status": "scheduled",
+    "id": "d5c8516c485a17fe1ddc",
+    "discovered_at": "2026-12-24T12:20:06+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11501,7 +11500,7 @@
     "status": "scheduled",
     "id": "53f26ffcdd5fea6d17ab",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11541,7 +11540,7 @@
     "status": "scheduled",
     "id": "8d163feada85d6eae698",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11581,7 +11580,7 @@
     "status": "scheduled",
     "id": "e788028191dcc72aa2c1",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11622,7 +11621,7 @@
     "status": "scheduled",
     "id": "d9e9aa85811df7d2a984",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -11641,7 +11640,7 @@
   {
     "title": "Die Weihnachtsgans Auguste",
     "source_name": "muenchen.de",
-    "source_url": "https://www.muenchen.de/veranstaltungen/event/?title=Weihnacht&search=1&type=intro&page=1",
+    "source_url": "https://www.muenchen.de/veranstaltungen/event/?title=Weihnacht&search=true",
     "start": "2026-12-30T16:00:00+01:00",
     "end": "2026-12-30T19:00:00+01:00",
     "description": null,
@@ -11660,7 +11659,7 @@
     "status": "scheduled",
     "id": "0955e023e323656d9e4d",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11669,7 +11668,7 @@
     "sources": [
       {
         "name": "muenchen.de",
-        "url": "https://www.muenchen.de/veranstaltungen/event/?title=Weihnacht&search=1&type=intro&page=1",
+        "url": "https://www.muenchen.de/veranstaltungen/event/?title=Weihnacht&search=true",
         "priority": 100
       }
     ],
@@ -11697,7 +11696,7 @@
     "status": "scheduled",
     "id": "19115d5f1a0316d1419f",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11734,7 +11733,7 @@
     "status": "scheduled",
     "id": "29cc7819734135ba9e94",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11771,7 +11770,7 @@
     "status": "scheduled",
     "id": "45c9a354a7a74467835f",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11808,7 +11807,7 @@
     "status": "scheduled",
     "id": "3980b5efc27f775b0817",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11845,7 +11844,7 @@
     "status": "scheduled",
     "id": "4c649d11eae820c04f8e",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11882,7 +11881,7 @@
     "status": "scheduled",
     "id": "ed860be65a4583843b82",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11919,7 +11918,7 @@
     "status": "scheduled",
     "id": "42eeaa372b0657bd23a7",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11956,7 +11955,7 @@
     "status": "scheduled",
     "id": "d530ada30d88f6c9cb00",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -11993,7 +11992,7 @@
     "status": "scheduled",
     "id": "dd6a0a45cdbd19849a0b",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12030,7 +12029,7 @@
     "status": "scheduled",
     "id": "c1f4f801d6609e28e435",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12067,7 +12066,7 @@
     "status": "scheduled",
     "id": "f7de2957d44813eb52d1",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12104,7 +12103,7 @@
     "status": "scheduled",
     "id": "c3b2021a297eb173b7ce",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12141,7 +12140,7 @@
     "status": "scheduled",
     "id": "541f1ebf1fb9a789c46d",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12178,7 +12177,7 @@
     "status": "scheduled",
     "id": "4aa248a228df1498223c",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12215,7 +12214,7 @@
     "status": "scheduled",
     "id": "3d5cb3149bcbe0735973",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12252,7 +12251,7 @@
     "status": "scheduled",
     "id": "6dbbd9f54f6e64017100",
     "discovered_at": "2026-12-22T21:20:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12289,7 +12288,7 @@
     "status": "scheduled",
     "id": "9c78b400413be205fa22",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12326,7 +12325,7 @@
     "status": "scheduled",
     "id": "8d8b2699af324dc6e9eb",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12363,7 +12362,7 @@
     "status": "scheduled",
     "id": "a5491ef308cefac8d857",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12400,7 +12399,7 @@
     "status": "scheduled",
     "id": "e1cdf209bc5bc5ea58eb",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12437,7 +12436,7 @@
     "status": "scheduled",
     "id": "242a3e0aa5fbcfb912dd",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12474,7 +12473,7 @@
     "status": "scheduled",
     "id": "71ea76f18911a2f155fc",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12511,7 +12510,7 @@
     "status": "scheduled",
     "id": "cbd24b497e3ffd621327",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12548,7 +12547,7 @@
     "status": "scheduled",
     "id": "dacd645514937dbc16c5",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 29.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -12588,7 +12587,7 @@
     "status": "scheduled",
     "id": "f5ddfd72afa2e5d035f9",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -12628,7 +12627,7 @@
     "status": "scheduled",
     "id": "1eb3d33be2016377cc82",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12668,7 +12667,7 @@
     "status": "scheduled",
     "id": "10aafa1ca5c31b6e5075",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12708,7 +12707,7 @@
     "status": "scheduled",
     "id": "3fa58cbfcf3379f9c0b0",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12748,7 +12747,7 @@
     "status": "scheduled",
     "id": "4be66d6c549052420ef3",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12788,7 +12787,7 @@
     "status": "scheduled",
     "id": "4ea32dc86221764ebe0d",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12828,7 +12827,7 @@
     "status": "scheduled",
     "id": "8a8b5f06c2a6a5acd2a5",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12868,7 +12867,7 @@
     "status": "scheduled",
     "id": "a97f6d0e4424f95852b8",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12908,7 +12907,7 @@
     "status": "scheduled",
     "id": "e1b716df5704b25d549c",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12948,7 +12947,7 @@
     "status": "scheduled",
     "id": "e8df831fec9658f6f4dd",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -12988,7 +12987,7 @@
     "status": "scheduled",
     "id": "f5282b211b0b7158fabc",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -13028,7 +13027,7 @@
     "status": "scheduled",
     "id": "035f7a3c336ac4f1985e",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -13068,7 +13067,7 @@
     "status": "scheduled",
     "id": "39c798445dc643228f70",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -13108,7 +13107,7 @@
     "status": "scheduled",
     "id": "3a0843cf847b117c1efd",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -13118,46 +13117,6 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/monacensia-literatur-haltung-rachel-salamanders-archiv",
-        "priority": 100
-      }
-    ],
-    "stale": false
-  },
-  {
-    "title": "Future, now!",
-    "source_name": "muenchen.de",
-    "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/future-now",
-    "start": "2026-12-26T11:00:00+01:00",
-    "end": "2026-12-26T17:00:00+01:00",
-    "description": null,
-    "location_name": "Deutsches Theatermuseum",
-    "address": null,
-    "district": null,
-    "category": "exhibition",
-    "tags": [
-      "exhibition",
-      "recurring"
-    ],
-    "price_text": null,
-    "is_free": null,
-    "family_friendly": null,
-    "image_url": null,
-    "all_day": false,
-    "source_priority": 100,
-    "series_id": "future, now!",
-    "status": "scheduled",
-    "id": "e0384c1da8d7ce5e0bf4",
-    "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
-    "relevance_score": 25.0,
-    "relevance_reasons": [
-      "Dein Schwerpunkt: Ausstellungen",
-      "Neu im Radar"
-    ],
-    "sources": [
-      {
-        "name": "muenchen.de",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/future-now",
         "priority": 100
       }
     ],
@@ -13188,7 +13147,7 @@
     "status": "scheduled",
     "id": "c19aaeabe763702cd079",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Ausstellungen",
@@ -13225,7 +13184,7 @@
     "status": "scheduled",
     "id": "f784bd76a66af69e0678",
     "discovered_at": "2026-12-01T09:56:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13263,7 +13222,7 @@
     "status": "scheduled",
     "id": "c4cfe38a829af7076ede",
     "discovered_at": "2026-12-06T14:09:34+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13301,7 +13260,7 @@
     "status": "scheduled",
     "id": "27804c0293b43455c9af",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -13340,7 +13299,7 @@
     "status": "scheduled",
     "id": "379d52b36ffd998e8e3e",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13376,7 +13335,7 @@
     "status": "scheduled",
     "id": "fffeb5583aa881d8f4df",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13412,7 +13371,7 @@
     "status": "scheduled",
     "id": "7ede8f8fd9b25b1f795e",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13453,7 +13412,7 @@
     "status": "scheduled",
     "id": "9b4829b6d88ce6e0eab2",
     "discovered_at": "2026-12-08T07:26:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13463,42 +13422,6 @@
         "name": "Olympiapark",
         "url": "https://www.olympiapark.de/de/veranstaltungen/das-phantom-der-oper-n6046",
         "priority": 10
-      }
-    ],
-    "stale": false
-  },
-  {
-    "title": "PUNCHFEST 2027",
-    "source_name": "muenchen.de",
-    "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27886&search=1&field_category_two_target_id=Konzerte%20%2827886%29&type=intro&page=1",
-    "start": "2027-01-09T19:00:00+01:00",
-    "end": "2027-01-09T21:00:00+01:00",
-    "description": null,
-    "location_name": "Backstage",
-    "address": null,
-    "district": null,
-    "category": "culture",
-    "tags": [],
-    "price_text": null,
-    "is_free": null,
-    "family_friendly": null,
-    "image_url": null,
-    "all_day": false,
-    "source_priority": 100,
-    "series_id": "punchfest 2027",
-    "status": "scheduled",
-    "id": "cebbc918400ca32ebea0",
-    "discovered_at": "2026-12-18T13:36:44+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
-    "relevance_score": 25.0,
-    "relevance_reasons": [
-      "Dein Schwerpunkt: Kultur"
-    ],
-    "sources": [
-      {
-        "name": "muenchen.de",
-        "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27886&search=1&field_category_two_target_id=Konzerte%20%2827886%29&type=intro&page=1",
-        "priority": 100
       }
     ],
     "stale": false
@@ -13525,7 +13448,7 @@
     "status": "scheduled",
     "id": "348da349b29db0e8be63",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13561,7 +13484,7 @@
     "status": "scheduled",
     "id": "504217d0d15d6e13f34f",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13597,7 +13520,7 @@
     "status": "scheduled",
     "id": "d195f22c6255b6b801ef",
     "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13635,7 +13558,7 @@
     "status": "scheduled",
     "id": "ad18b011cbb5a5e4d083",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13671,7 +13594,7 @@
     "status": "scheduled",
     "id": "830d44bba1b713a37ffa",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13710,7 +13633,7 @@
     "status": "scheduled",
     "id": "398d2088264c2e3fb8e2",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -13747,7 +13670,7 @@
     "status": "scheduled",
     "id": "22eb774d9d0052ba94c5",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13783,7 +13706,7 @@
     "status": "scheduled",
     "id": "4f933a5b0b3ddaa45e42",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13821,7 +13744,7 @@
     "status": "scheduled",
     "id": "876d2cf7167e890c414d",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13857,7 +13780,7 @@
     "status": "scheduled",
     "id": "950bf0f7a24262119212",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13893,7 +13816,7 @@
     "status": "scheduled",
     "id": "0eee1697d2951857072c",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13929,7 +13852,7 @@
     "status": "scheduled",
     "id": "45b29cdc5a8e39f72679",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -13965,7 +13888,7 @@
     "status": "scheduled",
     "id": "4a4d26906b84717e6002",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14003,7 +13926,7 @@
     "status": "scheduled",
     "id": "703ccb2e943daebf6fb2",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14039,7 +13962,7 @@
     "status": "scheduled",
     "id": "81fd26870ce87afd1621",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14075,7 +13998,7 @@
     "status": "scheduled",
     "id": "84af0011c91fbeaa13bb",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14111,7 +14034,7 @@
     "status": "scheduled",
     "id": "98ff033bc560f753f7e9",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14147,7 +14070,7 @@
     "status": "scheduled",
     "id": "a7d413ff725fb04ffba2",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14183,7 +14106,7 @@
     "status": "scheduled",
     "id": "0873ba44520da5b15d7b",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14219,7 +14142,7 @@
     "status": "scheduled",
     "id": "9feb6b9c37d6e3b27ecc",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14255,7 +14178,7 @@
     "status": "scheduled",
     "id": "4849ee16559495616156",
     "discovered_at": "2026-12-17T11:54:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14291,7 +14214,7 @@
     "status": "scheduled",
     "id": "54c75a5f546d9263dd6a",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14334,7 +14257,7 @@
     "status": "scheduled",
     "id": "76ed1da60967716bc3e9",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -14374,7 +14297,7 @@
     "status": "scheduled",
     "id": "ce01000a878f7e495e48",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14415,7 +14338,7 @@
     "status": "scheduled",
     "id": "fba2169007c718ad7a6f",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14456,7 +14379,7 @@
     "status": "scheduled",
     "id": "01309571db9f323308bb",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14497,7 +14420,7 @@
     "status": "scheduled",
     "id": "09c02f83a25c54899871",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14537,7 +14460,7 @@
     "status": "scheduled",
     "id": "f7d8d9a39755f9a3b44f",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14576,7 +14499,7 @@
     "status": "scheduled",
     "id": "05f32bb7cb97b37227d0",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -14616,7 +14539,7 @@
     "status": "scheduled",
     "id": "e28d8317e0005b0582c6",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14656,7 +14579,7 @@
     "status": "scheduled",
     "id": "915f39dc3543263ff9d2",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 25.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen",
@@ -14696,7 +14619,7 @@
     "status": "scheduled",
     "id": "0b6a108c5705f3ef539e",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -14737,7 +14660,7 @@
     "status": "scheduled",
     "id": "4cb4fa2b7bb1e7a64599",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -14776,7 +14699,7 @@
     "status": "scheduled",
     "id": "618f8fb07130a7f908cf",
     "discovered_at": "2026-12-14T09:35:33+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -14814,7 +14737,7 @@
     "status": "scheduled",
     "id": "8e563ebfba56e1d03752",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -14852,7 +14775,7 @@
     "status": "scheduled",
     "id": "20630cdcf1f467ef8fe5",
     "discovered_at": "2026-12-15T07:28:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -14890,7 +14813,7 @@
     "status": "scheduled",
     "id": "c9f555028b20c49281a0",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -14928,7 +14851,7 @@
     "status": "scheduled",
     "id": "f6bd824837e63c5411eb",
     "discovered_at": "2026-12-15T07:28:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -14966,7 +14889,7 @@
     "status": "scheduled",
     "id": "12c534c5b2c624a86c9c",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15004,7 +14927,7 @@
     "status": "scheduled",
     "id": "f5b24cb737aa870ebcad",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15042,7 +14965,7 @@
     "status": "scheduled",
     "id": "9a17c345cf3e397060e4",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15080,7 +15003,7 @@
     "status": "scheduled",
     "id": "bc6612b59f0f9c7cc1aa",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15118,7 +15041,7 @@
     "status": "scheduled",
     "id": "6854a7dbb5cc19563ae4",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15156,7 +15079,7 @@
     "status": "scheduled",
     "id": "5ddc0b8b523e5ea77436",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15194,7 +15117,7 @@
     "status": "scheduled",
     "id": "fab40c2a3e2e620d5db9",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15232,7 +15155,7 @@
     "status": "scheduled",
     "id": "115c1f25ca4b21b481a0",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15270,7 +15193,7 @@
     "status": "scheduled",
     "id": "15ed01e5fd7c1ca07924",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15308,7 +15231,7 @@
     "status": "scheduled",
     "id": "1df529fdde3187c0670d",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15346,7 +15269,7 @@
     "status": "scheduled",
     "id": "d1f0cabb6db79a153eba",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15385,7 +15308,7 @@
     "status": "scheduled",
     "id": "1be370353c4e996530c8",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15424,7 +15347,7 @@
     "status": "scheduled",
     "id": "c69f9c44e61544f5a2ca",
     "discovered_at": "2026-12-05T02:41:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15462,7 +15385,7 @@
     "status": "scheduled",
     "id": "38c6659b3783d18f264a",
     "discovered_at": "2026-12-17T19:55:47+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15500,7 +15423,7 @@
     "status": "scheduled",
     "id": "bf40b40fdd9d5b43d07d",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15539,7 +15462,7 @@
     "status": "scheduled",
     "id": "d524ca440ecb04586c1f",
     "discovered_at": "2026-12-07T15:59:35+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15578,7 +15501,7 @@
     "status": "scheduled",
     "id": "2dcb9d5073b20f861dd0",
     "discovered_at": "2026-12-08T07:26:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15616,7 +15539,7 @@
     "status": "scheduled",
     "id": "87dc0eccd89acfbbf2d3",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15654,7 +15577,7 @@
     "status": "scheduled",
     "id": "fff3167c4ff1aa5fa6c5",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15694,7 +15617,7 @@
     "status": "scheduled",
     "id": "dedb391fdfb1c416b0e3",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15732,7 +15655,7 @@
     "status": "scheduled",
     "id": "0354cc59caa7389a9c1a",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15770,7 +15693,7 @@
     "status": "scheduled",
     "id": "54778c76cc0a9f674a7a",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15808,7 +15731,7 @@
     "status": "scheduled",
     "id": "a5b9756b5cf2c5ffdbcd",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15848,7 +15771,7 @@
     "status": "scheduled",
     "id": "be6fa8eadf9311123d6e",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15887,7 +15810,7 @@
     "status": "scheduled",
     "id": "a8b4ec91e7155391ca88",
     "discovered_at": "2026-12-10T09:11:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -15902,11 +15825,11 @@
     "stale": false
   },
   {
-    "title": "The Rock'n'Roll Wrestling Bash",
+    "title": "PUNCHFEST 2027",
     "source_name": "muenchen.de",
     "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
     "start": "2027-01-09T19:00:00+01:00",
-    "end": "2027-01-09T23:00:00+01:00",
+    "end": "2027-01-09T21:00:00+01:00",
     "description": null,
     "location_name": "Backstage",
     "address": null,
@@ -15921,11 +15844,11 @@
     "image_url": null,
     "all_day": false,
     "source_priority": 100,
-    "series_id": "the rock'n'roll wrestling bash",
+    "series_id": "punchfest 2027",
     "status": "scheduled",
-    "id": "f4373fad3b1dfec3f92c",
-    "discovered_at": "2026-12-19T10:58:18+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "id": "cebbc918400ca32ebea0",
+    "discovered_at": "2026-12-18T13:36:44+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -15934,6 +15857,11 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
+        "priority": 100
+      },
+      {
+        "name": "muenchen.de",
+        "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27886&search=1&field_category_two_target_id=Konzerte%20%2827886%29&type=intro&page=1",
         "priority": 100
       }
     ],
@@ -15964,7 +15892,7 @@
     "status": "scheduled",
     "id": "99f0f4f38eb56693a61a",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16003,7 +15931,7 @@
     "status": "scheduled",
     "id": "1b0b6eb6b9fc28cbba6f",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16041,7 +15969,7 @@
     "status": "scheduled",
     "id": "e3737b010ce16204c5ff",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -16080,7 +16008,7 @@
     "status": "scheduled",
     "id": "cec4f98514ac16f89bc4",
     "discovered_at": "2026-12-11T03:30:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -16124,7 +16052,7 @@
     "status": "scheduled",
     "id": "f170b4611444646c2e9b",
     "discovered_at": "2026-12-15T07:28:08+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16164,7 +16092,7 @@
     "status": "scheduled",
     "id": "1b4524fab0b9c55e4e6c",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16202,7 +16130,7 @@
     "status": "scheduled",
     "id": "a8d132298c38dcc9240e",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -16240,7 +16168,7 @@
     "status": "scheduled",
     "id": "793c5d29c684b1aa430b",
     "discovered_at": "2026-12-16T05:15:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -16279,7 +16207,7 @@
     "status": "scheduled",
     "id": "fd113042d9c65d8a5a3f",
     "discovered_at": "2026-12-17T11:54:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16319,7 +16247,7 @@
     "status": "scheduled",
     "id": "c4261f1294b641c36328",
     "discovered_at": "2026-12-18T13:36:44+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16358,7 +16286,7 @@
     "status": "scheduled",
     "id": "63646485327bc76fa5fd",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16397,7 +16325,7 @@
     "status": "scheduled",
     "id": "129df8ad00e9cb941a3f",
     "discovered_at": "2026-12-18T11:28:19+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16436,7 +16364,7 @@
     "status": "scheduled",
     "id": "a44392fc8b4c9f20b783",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Museen"
@@ -16474,7 +16402,7 @@
     "status": "scheduled",
     "id": "af29bb57ad670e3acb02",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 21.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -16513,7 +16441,7 @@
     "status": "scheduled",
     "id": "151cb2d6f529d7cc059b",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -16552,7 +16480,7 @@
     "status": "scheduled",
     "id": "416e615e1c219d74b002",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16591,7 +16519,7 @@
     "status": "scheduled",
     "id": "3c9155e16f932b212e79",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16630,7 +16558,7 @@
     "status": "scheduled",
     "id": "69357f723aa32a627b5c",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16669,7 +16597,7 @@
     "status": "scheduled",
     "id": "c6c0b3e7799c8db51b20",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16709,7 +16637,7 @@
     "status": "scheduled",
     "id": "c89f9776546e51affe3a",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -16719,6 +16647,45 @@
       {
         "name": "muenchen.de",
         "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach",
+        "priority": 100
+      }
+    ],
+    "stale": false
+  },
+  {
+    "title": "Future, now!",
+    "source_name": "muenchen.de",
+    "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27884&search=1&field_category_two_target_id=Freizeit%20%2827884%29&type=intro&page=1",
+    "start": "2026-12-26T11:00:00+01:00",
+    "end": "2026-12-26T17:00:00+01:00",
+    "description": null,
+    "location_name": "Deutsches Theatermuseum",
+    "address": null,
+    "district": null,
+    "category": "culture",
+    "tags": [
+      "recurring"
+    ],
+    "price_text": null,
+    "is_free": null,
+    "family_friendly": null,
+    "image_url": null,
+    "all_day": false,
+    "source_priority": 100,
+    "series_id": "future, now!",
+    "status": "scheduled",
+    "id": "e0384c1da8d7ce5e0bf4",
+    "discovered_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
+    "relevance_score": 19.0,
+    "relevance_reasons": [
+      "Dein Schwerpunkt: Kultur",
+      "Neu im Radar"
+    ],
+    "sources": [
+      {
+        "name": "muenchen.de",
+        "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27884&search=1&field_category_two_target_id=Freizeit%20%2827884%29&type=intro&page=1",
         "priority": 100
       }
     ],
@@ -16748,7 +16715,7 @@
     "status": "scheduled",
     "id": "8f1dcda6fa9a4e30bc3e",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16787,7 +16754,7 @@
     "status": "scheduled",
     "id": "b90b91733f9c491784b6",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16827,7 +16794,7 @@
     "status": "scheduled",
     "id": "27f74d8e0476edf6e3e4",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -16866,7 +16833,7 @@
     "status": "scheduled",
     "id": "d1b5c5a74daf374f8c84",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16906,7 +16873,7 @@
     "status": "scheduled",
     "id": "470267f02cf093798a9c",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -16945,7 +16912,7 @@
     "status": "scheduled",
     "id": "0943544478b33bd95ca1",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -16985,7 +16952,7 @@
     "status": "scheduled",
     "id": "d8efe743a18eee61ac38",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -17025,7 +16992,7 @@
     "status": "scheduled",
     "id": "e0b5078dea4488303ab4",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -17065,7 +17032,7 @@
     "status": "scheduled",
     "id": "3da79be6ee1ab3fae788",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte",
@@ -17104,7 +17071,7 @@
     "status": "scheduled",
     "id": "065266c7a1f2317948f0",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17143,7 +17110,7 @@
     "status": "scheduled",
     "id": "0d229861ea39d5cafc8e",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17182,7 +17149,7 @@
     "status": "scheduled",
     "id": "10a0ce3d511cfca58a5c",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17221,7 +17188,7 @@
     "status": "scheduled",
     "id": "a483359b7aff1d18da77",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17260,7 +17227,7 @@
     "status": "scheduled",
     "id": "8b474382dcc035ac245f",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17299,7 +17266,7 @@
     "status": "scheduled",
     "id": "352d26fb301658a3b59c",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17338,7 +17305,7 @@
     "status": "scheduled",
     "id": "f60986b4cfa1258d5a57",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17377,7 +17344,7 @@
     "status": "scheduled",
     "id": "f6ad6de08944e706f6b6",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17416,7 +17383,7 @@
     "status": "scheduled",
     "id": "f9a8668bc1bbde7f4938",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17455,7 +17422,7 @@
     "status": "scheduled",
     "id": "f281636d1ad7b9452800",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17494,7 +17461,7 @@
     "status": "scheduled",
     "id": "a06a3d70fd4e38188af0",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17533,7 +17500,7 @@
     "status": "scheduled",
     "id": "e4df8a47944c354a90b5",
     "discovered_at": "2026-12-23T12:21:07+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17572,7 +17539,7 @@
     "status": "scheduled",
     "id": "6cefbccff4d466c2d8e4",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17611,7 +17578,7 @@
     "status": "scheduled",
     "id": "116755dd11a14216f75b",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17650,7 +17617,7 @@
     "status": "scheduled",
     "id": "9e519ddf8abdb93c91c8",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17689,7 +17656,7 @@
     "status": "scheduled",
     "id": "c91f9c195a14efa82ebc",
     "discovered_at": "2026-12-24T12:20:06+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17728,7 +17695,7 @@
     "status": "scheduled",
     "id": "5009e2fa5628235366ae",
     "discovered_at": "2026-12-24T20:54:52+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17767,7 +17734,7 @@
     "status": "scheduled",
     "id": "5bb2298eddd4dd9b695d",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17806,7 +17773,7 @@
     "status": "scheduled",
     "id": "bfef66f1b189a3a6b5ad",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17845,7 +17812,7 @@
     "status": "scheduled",
     "id": "79e96ffb116d78e379dc",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17884,7 +17851,7 @@
     "status": "scheduled",
     "id": "42e68da4b4ace75d3a9d",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17923,7 +17890,7 @@
     "status": "scheduled",
     "id": "a20e0ac811d39dc3ced5",
     "discovered_at": "2026-12-25T12:27:58+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 19.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur",
@@ -17962,7 +17929,7 @@
     "status": "scheduled",
     "id": "b16974992ec895ecfee6",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -18001,7 +17968,7 @@
     "status": "scheduled",
     "id": "df2beb80b02014074610",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte"
@@ -18040,7 +18007,7 @@
     "status": "scheduled",
     "id": "3bae4da81b6dc40a3db0",
     "discovered_at": "2026-12-23T20:54:26+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik",
@@ -18079,7 +18046,7 @@
     "status": "scheduled",
     "id": "c20ae8471fd6ac381f85",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -18118,7 +18085,7 @@
     "status": "scheduled",
     "id": "ca2e41cab433bbf115d3",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte"
@@ -18157,7 +18124,7 @@
     "status": "scheduled",
     "id": "d5226a36f7c1ef60428f",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Märkte"
@@ -18795,7 +18762,7 @@
     "status": "scheduled",
     "id": "e7325b58bfe7093f7cf3",
     "discovered_at": "2026-12-20T11:01:37+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -18913,7 +18880,7 @@
     "status": "scheduled",
     "id": "6bd3ad8ee20fc5cd9c85",
     "discovered_at": "2026-12-21T23:01:55+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Kultur"
@@ -18951,7 +18918,7 @@
     "status": "scheduled",
     "id": "0f91d1c90783baa7f093",
     "discovered_at": "2026-12-09T18:48:20+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 15,
     "relevance_reasons": [],
     "sources": [
@@ -21429,7 +21396,7 @@
     "status": "scheduled",
     "id": "bb9ce87b9e373357bc8b",
     "discovered_at": "2026-12-22T12:18:38+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 11.0,
     "relevance_reasons": [
       "Dein Schwerpunkt: Musik"
@@ -21467,7 +21434,7 @@
     "status": "scheduled",
     "id": "771267892bf318e1df8c",
     "discovered_at": "2026-12-12T20:28:01+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 5,
     "relevance_reasons": [],
     "sources": [
@@ -21503,7 +21470,7 @@
     "status": "scheduled",
     "id": "32b6144abba08315548a",
     "discovered_at": "2026-12-17T11:54:23+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 5,
     "relevance_reasons": [],
     "sources": [
@@ -21539,7 +21506,7 @@
     "status": "scheduled",
     "id": "be1000d4d6fefc89edfe",
     "discovered_at": "2026-12-21T12:41:28+01:00",
-    "updated_at": "2026-12-25T12:27:58+01:00",
+    "updated_at": "2026-12-25T20:43:24+01:00",
     "relevance_score": 5,
     "relevance_reasons": [],
     "sources": [
