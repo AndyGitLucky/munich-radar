@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24T20:54:52+01:00",
+  "last_updated": "2026-12-25T12:27:58+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
-  "events_collected": 577,
-  "events_after_deduplication": 530,
+  "events_collected": 582,
+  "events_after_deduplication": 536,
   "stale_events": 78,
   "sources": [
     {
@@ -105,7 +105,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 316,
+      "events": 321,
       "warnings": []
     },
     {
@@ -188,52 +188,53 @@
   },
   "views": {
     "today": [
-      "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817",
-      "4e2f5e00aeb09610bb65"
+      "ee4f59de9bb29562223c",
+      "fc2a510da149de5082d7",
+      "d88953a984b78134e5cf",
+      "b45b75fc6d99254f9abd",
+      "37f0bf16d20e7ad43e49"
     ],
     "tomorrow": [
-      "fc2a510da149de5082d7",
-      "d9e9aa85811df7d2a984",
-      "b45b75fc6d99254f9abd",
-      "42e1510dfaa1bc279a37",
-      "37f0bf16d20e7ad43e49"
+      "5adb08bf971edf87771a",
+      "990be6aa5b11ebcc0c2e",
+      "e2baefee108c9ab4913a",
+      "36d94b50e182b303d0ed",
+      "9f0e56da45c9fafa0815"
     ],
     "weekend": [
       "a2ab919a665faec02bef",
-      "446ffeaee72442266e6d",
+      "a9e9c3ee540d41d8bf50",
       "e2baefee108c9ab4913a",
       "c794f257164837156e42",
       "0a572c00d30469238e31"
     ],
     "upcoming": [
       "a2ab919a665faec02bef",
-      "fc2a510da149de5082d7",
-      "6d43bc1d2e316874ba13",
+      "a9e9c3ee540d41d8bf50",
       "e2baefee108c9ab4913a",
-      "c794f257164837156e42"
+      "c794f257164837156e42",
+      "0a572c00d30469238e31"
     ],
     "new": [
+      "ee4f59de9bb29562223c",
       "a2ab919a665faec02bef",
-      "446ffeaee72442266e6d",
-      "6d43bc1d2e316874ba13",
-      "e2baefee108c9ab4913a",
-      "c794f257164837156e42"
+      "d88953a984b78134e5cf",
+      "b45b75fc6d99254f9abd",
+      "e2baefee108c9ab4913a"
     ]
   },
   "heads_up": [
     {
-      "event_id": "c794f257164837156e42",
-      "days_until": 3
+      "event_id": "e2baefee108c9ab4913a",
+      "days_until": 1
     },
     {
-      "event_id": "0a572c00d30469238e31",
-      "days_until": 3
+      "event_id": "36d94b50e182b303d0ed",
+      "days_until": 1
     },
     {
-      "event_id": "405d3865a536b292485c",
-      "days_until": 3
+      "event_id": "9f0e56da45c9fafa0815",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -373,5 +374,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "9d36d54adff5d843703f8083d1e39a24dc189e932c396ee710c4400943141b0b"
+  "data_hash": "897ba7f63e4752f6ae0d7986a0a3cc48e93cfb941a5884011e8ca8d5e2504568"
 }
