@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T19:45:09+01:00",
+  "last_updated": "2026-12-26T23:41:54+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 5,
+      "events": 6,
       "warnings": []
     },
     {
@@ -131,7 +131,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -188,39 +188,39 @@
   },
   "views": {
     "today": [
-      "3bae4da81b6dc40a3db0",
-      "bb9ce87b9e373357bc8b",
-      "e2baefee108c9ab4913a",
-      "151cb2d6f529d7cc059b",
-      "42e1510dfaa1bc279a37"
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65",
+      "8a8a800ae5dd5a45faf5"
     ],
     "tomorrow": [
       "a2ab919a665faec02bef",
       "f07a7c63a507453a1f57",
-      "c794f257164837156e42",
       "0a572c00d30469238e31",
-      "405d3865a536b292485c"
+      "c794f257164837156e42",
+      "97c55ed7debddee44ee3"
     ],
     "weekend": [
       "a2ab919a665faec02bef",
-      "3bae4da81b6dc40a3db0",
-      "e2baefee108c9ab4913a",
+      "f07a7c63a507453a1f57",
+      "0a572c00d30469238e31",
       "c794f257164837156e42",
-      "0a572c00d30469238e31"
+      "97c55ed7debddee44ee3"
     ],
     "upcoming": [
       "a2ab919a665faec02bef",
       "f07a7c63a507453a1f57",
       "6d43bc1d2e316874ba13",
-      "c794f257164837156e42",
-      "0a572c00d30469238e31"
+      "0a572c00d30469238e31",
+      "c794f257164837156e42"
     ],
     "new": [
       "a2ab919a665faec02bef",
-      "3bae4da81b6dc40a3db0",
-      "e2baefee108c9ab4913a",
+      "8b582ecefc9252bfa2a9",
       "6d43bc1d2e316874ba13",
-      "c794f257164837156e42"
+      "0a572c00d30469238e31",
+      "97c55ed7debddee44ee3"
     ]
   },
   "heads_up": [
@@ -229,11 +229,11 @@
       "days_until": 3
     },
     {
-      "event_id": "c794f257164837156e42",
+      "event_id": "0a572c00d30469238e31",
       "days_until": 1
     },
     {
-      "event_id": "0a572c00d30469238e31",
+      "event_id": "c794f257164837156e42",
       "days_until": 1
     }
   ],
@@ -374,5 +374,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "ad01c0d710409b23a8662ec20fa5dc6bde64ca8f8baae297b03dec499959131d"
+  "data_hash": "08dbdd5341094bae4a55d27a6b7bcedff88166b9cf5cbbf9cefa9792f06a7655"
 }
