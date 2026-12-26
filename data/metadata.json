@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T11:55:23+01:00",
+  "last_updated": "2026-12-26T19:45:09+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
-  "events_collected": 581,
+  "events_collected": 582,
   "events_after_deduplication": 529,
   "stale_events": 78,
   "sources": [
@@ -105,7 +105,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "ok",
-      "events": 320,
+      "events": 321,
       "warnings": []
     },
     {
@@ -188,39 +188,39 @@
   },
   "views": {
     "today": [
-      "a17cd4d81564304f71a8",
-      "5adb08bf971edf87771a",
-      "a97f6d0e4424f95852b8",
+      "3bae4da81b6dc40a3db0",
+      "bb9ce87b9e373357bc8b",
       "e2baefee108c9ab4913a",
-      "1ce9dfcf3f6fd720ae33"
+      "151cb2d6f529d7cc059b",
+      "42e1510dfaa1bc279a37"
     ],
     "tomorrow": [
       "a2ab919a665faec02bef",
-      "a9e9c3ee540d41d8bf50",
+      "f07a7c63a507453a1f57",
       "c794f257164837156e42",
       "0a572c00d30469238e31",
       "405d3865a536b292485c"
     ],
     "weekend": [
-      "a17cd4d81564304f71a8",
-      "5adb08bf971edf87771a",
-      "a97f6d0e4424f95852b8",
+      "a2ab919a665faec02bef",
+      "3bae4da81b6dc40a3db0",
       "e2baefee108c9ab4913a",
-      "1ce9dfcf3f6fd720ae33"
+      "c794f257164837156e42",
+      "0a572c00d30469238e31"
     ],
     "upcoming": [
       "a2ab919a665faec02bef",
-      "a9e9c3ee540d41d8bf50",
+      "f07a7c63a507453a1f57",
       "6d43bc1d2e316874ba13",
       "c794f257164837156e42",
       "0a572c00d30469238e31"
     ],
     "new": [
-      "a17cd4d81564304f71a8",
       "a2ab919a665faec02bef",
-      "a97f6d0e4424f95852b8",
+      "3bae4da81b6dc40a3db0",
       "e2baefee108c9ab4913a",
-      "1ce9dfcf3f6fd720ae33"
+      "6d43bc1d2e316874ba13",
+      "c794f257164837156e42"
     ]
   },
   "heads_up": [
@@ -374,5 +374,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "dca10a21e4a77d8fa0e65fd00f17321a102b28abc7055e3dfd048e3ad2d663fb"
+  "data_hash": "ad01c0d710409b23a8662ec20fa5dc6bde64ca8f8baae297b03dec499959131d"
 }
