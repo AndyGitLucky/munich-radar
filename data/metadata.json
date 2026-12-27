@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T19:48:44+01:00",
+  "last_updated": "2026-12-27T23:51:42+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
   "events_collected": 545,
-  "events_after_deduplication": 517,
-  "stale_events": 78,
+  "events_after_deduplication": 439,
+  "stale_events": 0,
   "sources": [
     {
       "id": "oktoberfest",
@@ -188,49 +188,47 @@
   },
   "views": {
     "today": [
-      "f0a11c28d50602c73d89",
-      "0a572c00d30469238e31",
-      "52d2fa66f761881360b9",
       "42e1510dfaa1bc279a37",
-      "ca2e41cab433bbf115d3"
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65"
     ],
     "tomorrow": [
       "6e5fec8fd3f4846dff95",
-      "2f23991f3fd7007a8d80",
       "42e1510dfaa1bc279a37",
+      "2f23991f3fd7007a8d80",
       "3e35611327e0e4f3b309",
       "75c0ebab05fd0e670ac3"
     ],
     "weekend": [
-      "f0a11c28d50602c73d89",
-      "0a572c00d30469238e31",
-      "52d2fa66f761881360b9",
       "42e1510dfaa1bc279a37",
-      "ca2e41cab433bbf115d3"
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65"
     ],
     "upcoming": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
       "6d43bc1d2e316874ba13",
       "6e5fec8fd3f4846dff95",
-      "2f23991f3fd7007a8d80"
+      "9b62a3d50e6d6329b394"
     ],
     "new": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
       "6d43bc1d2e316874ba13",
-      "52d2fa66f761881360b9",
-      "6e5fec8fd3f4846dff95"
+      "6e5fec8fd3f4846dff95",
+      "9b62a3d50e6d6329b394"
     ]
   },
   "heads_up": [
     {
-      "event_id": "2f23991f3fd7007a8d80",
-      "days_until": 1
-    },
-    {
       "event_id": "97b553225c874b5b0c33",
       "days_until": 3
+    },
+    {
+      "event_id": "2f23991f3fd7007a8d80",
+      "days_until": 1
     },
     {
       "event_id": "997763c54ea696d43da9",
@@ -374,5 +372,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "ada4951228437fc3d34d66b849c24d1a810cd96a642d4de794cee435845cfbcd"
+  "data_hash": "f2bee9e38eaa6ef7cfb8983d69999a24ddeddee308cd64d28d8599a513ca3e7d"
 }
