@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T23:51:42+01:00",
+  "last_updated": "2026-12-28T13:57:59+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
-  "events_collected": 545,
-  "events_after_deduplication": 439,
-  "stale_events": 0,
+  "events_collected": 542,
+  "events_after_deduplication": 440,
+  "stale_events": 2,
   "sources": [
     {
       "id": "oktoberfest",
@@ -104,16 +104,18 @@
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "ok",
-      "events": 283,
-      "warnings": []
+      "status": "partial",
+      "events": 278,
+      "warnings": [
+        "Termin verworfen: Event ends before it starts"
+      ]
     },
     {
       "id": "stadtbibliothek",
       "name": "Münchner Stadtbibliothek",
       "url": "https://www.muenchner-stadtbibliothek.de/veranstaltungen",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -131,7 +133,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -139,7 +141,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 38,
+      "events": 37,
       "warnings": []
     },
     {
@@ -188,51 +190,53 @@
   },
   "views": {
     "today": [
-      "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817",
-      "4e2f5e00aeb09610bb65"
+      "6e5fec8fd3f4846dff95",
+      "127d47288fc0bfc9b5ca",
+      "41533f9532e5bb8d287c",
+      "2f23991f3fd7007a8d80",
+      "997763c54ea696d43da9"
     ],
     "tomorrow": [
-      "6e5fec8fd3f4846dff95",
+      "6d43bc1d2e316874ba13",
+      "86022524f58a3a94551f",
+      "9b62a3d50e6d6329b394",
       "42e1510dfaa1bc279a37",
-      "2f23991f3fd7007a8d80",
-      "3e35611327e0e4f3b309",
-      "75c0ebab05fd0e670ac3"
+      "194d88450e3698ae063a"
     ],
     "weekend": [
-      "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817",
-      "4e2f5e00aeb09610bb65"
+      "2b763a07df09fdf41173",
+      "bea027668e4fbe256e48",
+      "249cfa69b0de066605f4",
+      "54dbde29edc3ee911247",
+      "f6b044e6989adc5baa05"
     ],
     "upcoming": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
       "6d43bc1d2e316874ba13",
-      "6e5fec8fd3f4846dff95",
-      "9b62a3d50e6d6329b394"
+      "2b763a07df09fdf41173",
+      "bea027668e4fbe256e48"
     ],
     "new": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
-      "6d43bc1d2e316874ba13",
       "6e5fec8fd3f4846dff95",
-      "9b62a3d50e6d6329b394"
+      "127d47288fc0bfc9b5ca",
+      "bea027668e4fbe256e48"
     ]
   },
   "heads_up": [
     {
-      "event_id": "97b553225c874b5b0c33",
+      "event_id": "6d43bc1d2e316874ba13",
+      "days_until": 1
+    },
+    {
+      "event_id": "9b62a3d50e6d6329b394",
+      "days_until": 1
+    },
+    {
+      "event_id": "308cf960e8d07cb501af",
       "days_until": 3
-    },
-    {
-      "event_id": "2f23991f3fd7007a8d80",
-      "days_until": 1
-    },
-    {
-      "event_id": "997763c54ea696d43da9",
-      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -372,5 +376,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "f2bee9e38eaa6ef7cfb8983d69999a24ddeddee308cd64d28d8599a513ca3e7d"
+  "data_hash": "349f4f96e93051267052cf8be3cc5bda5e7a93d35802032a4859af94b5e2edc9"
 }
