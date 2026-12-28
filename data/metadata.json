@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-28T13:57:59+01:00",
+  "last_updated": "2026-12-29T00:44:58+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
-  "events_collected": 542,
-  "events_after_deduplication": 440,
+  "events_collected": 543,
+  "events_after_deduplication": 439,
   "stale_events": 2,
   "sources": [
     {
@@ -97,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 58,
+      "events": 59,
       "warnings": []
     },
     {
@@ -107,6 +107,7 @@
       "status": "partial",
       "events": 278,
       "warnings": [
+        "Termin verworfen: Event ends before it starts",
         "Termin verworfen: Event ends before it starts"
       ]
     },
@@ -133,7 +134,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 40,
+      "events": 39,
       "warnings": []
     },
     {
@@ -190,18 +191,18 @@
   },
   "views": {
     "today": [
-      "6e5fec8fd3f4846dff95",
-      "127d47288fc0bfc9b5ca",
-      "41533f9532e5bb8d287c",
-      "2f23991f3fd7007a8d80",
-      "997763c54ea696d43da9"
+      "6d43bc1d2e316874ba13",
+      "f0bc335c1def323a59d9",
+      "698c0c3f5a2485656e46",
+      "86022524f58a3a94551f",
+      "9b62a3d50e6d6329b394"
     ],
     "tomorrow": [
-      "6d43bc1d2e316874ba13",
-      "86022524f58a3a94551f",
-      "9b62a3d50e6d6329b394",
+      "73b0ae95eba3c161e398",
+      "27799adf5936ea1ad9b2",
+      "97b553225c874b5b0c33",
       "42e1510dfaa1bc279a37",
-      "194d88450e3698ae063a"
+      "090ad3ff482f7edeb16a"
     ],
     "weekend": [
       "2b763a07df09fdf41173",
@@ -213,30 +214,30 @@
     "upcoming": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
-      "6d43bc1d2e316874ba13",
       "2b763a07df09fdf41173",
-      "bea027668e4fbe256e48"
+      "bea027668e4fbe256e48",
+      "249cfa69b0de066605f4"
     ],
     "new": [
       "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
-      "6e5fec8fd3f4846dff95",
-      "127d47288fc0bfc9b5ca",
-      "bea027668e4fbe256e48"
+      "6d43bc1d2e316874ba13",
+      "f0bc335c1def323a59d9",
+      "698c0c3f5a2485656e46"
     ]
   },
   "heads_up": [
     {
-      "event_id": "6d43bc1d2e316874ba13",
+      "event_id": "97b553225c874b5b0c33",
       "days_until": 1
     },
     {
-      "event_id": "9b62a3d50e6d6329b394",
+      "event_id": "459d35ace2dfae51ba9b",
       "days_until": 1
     },
     {
-      "event_id": "308cf960e8d07cb501af",
-      "days_until": 3
+      "event_id": "6e3f67db3f611957eb22",
+      "days_until": 1
     }
   ],
   "heads_up_rules": {
@@ -376,5 +377,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "349f4f96e93051267052cf8be3cc5bda5e7a93d35802032a4859af94b5e2edc9"
+  "data_hash": "c2b89512a6f20fa66d9f065053f501059d168769a34bc2c2bf54e5426a374c87"
 }
