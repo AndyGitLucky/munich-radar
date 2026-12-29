@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T00:44:58+01:00",
+  "last_updated": "2026-12-29T13:15:02+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 13,
-  "events_collected": 543,
-  "events_after_deduplication": 439,
-  "stale_events": 2,
+  "sources_successful": 12,
+  "events_collected": 485,
+  "events_after_deduplication": 440,
+  "stale_events": 27,
   "sources": [
     {
       "id": "oktoberfest",
@@ -96,9 +96,11 @@
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "ok",
-      "events": 59,
-      "warnings": []
+      "status": "error",
+      "events": 0,
+      "warnings": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     {
       "id": "muenchen",
@@ -134,7 +136,7 @@
       "name": "Haus der Kunst",
       "url": "https://www.hausderkunst.de/kalender",
       "status": "ok",
-      "events": 39,
+      "events": 40,
       "warnings": []
     },
     {
@@ -194,15 +196,15 @@
       "6d43bc1d2e316874ba13",
       "f0bc335c1def323a59d9",
       "698c0c3f5a2485656e46",
-      "86022524f58a3a94551f",
-      "9b62a3d50e6d6329b394"
+      "5d32fee592664f15f52e",
+      "d918c33aca4e2c8b9ef7"
     ],
     "tomorrow": [
       "73b0ae95eba3c161e398",
       "27799adf5936ea1ad9b2",
       "97b553225c874b5b0c33",
       "42e1510dfaa1bc279a37",
-      "090ad3ff482f7edeb16a"
+      "cf162c758633d1756a68"
     ],
     "weekend": [
       "2b763a07df09fdf41173",
@@ -219,11 +221,11 @@
       "249cfa69b0de066605f4"
     ],
     "new": [
-      "a974cb2cce48fc6652ce",
       "8ebc10a55dc9f8aa19f7",
-      "6d43bc1d2e316874ba13",
+      "fb8a1837259743e86c1c",
       "f0bc335c1def323a59d9",
-      "698c0c3f5a2485656e46"
+      "698c0c3f5a2485656e46",
+      "5d32fee592664f15f52e"
     ]
   },
   "heads_up": [
@@ -377,5 +379,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "c2b89512a6f20fa66d9f065053f501059d168769a34bc2c2bf54e5426a374c87"
+  "data_hash": "4bd1a1a621eeebadb8c70eb6ed1646a8a73b5c5629b6b7d9cf75fd0a3436a6d4"
 }
