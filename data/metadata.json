@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T13:15:02+01:00",
+  "last_updated": "2026-12-29T22:09:47+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 12,
-  "events_collected": 485,
-  "events_after_deduplication": 440,
-  "stale_events": 27,
+  "sources_successful": 13,
+  "events_collected": 543,
+  "events_after_deduplication": 439,
+  "stale_events": 3,
   "sources": [
     {
       "id": "oktoberfest",
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 6,
+      "events": 5,
       "warnings": []
     },
     {
@@ -96,11 +96,9 @@
       "id": "lenbachhaus",
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
-      "status": "error",
-      "events": 0,
-      "warnings": [
-        "ReadTimeout: HTTPSConnectionPool(host='www.lenbachhaus.de', port=443): Read timed out. (read timeout=20)"
-      ]
+      "status": "ok",
+      "events": 59,
+      "warnings": []
     },
     {
       "id": "muenchen",
@@ -193,18 +191,18 @@
   },
   "views": {
     "today": [
-      "6d43bc1d2e316874ba13",
-      "f0bc335c1def323a59d9",
-      "698c0c3f5a2485656e46",
-      "5d32fee592664f15f52e",
-      "d918c33aca4e2c8b9ef7"
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65",
+      "470267f02cf093798a9c"
     ],
     "tomorrow": [
       "73b0ae95eba3c161e398",
       "27799adf5936ea1ad9b2",
+      "9df937706d83d05cf409",
       "97b553225c874b5b0c33",
-      "42e1510dfaa1bc279a37",
-      "cf162c758633d1756a68"
+      "7ca16196fc3f386c7f39"
     ],
     "weekend": [
       "2b763a07df09fdf41173",
@@ -223,22 +221,22 @@
     "new": [
       "8ebc10a55dc9f8aa19f7",
       "fb8a1837259743e86c1c",
-      "f0bc335c1def323a59d9",
-      "698c0c3f5a2485656e46",
-      "5d32fee592664f15f52e"
+      "2b763a07df09fdf41173",
+      "bea027668e4fbe256e48",
+      "249cfa69b0de066605f4"
     ]
   },
   "heads_up": [
+    {
+      "event_id": "9df937706d83d05cf409",
+      "days_until": 1
+    },
     {
       "event_id": "97b553225c874b5b0c33",
       "days_until": 1
     },
     {
-      "event_id": "459d35ace2dfae51ba9b",
-      "days_until": 1
-    },
-    {
-      "event_id": "6e3f67db3f611957eb22",
+      "event_id": "7ca16196fc3f386c7f39",
       "days_until": 1
     }
   ],
@@ -379,5 +377,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "4bd1a1a621eeebadb8c70eb6ed1646a8a73b5c5629b6b7d9cf75fd0a3436a6d4"
+  "data_hash": "8a439ee9d1b2625fe21ece738f3c263f97abbf5fcd617aa45912537f3515e49a"
 }
