@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T12:43:40+01:00",
+  "last_updated": "2026-12-30T21:40:27+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 13,
-  "events_collected": 544,
-  "events_after_deduplication": 438,
-  "stale_events": 3,
+  "events_collected": 546,
+  "events_after_deduplication": 442,
+  "stale_events": 7,
   "sources": [
     {
       "id": "oktoberfest",
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 5,
+      "events": 6,
       "warnings": []
     },
     {
@@ -107,6 +107,7 @@
       "status": "partial",
       "events": 281,
       "warnings": [
+        "Termin verworfen: Event ends before it starts",
         "Termin verworfen: Event ends before it starts",
         "Termin verworfen: Event ends before it starts"
       ]
@@ -191,11 +192,11 @@
   },
   "views": {
     "today": [
-      "73b0ae95eba3c161e398",
-      "1bd7305856fbb9e74f88",
-      "1dc494d44ee0b5eb70e7",
-      "532b93c12b4f24ed1bc2",
-      "a1d074f309f22e84d2ba"
+      "7ca16196fc3f386c7f39",
+      "42e1510dfaa1bc279a37",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65"
     ],
     "tomorrow": [
       "a974cb2cce48fc6652ce",
@@ -220,10 +221,10 @@
     ],
     "new": [
       "1ca2c4b0fd609226a329",
-      "1bd7305856fbb9e74f88",
-      "1dc494d44ee0b5eb70e7",
-      "532b93c12b4f24ed1bc2",
-      "a1d074f309f22e84d2ba"
+      "7ca16196fc3f386c7f39",
+      "7145091a7a3fda821e77",
+      "2466149295be2969dae9",
+      "60f1b657d59f4bd19844"
     ]
   },
   "heads_up": [
@@ -377,5 +378,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "f8baeaf5023d45ed034ff03f8c742c823bcd818ebf2e71489bbc03096e3cf1d5"
+  "data_hash": "a18b6ac86d6c43cde050e6ca0ef9b311fca29a92e1a788d7ec1d4f25b6d35574"
 }
