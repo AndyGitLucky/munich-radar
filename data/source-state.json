@@ -5,152 +5,6 @@
   "corso_leopold": [],
   "gasteig": [
     {
-      "title": "„Aurum“ – interaktive Videokunst-Installation",
-      "source_name": "Gasteig",
-      "source_url": "https://www.gasteig.de/veranstaltungen/we-are-video-spark-b0094/",
-      "start": "2026-10-09T00:00:00+02:00",
-      "end": "2026-12-31T23:59:00+01:00",
-      "description": "Besucher*innen in der Halle E des Gasteig HP8 können bei dieser Installation von We Are Video eine einzigartige interaktive Kunstwelt entdecken, die den Dialog zwischen Mensch und digitaler Ästhetik auf neue Weise erlebbar macht.",
-      "location_name": null,
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": "Kostenlos",
-      "is_free": true,
-      "family_friendly": null,
-      "image_url": "https://www.gasteig.de/imgs/Aurum-01-Gasteig-06.png",
-      "all_day": true,
-      "source_priority": 10,
-      "series_id": "https://www.gasteig.de/veranstaltungen/we-are-video-spark-b0094/",
-      "status": "scheduled",
-      "id": "42e1510dfaa1bc279a37",
-      "discovered_at": "2026-12-01T09:56:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "Gasteig",
-          "url": "https://www.gasteig.de/veranstaltungen/we-are-video-spark-b0094/",
-          "priority": 10
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Münchner Philharmoniker: Beethoven",
-      "source_name": "Gasteig",
-      "source_url": "https://www.gasteig.de/veranstaltungen/beethoven-dfe79/",
-      "start": "2026-12-30T19:30:00+01:00",
-      "end": "2026-12-30T21:45:00+01:00",
-      "description": "Wie ließe sich ein Jahr würdiger beschließen als mit Ludwig van Beethovens 9. Symphonie? In keinem anderen Werk hat der Komponist seinen leidenschaftlichen Appell an Menschlichkeit, Freiheit und Zusammenhalt so eindringlich und zugleich so zeitlos formuliert.",
-      "location_name": null,
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert",
-        "major_event"
-      ],
-      "price_text": "Ab 31 €",
-      "is_free": false,
-      "family_friendly": null,
-      "image_url": "https://www.gasteig.de/imgs/24.12.28-25.1.1-Beethoven-Symphonie-9.jpg",
-      "all_day": false,
-      "source_priority": 10,
-      "series_id": "https://www.gasteig.de/veranstaltungen/beethoven-dfe79/",
-      "status": "scheduled",
-      "id": "7ca16196fc3f386c7f39",
-      "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "Gasteig",
-          "url": "https://www.gasteig.de/veranstaltungen/beethoven-dfe79/",
-          "priority": 10
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Chopin Gala mit dem Pianisten Pietro Massa",
-      "source_name": "Gasteig",
-      "source_url": "https://www.gasteig.de/veranstaltungen/chopin-gala-2/",
-      "start": "2026-12-30T20:00:00+01:00",
-      "end": "2026-12-30T22:00:00+01:00",
-      "description": "Pietro Massa entfaltet am Klavier den zeitlosen Zauber der Musik Frédéric Chopins – leidenschaftlich, virtuos und berührend.",
-      "location_name": null,
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": "Ab 38.5 €",
-      "is_free": false,
-      "family_friendly": null,
-      "image_url": "https://www.gasteig.de/imgs/Pietro-Massa_c_Sebastian-Runge.jpg",
-      "all_day": false,
-      "source_priority": 10,
-      "series_id": "https://www.gasteig.de/veranstaltungen/chopin-gala-2/",
-      "status": "scheduled",
-      "id": "9d6dad33985ef9ae14ee",
-      "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "Gasteig",
-          "url": "https://www.gasteig.de/veranstaltungen/chopin-gala-2/",
-          "priority": 10
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "The Final Countdown",
-      "source_name": "Gasteig",
-      "source_url": "https://www.gasteig.de/veranstaltungen/the-final-countdown/",
-      "start": "2026-12-31T18:00:00+01:00",
-      "end": "2026-12-31T19:15:00+01:00",
-      "description": "Zum Jahresende wird es musikalisch legendär: An Silvester lädt „The Final Countdown“ mit dem Arwen Quartett zu einer Reise durch die großen Hits der 1980er-Jahre ein.",
-      "location_name": null,
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert",
-        "major_event"
-      ],
-      "price_text": "Ab 64.3 €",
-      "is_free": false,
-      "family_friendly": null,
-      "image_url": "https://www.gasteig.de/imgs/26-12-31_The-Final-Countdown.jpg",
-      "all_day": false,
-      "source_priority": 10,
-      "series_id": "https://www.gasteig.de/veranstaltungen/the-final-countdown/",
-      "status": "scheduled",
-      "id": "308cf960e8d07cb501af",
-      "discovered_at": "2026-12-27T23:51:42+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "Gasteig",
-          "url": "https://www.gasteig.de/veranstaltungen/the-final-countdown/",
-          "priority": 10
-        }
-      ],
-      "stale": false
-    },
-    {
       "title": "Münchner Symphoniker: Last Night of the Year",
       "source_name": "Gasteig",
       "source_url": "https://www.gasteig.de/veranstaltungen/msy-silvesterkonzert/",
@@ -175,13 +29,50 @@
       "status": "scheduled",
       "id": "33e28c52785d09e4300b",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
         {
           "name": "Gasteig",
           "url": "https://www.gasteig.de/veranstaltungen/msy-silvesterkonzert/",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    },
+    {
+      "title": "The Final Countdown",
+      "source_name": "Gasteig",
+      "source_url": "https://www.gasteig.de/veranstaltungen/the-final-countdown-2/",
+      "start": "2026-12-31T20:00:00+01:00",
+      "end": "2026-12-31T21:15:00+01:00",
+      "description": "Zum Jahresende wird es musikalisch legendär: An Silvester lädt „The Final Countdown“ mit dem Arwen Quartett zu einer Reise durch die großen Hits der 1980er-Jahre ein.",
+      "location_name": null,
+      "address": null,
+      "district": null,
+      "category": "concert",
+      "tags": [
+        "concert",
+        "major_event"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": "https://www.gasteig.de/imgs/26-12-31_The-Final-Countdown.jpg",
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "https://www.gasteig.de/veranstaltungen/the-final-countdown-2/",
+      "status": "scheduled",
+      "id": "96047af871a0e714e406",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Gasteig",
+          "url": "https://www.gasteig.de/veranstaltungen/the-final-countdown-2/",
           "priority": 10
         }
       ],
@@ -212,7 +103,7 @@
       "status": "scheduled",
       "id": "46ad9254e6529485a33c",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -223,47 +114,46 @@
         }
       ],
       "stale": false
-    }
-  ],
-  "deutsches_museum": [
+    },
     {
-      "title": "Geschlossen an Silvester und Neujahr",
-      "source_name": "Deutsches Museum",
-      "source_url": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/geschlossen-an-silvester-und-neujahr#2026-12-31T09:00:00+01:00",
-      "start": "2026-12-31T09:00:00+01:00",
-      "end": "2026-12-31T17:00:00+01:00",
-      "description": "Das Deutsche Museum und seine Einrichtungen bleiben am 31. Dezember und 1. Januar geschlossen.",
-      "location_name": "Deutsches Museum, Museumsinsel",
+      "title": "Star Wars in Concert",
+      "source_name": "Gasteig",
+      "source_url": "https://www.gasteig.de/veranstaltungen/star-wars-in-concert-2/",
+      "start": "2027-01-02T19:30:00+01:00",
+      "end": "2027-01-02T22:15:00+01:00",
+      "description": "Zum 50-jährigen Jubiläum des Science-Fiction-Klassikers „Star Wars“ bringt das Pilsen Philharmonic Orchestra in der Isarphilharmonie John Williams’ Oscar-, Golden Globe- und Grammy-prämierte Musik zur Aufführung. Gleichzeitig ist der Film „Star Wars: Eine neue Hoffnung“ auf Großbildleinwand zu sehen. Film in deutscher Sprache",
+      "location_name": null,
       "address": null,
       "district": null,
-      "category": "science",
+      "category": "concert",
       "tags": [
-        "museum",
-        "recurring",
-        "science"
+        "concert",
+        "major_event"
       ],
-      "price_text": null,
-      "is_free": null,
+      "price_text": "Ab 55.5 €",
+      "is_free": false,
       "family_friendly": null,
-      "image_url": "https://www.deutsches-museum.de/assets/_processed_/e/2/csm_Chemie_Experimente_Show_Hoersaal_CD_L_7793_109_54a1013448.jpg",
+      "image_url": "https://www.gasteig.de/imgs/SW-IV-Gasteig_1200-x-800.jpg",
       "all_day": false,
       "source_priority": 10,
-      "series_id": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/geschlossen-an-silvester-und-neujahr",
+      "series_id": "https://www.gasteig.de/veranstaltungen/star-wars-in-concert-2/",
       "status": "scheduled",
-      "id": "a974cb2cce48fc6652ce",
-      "discovered_at": "2026-12-26T11:55:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "id": "05c1c9bf191e59c2931a",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
         {
-          "name": "Deutsches Museum",
-          "url": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/geschlossen-an-silvester-und-neujahr#2026-12-31T09:00:00+01:00",
+          "name": "Gasteig",
+          "url": "https://www.gasteig.de/veranstaltungen/star-wars-in-concert-2/",
           "priority": 10
         }
       ],
       "stale": false
-    },
+    }
+  ],
+  "deutsches_museum": [
     {
       "title": "Geschlossen an Silvester und Neujahr",
       "source_name": "Deutsches Museum",
@@ -277,7 +167,6 @@
       "category": "science",
       "tags": [
         "museum",
-        "recurring",
         "science"
       ],
       "price_text": null,
@@ -290,7 +179,7 @@
       "status": "scheduled",
       "id": "a37c900f317b63debbf4",
       "discovered_at": "2026-12-26T11:55:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -328,7 +217,7 @@
       "status": "scheduled",
       "id": "efba7aba730444aad535",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -366,7 +255,7 @@
       "status": "scheduled",
       "id": "f6b044e6989adc5baa05",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -404,7 +293,7 @@
       "status": "scheduled",
       "id": "96ad94be2997c01be3d9",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -442,7 +331,7 @@
       "status": "scheduled",
       "id": "1c1b029b1d69bb9d638a",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -480,7 +369,7 @@
       "status": "scheduled",
       "id": "d04058027eb0bd9087a6",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -518,7 +407,7 @@
       "status": "scheduled",
       "id": "4e1029db22e6f7bf63f0",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -556,7 +445,7 @@
       "status": "scheduled",
       "id": "e7643abc264e3d031ffc",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -594,7 +483,7 @@
       "status": "scheduled",
       "id": "dcb8dd6a28d03ea9a69d",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -632,7 +521,7 @@
       "status": "scheduled",
       "id": "3f061614c04a3ba92f7e",
       "discovered_at": "2026-12-26T19:45:09+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -669,7 +558,7 @@
       "status": "scheduled",
       "id": "2b763a07df09fdf41173",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -707,7 +596,7 @@
       "status": "scheduled",
       "id": "1946130477d3997ccc87",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -744,7 +633,7 @@
       "status": "scheduled",
       "id": "e1ca97ea76a48a8527aa",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -782,7 +671,7 @@
       "status": "scheduled",
       "id": "febf80a0865c3a63e9ec",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -820,7 +709,7 @@
       "status": "scheduled",
       "id": "17ab8c5f9b819f59cb00",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -858,7 +747,7 @@
       "status": "scheduled",
       "id": "e2b558f1c0a085b4c9db",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -896,7 +785,7 @@
       "status": "scheduled",
       "id": "0c64478ac1725ef6d271",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -934,7 +823,7 @@
       "status": "scheduled",
       "id": "fa8942b9e6f52962621f",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -972,7 +861,7 @@
       "status": "scheduled",
       "id": "9fe6f795c1bb2d7b6b2c",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1010,7 +899,7 @@
       "status": "scheduled",
       "id": "0ca03ab8287990a08f01",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1048,7 +937,7 @@
       "status": "scheduled",
       "id": "0e0f10b558e241a0dc57",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1086,7 +975,7 @@
       "status": "scheduled",
       "id": "858fc140225f63e8f7c9",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1124,7 +1013,7 @@
       "status": "scheduled",
       "id": "51a07139089ff72c86d8",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1162,7 +1051,7 @@
       "status": "scheduled",
       "id": "057414c25c5b0100a0ba",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1200,7 +1089,7 @@
       "status": "scheduled",
       "id": "a6a474b0007916039877",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1238,7 +1127,7 @@
       "status": "scheduled",
       "id": "2be693f512f040d29e72",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1276,7 +1165,7 @@
       "status": "scheduled",
       "id": "94dce05653c1ddbb032c",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1314,7 +1203,7 @@
       "status": "scheduled",
       "id": "cc2c58e9d8fea1039740",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1352,7 +1241,7 @@
       "status": "scheduled",
       "id": "ac41a18f510eced66b35",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1390,7 +1279,7 @@
       "status": "scheduled",
       "id": "8d294932c88bc7d5a462",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1428,7 +1317,7 @@
       "status": "scheduled",
       "id": "6b8681e31bc77ae3cfd7",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1466,7 +1355,7 @@
       "status": "scheduled",
       "id": "02e70b41b3aebdda8476",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1504,7 +1393,7 @@
       "status": "scheduled",
       "id": "9160c20258fd07121f1b",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1542,7 +1431,7 @@
       "status": "scheduled",
       "id": "58a4256916fb596cb25b",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1580,7 +1469,7 @@
       "status": "scheduled",
       "id": "c7943a8818e1b43c4878",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1618,7 +1507,7 @@
       "status": "scheduled",
       "id": "f46b74324820dcc2eadb",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1656,7 +1545,7 @@
       "status": "scheduled",
       "id": "6168a9b76d6e16402a83",
       "discovered_at": "2026-12-29T22:09:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1694,7 +1583,7 @@
       "status": "scheduled",
       "id": "8dd732ea47e291c9a871",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1732,7 +1621,7 @@
       "status": "scheduled",
       "id": "aa42d22f61d28f5f2840",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1770,7 +1659,7 @@
       "status": "scheduled",
       "id": "4f0c129ab4f82913edfd",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1808,7 +1697,7 @@
       "status": "scheduled",
       "id": "99fa5b9b6c6e4b084a65",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1846,7 +1735,7 @@
       "status": "scheduled",
       "id": "729f0c0afbbc9d31ef8a",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1884,7 +1773,7 @@
       "status": "scheduled",
       "id": "812d614d8777e73520e3",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1922,7 +1811,7 @@
       "status": "scheduled",
       "id": "ec10eab0d014d336396f",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1960,7 +1849,7 @@
       "status": "scheduled",
       "id": "8c1389944b5bbe6e4585",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -1998,7 +1887,7 @@
       "status": "scheduled",
       "id": "df3a977e7366457406ff",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2036,7 +1925,7 @@
       "status": "scheduled",
       "id": "678d610937089e2401b8",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2074,7 +1963,7 @@
       "status": "scheduled",
       "id": "4db337d4592eb0b89c84",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2112,7 +2001,7 @@
       "status": "scheduled",
       "id": "188a2c53b4897cda0958",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2150,7 +2039,7 @@
       "status": "scheduled",
       "id": "fa6a73cd383a7e5b834a",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2188,7 +2077,7 @@
       "status": "scheduled",
       "id": "12fdf3ec8ab487ccf30d",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2226,7 +2115,7 @@
       "status": "scheduled",
       "id": "d24e891fa1175febe0eb",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2264,7 +2153,7 @@
       "status": "scheduled",
       "id": "6151b5cb07e6dd5ec4b5",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2302,7 +2191,7 @@
       "status": "scheduled",
       "id": "6eefccce2a26a77211b3",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2340,7 +2229,7 @@
       "status": "scheduled",
       "id": "39b5c254ce4d5f9ab384",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2377,7 +2266,7 @@
       "status": "scheduled",
       "id": "370ee1093813b5549284",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2414,7 +2303,7 @@
       "status": "scheduled",
       "id": "4699c3bec5c19d0319e9",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2451,7 +2340,7 @@
       "status": "scheduled",
       "id": "3bca91c3525afe578c4d",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2489,13 +2378,51 @@
       "status": "scheduled",
       "id": "b23db23b666053f8e233",
       "discovered_at": "2026-12-30T21:40:27+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
         {
           "name": "Deutsches Museum",
           "url": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/datong#2027-01-14T09:00:00+01:00",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    },
+    {
+      "title": "Research Playground",
+      "source_name": "Deutsches Museum",
+      "source_url": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/research-playground#2027-01-14T09:00:00+01:00",
+      "start": "2027-01-14T09:00:00+01:00",
+      "end": "2027-01-14T17:00:00+01:00",
+      "description": "Entdecken, mitmachen, verstehen: Tauch ein in spannende Mitmach-Spiele und erhalte Einblicke in aktuelle Spitzenforschung!",
+      "location_name": "Deutsches Museum · Science Communication Lab",
+      "address": null,
+      "district": null,
+      "category": "exhibition",
+      "tags": [
+        "museum",
+        "recurring",
+        "science"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": "https://www.deutsches-museum.de/assets/_processed_/1/0/csm_Research-Playground_DM_Auditorium_ca986a5a38.jpg",
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/research-playground",
+      "status": "scheduled",
+      "id": "e00135792fbfac5161a8",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Deutsches Museum",
+          "url": "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/research-playground#2027-01-14T09:00:00+01:00",
           "priority": 10
         }
       ],
@@ -2528,7 +2455,7 @@
       "status": "scheduled",
       "id": "9dbef164a31fb5de234d",
       "discovered_at": "2026-12-03T12:12:15+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2565,7 +2492,7 @@
       "status": "scheduled",
       "id": "499f6be3d5825276ff21",
       "discovered_at": "2026-12-23T20:54:26+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2603,7 +2530,7 @@
       "status": "scheduled",
       "id": "dedb391fdfb1c416b0e3",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2640,7 +2567,7 @@
       "status": "scheduled",
       "id": "a6ed23f6db36ce772310",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2678,7 +2605,7 @@
       "status": "scheduled",
       "id": "be6fa8eadf9311123d6e",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2715,7 +2642,7 @@
       "status": "scheduled",
       "id": "65eae90ae0186968d486",
       "discovered_at": "2026-12-12T20:28:01+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2752,7 +2679,7 @@
       "status": "scheduled",
       "id": "a7f461caf44628665ae5",
       "discovered_at": "2026-12-13T19:58:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2790,7 +2717,7 @@
       "status": "scheduled",
       "id": "478d4d267f5348d840e0",
       "discovered_at": "2026-12-15T07:28:08+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2828,7 +2755,7 @@
       "status": "scheduled",
       "id": "1b4524fab0b9c55e4e6c",
       "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2865,7 +2792,7 @@
       "status": "scheduled",
       "id": "db8ebdc853f7a2bb0a4b",
       "discovered_at": "2026-12-17T19:55:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2902,7 +2829,7 @@
       "status": "scheduled",
       "id": "6df90db289dd674b169d",
       "discovered_at": "2026-12-17T19:55:47+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2940,7 +2867,7 @@
       "status": "scheduled",
       "id": "c4261f1294b641c36328",
       "discovered_at": "2026-12-18T13:36:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -2977,7 +2904,7 @@
       "status": "scheduled",
       "id": "5dbee1a6198769bc917e",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3014,7 +2941,7 @@
       "status": "scheduled",
       "id": "9a7a4741b69c0a5b4070",
       "discovered_at": "2026-12-19T10:58:18+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3051,7 +2978,7 @@
       "status": "scheduled",
       "id": "cbd60639c16beb5fed86",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3088,7 +3015,7 @@
       "status": "scheduled",
       "id": "1bbed453255ba2d87050",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3126,7 +3053,7 @@
       "status": "scheduled",
       "id": "ce01000a878f7e495e48",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3164,7 +3091,7 @@
       "status": "scheduled",
       "id": "fba2169007c718ad7a6f",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3202,7 +3129,7 @@
       "status": "scheduled",
       "id": "01309571db9f323308bb",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3240,7 +3167,7 @@
       "status": "scheduled",
       "id": "09c02f83a25c54899871",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3277,7 +3204,7 @@
       "status": "scheduled",
       "id": "39f084d65719b97e222f",
       "discovered_at": "2026-12-25T12:27:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3314,7 +3241,7 @@
       "status": "scheduled",
       "id": "871f54bbcc8fc2c6f26e",
       "discovered_at": "2026-12-26T11:55:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3352,7 +3279,7 @@
       "status": "scheduled",
       "id": "83c5c25edbc6610437d4",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3390,7 +3317,7 @@
       "status": "scheduled",
       "id": "fc1cac69e48ec0c87bb9",
       "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3415,7 +3342,8 @@
       "category": "museum",
       "tags": [
         "culture",
-        "museum"
+        "museum",
+        "recurring"
       ],
       "price_text": null,
       "is_free": null,
@@ -3427,7 +3355,7 @@
       "status": "scheduled",
       "id": "3900ff35bf22e54849a6",
       "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -3438,266 +3366,84 @@
         }
       ],
       "stale": false
+    },
+    {
+      "title": "Costume for another body",
+      "source_name": "Lenbachhaus",
+      "source_url": "https://www.lenbachhaus.de/besuchen/kalender/termin/costume-for-another-body-19147",
+      "start": "2027-01-30T11:00:00+01:00",
+      "end": "2027-01-30T17:00:00+01:00",
+      "description": "Workshop",
+      "location_name": "Lenbachhaus",
+      "address": null,
+      "district": null,
+      "category": "museum",
+      "tags": [
+        "culture",
+        "museum",
+        "recurring"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": "https://www.lenbachhaus.de/fileadmin/_processed_/3/e/csm_bild_website_7189d0804e.jpg",
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "costume for another body",
+      "status": "scheduled",
+      "id": "b65adcd6fe2da1db0dd5",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Lenbachhaus",
+          "url": "https://www.lenbachhaus.de/besuchen/kalender/termin/costume-for-another-body-19147",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    },
+    {
+      "title": "(Periphere) Orte der Kunstkritik",
+      "source_name": "Lenbachhaus",
+      "source_url": "https://www.lenbachhaus.de/besuchen/kalender/termin/periphere-orte-der-kunstkritik-19218",
+      "start": "2027-01-30T19:00:00+01:00",
+      "end": "2027-01-30T20:30:00+01:00",
+      "description": "Podiumsdiskussion",
+      "location_name": "Lenbachhaus",
+      "address": null,
+      "district": null,
+      "category": "museum",
+      "tags": [
+        "culture",
+        "museum"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": "https://www.lenbachhaus.de/fileadmin/_processed_/6/f/csm_Annika_Wind_Christina_Laube_ea74c26415.jpg",
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "(periphere) orte der kunstkritik",
+      "status": "scheduled",
+      "id": "d0fd2ac69866807c19f5",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Lenbachhaus",
+          "url": "https://www.lenbachhaus.de/besuchen/kalender/termin/periphere-orte-der-kunstkritik-19218",
+          "priority": 10
+        }
+      ],
+      "stale": false
     }
   ],
   "muenchen": [
-    {
-      "title": "30.12.2026, Tierisch, tierisch, Winterreise 3, 10-15 Jahre",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Diverse Orte in Bayern",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "30.12.2026, tierisch, tierisch, winterreise 3, 10-15 jahre",
-      "status": "scheduled",
-      "id": "459d35ace2dfae51ba9b",
-      "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "30.12.2026, Ponyreiten und Rodeln/Wandern, Winterreise 2, 7-10 Jahre",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Diverse Orte in Bayern",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "30.12.2026, ponyreiten und rodeln/wandern, winterreise 2, 7-10 jahre",
-      "status": "scheduled",
-      "id": "6e3f67db3f611957eb22",
-      "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "30.12.2026, Vom Rohstoff zur Mode und T-Shirt- Druck, Winterreise 1, 5-9 Jahre",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Diverse Orte in Bayern",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "30.12.2026, vom rohstoff zur mode und t-shirt- druck, winterreise 1, 5-9 jahre",
-      "status": "scheduled",
-      "id": "d451a29ea6feaf0b9d21",
-      "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/ausstellung-museen/familie-kinder/jetzt-gehts-rund-kreislaeufe-statt-abfaelle",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T17:00:00+01:00",
-      "description": null,
-      "location_name": "Museum Mensch und Natur",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "family",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "jetzt geht’s rund – kreisläufe statt abfälle",
-      "status": "scheduled",
-      "id": "059d263c175e3cc04a14",
-      "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/ausstellung-museen/familie-kinder/jetzt-gehts-rund-kreislaeufe-statt-abfaelle",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Die Sterntaler",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T12:00:00+01:00",
-      "description": null,
-      "location_name": "Münchner Theater für Kinder",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "die sterntaler",
-      "status": "scheduled",
-      "id": "f1867fe4f204f1a31f95",
-      "discovered_at": "2026-12-08T07:26:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Teddys großes Weihnachtsabenteuer",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T15:00:00+01:00",
-      "end": "2026-12-30T16:30:00+01:00",
-      "description": null,
-      "location_name": "Münchner Marionettentheater",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "teddys grosses weihnachtsabenteuer",
-      "status": "scheduled",
-      "id": "93d684bd9945cc45208d",
-      "discovered_at": "2026-12-08T22:18:12+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Schneewittchen und die 7 Zwerge",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-      "start": "2026-12-30T15:00:00+01:00",
-      "end": "2026-12-30T17:00:00+01:00",
-      "description": null,
-      "location_name": "Münchner Theater für Kinder",
-      "address": null,
-      "district": null,
-      "category": "family",
-      "tags": [
-        "family",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": true,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "schneewittchen und die 7 zwerge",
-      "status": "scheduled",
-      "id": "6a6de27f572ff3305c1b",
-      "discovered_at": "2026-12-09T18:48:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/familie-kinder",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
       "source_name": "muenchen.de",
@@ -3734,7 +3480,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Oh, wie schön ist Panama",
@@ -3771,7 +3517,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -3808,7 +3554,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Altmünchner Abend",
@@ -3844,7 +3590,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -3882,7 +3628,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine kleine Weihnachtsgeschichte",
@@ -3919,7 +3665,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -3957,7 +3703,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -3994,7 +3740,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Pettersson feiert Weihnachten",
@@ -4031,7 +3777,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -4069,7 +3815,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Frau Holle",
@@ -4106,7 +3852,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Drachenzähmen leicht gemacht - in Concert",
@@ -4143,7 +3889,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -4180,7 +3926,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Sterntaler",
@@ -4217,7 +3963,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "04.01.2027, Tierisch, tierisch, Winterreise 1, 5-9 Jahre",
@@ -4253,7 +3999,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "04.01.2027, Alpakahof Holzner, Winterreise 3, 10-15 Jahre",
@@ -4289,7 +4035,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "04.01.2027, Kamele in Bayern, Winterreise 2, 7-10 Jahre",
@@ -4325,7 +4071,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Zauberflöte",
@@ -4362,7 +4108,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Kalif Storch",
@@ -4399,7 +4145,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Drachenzähmen leicht gemacht - in Concert",
@@ -4436,7 +4182,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "05.01.2027, Tierisch, tierisch, Winterreise 2, 7-10 Jahre",
@@ -4472,7 +4218,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "05.01.2027, Feuerwehrerlebniswelt und Lummerland, Winterreise 1, 5-9 Jahre",
@@ -4508,7 +4254,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -4546,7 +4292,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "05.01.2027, Heißluftballon und Swim, Winterreise 3, 10-15 Jahre",
@@ -4582,7 +4328,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Pettersson feiert Weihnachten",
@@ -4619,7 +4365,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Peter Pan",
@@ -4656,7 +4402,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -4694,7 +4440,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Sterntaler",
@@ -4731,7 +4477,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -4768,7 +4514,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine kleine Weihnachtsgeschichte",
@@ -4805,7 +4551,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Wasserratte, Winterreise 3, 10-15 Jahre",
@@ -4841,7 +4587,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -4879,7 +4625,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Auf den Spuren der Sterne und Swim, Winterreise 2, 7-10 Jahre",
@@ -4915,7 +4661,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Ponyreiten und Rodeln/Wandern, Winterreise 1, 5-9 Jahre",
@@ -4951,7 +4697,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Frau Holle",
@@ -4988,7 +4734,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Hexe",
@@ -5025,7 +4771,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, Alpakahof Holzner, Winterreise 1, 5-9 Jahre",
@@ -5061,7 +4807,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, Auf den Spuren der Sterne und Swim, Winterreise 3, 10-15 Jahre",
@@ -5097,7 +4843,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -5135,7 +4881,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, T-Shirt-Druck und Bowling, Winterreise 2, 7-10 Jahre",
@@ -5171,7 +4917,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Oh, wie schön ist Panama",
@@ -5208,7 +4954,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Zauberflöte",
@@ -5245,7 +4991,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -5283,7 +5029,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Schneewittchen und die 7 Zwerge",
@@ -5320,7 +5066,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -5357,7 +5103,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Zauberflöte",
@@ -5393,7 +5139,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Pettersson feiert Weihnachten",
@@ -5430,7 +5176,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jetzt geht’s rund – Kreisläufe statt Abfälle",
@@ -5468,7 +5214,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer des kleinen Bären",
@@ -5505,7 +5251,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine kleine Weihnachtsgeschichte",
@@ -5542,7 +5288,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine musikalische Reise um die Welt",
@@ -5579,7 +5325,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Peter Pan",
@@ -5616,7 +5362,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Euer Wunschfilm: Pumuckl und das große Missverständnis",
@@ -5652,7 +5398,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine musikalische Reise um die Welt",
@@ -5689,7 +5435,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Hänsel und Gretel",
@@ -5726,7 +5472,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Sterntaler",
@@ -5763,7 +5509,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Hänsel und Gretel",
@@ -5800,7 +5546,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer des kleinen Bären",
@@ -5837,7 +5583,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Hänsel und Gretel",
@@ -5874,7 +5620,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Kalif Storch",
@@ -5911,7 +5657,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Hänsel und Gretel",
@@ -5948,7 +5694,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "RAPUNZEL",
@@ -5984,7 +5730,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Hexe",
@@ -6021,7 +5767,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer des kleinen Bären",
@@ -6058,7 +5804,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "RAPUNZEL",
@@ -6094,7 +5840,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Hänsel und Gretel",
@@ -6131,7 +5877,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Der Grüffelo & Das Grüffelo Kind",
@@ -6167,7 +5913,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Post für den Tiger",
@@ -6204,7 +5950,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Post für den Tiger",
@@ -6241,7 +5987,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Conni - Das Musical",
@@ -6277,7 +6023,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer des kleinen Bären",
@@ -6314,7 +6060,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Peter Pan",
@@ -6351,7 +6097,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Conni - Das Musical",
@@ -6387,7 +6133,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Don Giovanni",
@@ -6423,7 +6169,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Zauberflöte",
@@ -6460,7 +6206,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Wie Timmy Lust auf Musik bekam",
@@ -6497,7 +6243,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Timmy und die Musik in Europa",
@@ -6534,7 +6280,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Oh, wie schön ist Panama",
@@ -6571,7 +6317,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer der kleinen Maus",
@@ -6607,7 +6353,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Altmünchner Nachmittag",
@@ -6643,7 +6389,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Lola auf der Erbse",
@@ -6679,7 +6425,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "05.01.2027, Heißluftballon und Swim, Winterreise 3, 10-15 Jahre",
@@ -6715,7 +6461,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Pettersson feiert Weihnachten",
@@ -6752,7 +6498,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Peter Pan",
@@ -6789,7 +6535,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Sterntaler",
@@ -6826,7 +6572,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -6863,7 +6609,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine kleine Weihnachtsgeschichte",
@@ -6900,7 +6646,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Wasserratte, Winterreise 3, 10-15 Jahre",
@@ -6936,7 +6682,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Auf den Spuren der Sterne und Swim, Winterreise 2, 7-10 Jahre",
@@ -6972,7 +6718,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "07.01.2027, Ponyreiten und Rodeln/Wandern, Winterreise 1, 5-9 Jahre",
@@ -7008,7 +6754,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Frau Holle",
@@ -7045,7 +6791,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Hexe",
@@ -7082,7 +6828,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, Alpakahof Holzner, Winterreise 1, 5-9 Jahre",
@@ -7118,7 +6864,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, Auf den Spuren der Sterne und Swim, Winterreise 3, 10-15 Jahre",
@@ -7154,7 +6900,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "08.01.2027, T-Shirt-Druck und Bowling, Winterreise 2, 7-10 Jahre",
@@ -7190,7 +6936,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Oh, wie schön ist Panama",
@@ -7227,7 +6973,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die kleine Zauberflöte",
@@ -7264,7 +7010,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Schneewittchen und die 7 Zwerge",
@@ -7301,7 +7047,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teddys großes Weihnachtsabenteuer",
@@ -7338,7 +7084,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Zauberflöte",
@@ -7374,7 +7120,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Pettersson feiert Weihnachten",
@@ -7411,7 +7157,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Abenteuer des kleinen Bären",
@@ -7448,7 +7194,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine kleine Weihnachtsgeschichte",
@@ -7485,7 +7231,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Eine musikalische Reise um die Welt",
@@ -7522,7 +7268,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Peter Pan",
@@ -7559,7 +7305,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Euer Wunschfilm: Pumuckl und das große Missverständnis",
@@ -7595,115 +7341,7 @@
           "priority": 100
         }
       ],
-      "stale": false
-    },
-    {
-      "title": "SLIME",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-      "start": "2026-12-30T18:20:00+01:00",
-      "end": "2026-12-30T22:00:00+01:00",
-      "description": null,
-      "location_name": "Backstage",
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "slime",
-      "status": "scheduled",
-      "id": "12c534c5b2c624a86c9c",
-      "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "BLASTING BAVARIA TOUR",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-      "start": "2026-12-30T19:30:00+01:00",
-      "end": "2026-12-30T23:00:00+01:00",
-      "description": null,
-      "location_name": "Backstage",
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "blasting bavaria tour",
-      "status": "scheduled",
-      "id": "f5b24cb737aa870ebcad",
-      "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "DEXTER & URBAN BEATS COLLECTIVE",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-      "start": "2026-12-30T20:00:00+01:00",
-      "end": "2026-12-30T23:00:00+01:00",
-      "description": null,
-      "location_name": "Backstage",
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "dexter & urban beats collective",
-      "status": "scheduled",
-      "id": "9a17c345cf3e397060e4",
-      "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Quadro Nuevo",
@@ -7739,7 +7377,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "The Final Countdown",
@@ -7775,7 +7413,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Quadro Nuevo",
@@ -7811,7 +7449,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "The Final Countdown",
@@ -7847,7 +7485,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "THE 69 EYES",
@@ -7883,7 +7521,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert",
@@ -7919,7 +7557,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Blechschaden mit Bob Ross",
@@ -7955,7 +7593,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "The Sweet Simones",
@@ -7991,7 +7629,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "ALFONS HASENKNOPF & BAND",
@@ -8027,7 +7665,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Country Dudes",
@@ -8063,7 +7701,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "ORDEN OGAN",
@@ -8099,7 +7737,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "SALTBRENNT",
@@ -8135,7 +7773,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "LaFee",
@@ -8171,7 +7809,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "THE BUSTERS",
@@ -8207,7 +7845,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "GoldMund",
@@ -8243,7 +7881,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "The Rock'n'Roll Wrestling Bash",
@@ -8279,7 +7917,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "PUNCHFEST 2027",
@@ -8315,7 +7953,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "BLITZ UNION",
@@ -8351,7 +7989,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "tAKiDA",
@@ -8387,7 +8025,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Ludwig Seuss",
@@ -8423,7 +8061,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "NEUJAHRSKONZERT RUDI ZAPF & FREUNDE",
@@ -8459,7 +8097,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Der Herr der Ringe & Der Hobbit",
@@ -8495,7 +8133,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Yuliya Lonskaya",
@@ -8531,7 +8169,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Dagmar Schönleber",
@@ -8567,7 +8205,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Sebastian Knauer & Johannes Strate",
@@ -8603,7 +8241,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "DONKEY KID",
@@ -8639,7 +8277,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "FIGHT FROM WITHIN + NICOLAS CAGE FIGHTER",
@@ -8673,7 +8311,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "MARIA MA pur & Willy Astor",
@@ -8707,7 +8345,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "ELENA RUD + BLŸTE",
@@ -8741,7 +8379,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "MAXJOSEPH",
@@ -8775,7 +8413,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "BLUEKILLA + BLECHREIZ",
@@ -8809,7 +8447,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Manfred Mann's Earth Band",
@@ -8843,7 +8481,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Jazz in Concert: Neujahrskonzert",
@@ -8879,7 +8517,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "EMO'S NOT DEAD LIVE",
@@ -8913,7 +8551,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "TALCO + THE RUMPLED",
@@ -8947,7 +8585,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "QUEENZ OF PIANO",
@@ -8981,7 +8619,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Shake The Fabrik Up!",
@@ -9015,7 +8653,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Unheilig",
@@ -9049,7 +8687,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "SLAMDAMN + VVENN",
@@ -9083,7 +8721,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "PYOGENESIS + VLAD IN TEARS",
@@ -9117,7 +8755,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "LOS BRUDALOS - SUPER SWEET 16",
@@ -9151,7 +8789,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Giora Feidman - For a Better World",
@@ -9185,7 +8823,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "The Harlem Gospel Singers",
@@ -9219,7 +8857,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Fantastischen Vier",
@@ -9255,7 +8893,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die Fantastischen Vier",
@@ -9291,7 +8929,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Max Uthoff",
@@ -9325,7 +8963,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Christian Bumeder alias Bumillo",
@@ -9359,7 +8997,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Filmmusik & Ballett mit Kammerorchester",
@@ -9395,7 +9033,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Ute Lemper",
@@ -9431,7 +9069,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "NOTHING BUT THIEVES",
@@ -9465,7 +9103,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Ricchi e Poveri Tour 26/27",
@@ -9499,7 +9137,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Ute Lemper",
@@ -9535,7 +9173,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Kellner & Raith",
@@ -9569,1114 +9207,7 @@
           "priority": 100
         }
       ],
-      "stale": false
-    },
-    {
-      "title": "Tintenfische, Teufelsfinger und Tentakel - die faszinierende Welt der Kopffüßer",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/tintenfische-teufelsfinger-und-tentakel-kopffuesser",
-      "start": "2026-12-30T08:00:00+01:00",
-      "end": "2026-12-30T16:00:00+01:00",
-      "description": null,
-      "location_name": "Paläontologisches Museum",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "tintenfische, teufelsfinger und tentakel - die faszinierende welt der kopffüsser",
-      "status": "scheduled",
-      "id": "23f0ed1ba5d81587ac43",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/tintenfische-teufelsfinger-und-tentakel-kopffuesser",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Tropische Schmetterlinge im Botanischen Garten",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/tropische-schmetterlinge",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T16:00:00+01:00",
-      "description": null,
-      "location_name": "Botanischer Garten",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "tropische schmetterlinge im botanischen garten",
-      "status": "scheduled",
-      "id": "178b6361f05146a57e6d",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/tropische-schmetterlinge",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Out of Place. Kunst und Geschichten aus den Flüchtlingslagern der Welt",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/out-place",
-      "start": "2026-12-30T09:30:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Museum Fünf Kontinente",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "out of place. kunst und geschichten aus den flüchtlingslagern der welt",
-      "status": "scheduled",
-      "id": "dde735c2e6e2dcbd1e21",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/out-place",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Literatur & Haltung. Rachel Salamanders Archiv",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/monacensia-literatur-haltung-rachel-salamanders-archiv",
-      "start": "2026-12-30T09:30:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Monacensia im Hildebrandhaus",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "literatur & haltung. rachel salamanders archiv",
-      "status": "scheduled",
-      "id": "1dc494d44ee0b5eb70e7",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/monacensia-literatur-haltung-rachel-salamanders-archiv",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "„Glaub mir“ von Jutta Pilgram",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/glaub-mir-von-jutta-pilgram",
-      "start": "2026-12-30T09:30:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Monacensia im Hildebrandhaus",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "„glaub mir“ von jutta pilgram",
-      "status": "scheduled",
-      "id": "37b009f1432619f62071",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/glaub-mir-von-jutta-pilgram",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Kabuki – Schauspiel, Drucke, Fankultur",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
-      "start": "2026-12-30T09:30:00+01:00",
-      "end": "2026-12-30T17:30:00+01:00",
-      "description": null,
-      "location_name": "Museum Fünf Kontinente",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "kabuki – schauspiel, drucke, fankultur",
-      "status": "scheduled",
-      "id": "1bd7305856fbb9e74f88",
-      "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Johnny Miller – Unequal Scenes & Salt Works",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/johnny-miller-unequal-scenes-salt-works",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T17:00:00+01:00",
-      "description": null,
-      "location_name": "Amerikahaus",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "johnny miller – unequal scenes & salt works",
-      "status": "scheduled",
-      "id": "ca75b1e16c59acfcd6ea",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/johnny-miller-unequal-scenes-salt-works",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Ägypten: Geschichte und Modernität. Fotografien von Alfred Seiland",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/aegypten-geschichte-und-modernitaet-fotografien-von-alfred-seiland",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Museum Ägyptischer Kunst",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "ägypten: geschichte und modernität. fotografien von alfred seiland",
-      "status": "scheduled",
-      "id": "5692349a190ef5758005",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/aegypten-geschichte-und-modernitaet-fotografien-von-alfred-seiland",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Stadtmuseum Burghausen im Infopoint Museen & Schlösser in Bayern",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/stadtmuseum-burghausen-im-infopoint-museen-schloesser",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Infopoint Museen & Schlösser in Bayern",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "stadtmuseum burghausen im infopoint museen & schlösser in bayern",
-      "status": "scheduled",
-      "id": "1d15db9d4c2fe9ae7890",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/stadtmuseum-burghausen-im-infopoint-museen-schloesser",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Meninx – Die antike Purpurmetropole",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/meninx-die-antike-purpurmetropole",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "description": null,
-      "location_name": "Museum für Abgüsse",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "meninx – die antike purpurmetropole",
-      "status": "scheduled",
-      "id": "2ea3cdfd1228b520503f",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/meninx-die-antike-purpurmetropole",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Das Klassenfoto",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/das-klassenfoto",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": null,
-      "location_name": "NS-Dokumentationszentrum München",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "das klassenfoto",
-      "status": "scheduled",
-      "id": "52407f12074869af8fde",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/das-klassenfoto",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Between and Beyond",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/between-and-beyond",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Pinakothek der Moderne",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "between and beyond",
-      "status": "scheduled",
-      "id": "0997c690b9a7e3898283",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/between-and-beyond",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "STONEHENGE. Uralte Geheimnisse, neue Entdeckungen",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/stonehenge-uralte-geheimnisse-neue-entdeckungen",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T17:00:00+01:00",
-      "description": null,
-      "location_name": "Archäologische Staatssammlung",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "stonehenge. uralte geheimnisse, neue entdeckungen",
-      "status": "scheduled",
-      "id": "7b8960cfdb013159705a",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/stonehenge-uralte-geheimnisse-neue-entdeckungen",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Yalla. Arabisch-jüdische Berührungen",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/yalla-arabisch-juedische-beruehrungen",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Jüdisches Museum München",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "yalla. arabisch-jüdische berührungen",
-      "status": "scheduled",
-      "id": "b995be9fd748f7c571ab",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/yalla-arabisch-juedische-beruehrungen",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Weihnachtszauber im Sudetendeutschen Museum",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/weihnachtszauber-im-sudetendeutschen-museum-2026",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Sudetendeutsches Museum",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "weihnachtszauber im sudetendeutschen museum",
-      "status": "scheduled",
-      "id": "0943544478b33bd95ca1",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/weihnachtszauber-im-sudetendeutschen-museum-2026",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Winterzauber auf dem Viktualienmarkt",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf-dem-viktualienmarkt",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "description": null,
-      "location_name": "Viktualienmarkt in München",
-      "address": null,
-      "district": null,
-      "category": "market",
-      "tags": [
-        "market",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "winterzauber auf dem viktualienmarkt",
-      "status": "scheduled",
-      "id": "6760d4efc4e7082c22e1",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf-dem-viktualienmarkt",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Winterzauber Gans am Wasser",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-gans-am-wasser",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Gans am Wasser",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "winterzauber gans am wasser",
-      "status": "scheduled",
-      "id": "d10b507c6c94bffaffc8",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-gans-am-wasser",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Maria Jarema",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/maria-jarema",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Lenbachhaus München",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "maria jarema",
-      "status": "scheduled",
-      "id": "efd3e3572c8f9f06d34a",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/maria-jarema",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Human und menschlich …? Die regulierte Vertreibung der Sudetendeutschen",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/human-und-menschlich-vertreibung-sudetendeutschen",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Sudetendeutsches Museum",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "human und menschlich …? die regulierte vertreibung der sudetendeutschen",
-      "status": "scheduled",
-      "id": "8fe444c9d13d7cf788cf",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/human-und-menschlich-vertreibung-sudetendeutschen",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Oberbayerischer Förderpreis für Angewandte Kunst 2026",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/oberbayerischer-foerderpreis-fuer-angewandte-kunst-2026",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": null,
-      "location_name": "Galerie Bezirk Oberbayern",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "oberbayerischer förderpreis für angewandte kunst 2026",
-      "status": "scheduled",
-      "id": "8cca037b3427e1289ee5",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/oberbayerischer-foerderpreis-fuer-angewandte-kunst-2026",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "The Future Is Stupid",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/the-future-is-stupid",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T18:00:00+01:00",
-      "description": null,
-      "location_name": "Museum of Urban and Contemporary Art (MUCA)",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "the future is stupid",
-      "status": "scheduled",
-      "id": "3ac86f712c9bec0824cf",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/the-future-is-stupid",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Barcelona Moderna",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/barcelona-moderna",
-      "start": "2026-12-30T10:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "description": null,
-      "location_name": "Kunsthalle München",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition",
-        "recurring"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "barcelona moderna",
-      "status": "scheduled",
-      "id": "b5d66287afa46d69cf2b",
-      "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/barcelona-moderna",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Münchner Eiszauber",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber",
-      "start": "2026-12-30T10:30:00+01:00",
-      "end": "2026-12-30T22:00:00+01:00",
-      "description": null,
-      "location_name": "Karlsplatz (Stachus)",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "münchner eiszauber",
-      "status": "scheduled",
-      "id": "41bfabb45c1f38fc5f8a",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Mater: Gonzalo Borondo",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo",
-      "start": "2026-12-30T11:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "description": null,
-      "location_name": "Villa Stuck",
-      "address": null,
-      "district": null,
-      "category": "exhibition",
-      "tags": [
-        "exhibition"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "mater: gonzalo borondo",
-      "status": "scheduled",
-      "id": "8a06031cc64306922a3c",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Future, now!",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27884&search=true",
-      "start": "2026-12-30T11:00:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": null,
-      "location_name": "Deutsches Theatermuseum",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "future, now!",
-      "status": "scheduled",
-      "id": "00d10a35d86391d30604",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27884&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Future, now!",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27884&search=1&field_category_two_target_id=Freizeit%20%2827884%29&type=intro&page=1",
-      "start": "2026-12-30T11:00:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": null,
-      "location_name": "Deutsches Theatermuseum",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "future, now!",
-      "status": "scheduled",
-      "id": "00d10a35d86391d30604",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B0%5D=27884&search=1&field_category_two_target_id=Freizeit%20%2827884%29&type=intro&page=1",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Winter Wonderland",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winter-wonderland",
-      "start": "2026-12-30T11:00:00+01:00",
-      "end": "2026-12-30T21:00:00+01:00",
-      "description": null,
-      "location_name": "Pineapple Park",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "winter wonderland",
-      "status": "scheduled",
-      "id": "ba5273c075ce1aeb6df1",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winter-wonderland",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "What the City. Perspektiven unserer Stadt",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/what-city-perspektiven-unserer-stadt-stadtmuseum",
-      "start": "2026-12-30T11:00:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": null,
-      "location_name": "Münchner Stadtmuseum",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "what the city. perspektiven unserer stadt",
-      "status": "scheduled",
-      "id": "8c6b7f45a325939fa825",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/what-city-perspektiven-unserer-stadt-stadtmuseum",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Die Münchner Feuerzangenbowle",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle",
-      "start": "2026-12-30T12:00:00+01:00",
-      "end": "2026-12-30T22:00:00+01:00",
-      "description": null,
-      "location_name": "Isartor",
-      "address": null,
-      "district": null,
-      "category": "culture",
-      "tags": [],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "die münchner feuerzangenbowle",
-      "status": "scheduled",
-      "id": "7f5ebfa2eb3faf6f8fc0",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Christkindlmarkt und Winterdorf unterm Maibaum",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach",
-      "start": "2026-12-30T14:00:00+01:00",
-      "end": "2026-12-30T21:30:00+01:00",
-      "description": null,
-      "location_name": "Luise-Kiesselbach-Platz",
-      "address": null,
-      "district": null,
-      "category": "market",
-      "tags": [
-        "market"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "christkindlmarkt und winterdorf unterm maibaum",
-      "status": "scheduled",
-      "id": "fe6af2921d2c03962db1",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/christkindlmarkt-am-luise-kiesselbach",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "Weihnachtsmarkt Alpenwahn",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn",
-      "start": "2026-12-30T16:00:00+01:00",
-      "end": "2026-12-30T23:00:00+01:00",
-      "description": null,
-      "location_name": "Der Pschorr",
-      "address": null,
-      "district": null,
-      "category": "market",
-      "tags": [
-        "market"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "weihnachtsmarkt alpenwahn",
-      "status": "scheduled",
-      "id": "d8efe743a18eee61ac38",
-      "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-alpenwahn",
-          "priority": 100
-        }
-      ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Mit der Tram",
@@ -10710,7 +9241,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Biertour mit Bierprobe & Brotzeit",
@@ -10744,7 +9275,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung mit Schauspiel - Henker, Huren, Hexen",
@@ -10778,7 +9309,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Mit dem Henker zum Henkersmahl",
@@ -10812,7 +9343,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Kulinarischer Nachtwächter",
@@ -10846,7 +9377,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Probiertour Schwabing",
@@ -10880,7 +9411,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Schmankerltour Altstadt",
@@ -10914,7 +9445,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung - Nationalsozialismus",
@@ -10948,7 +9479,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung mit Schauspiel - Tatort München",
@@ -10982,7 +9513,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Probiertour Haidhausen",
@@ -11016,7 +9547,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Mit dem Nachtwächter unterwegs",
@@ -11050,7 +9581,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Kulinarische Tramtour",
@@ -11084,7 +9615,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung - Sagen & Legenden der Altstadt",
@@ -11118,7 +9649,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung mit Schauspiel - Geheimnisvolle Altstadt",
@@ -11152,7 +9683,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung - Rätselhafte Zeichen",
@@ -11186,7 +9717,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Stadtführung - Henker, Huren, Hexen",
@@ -11220,7 +9751,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Probiertour Viktualienmarkt",
@@ -11256,7 +9787,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Münchner Tierpark Hellabrunn",
@@ -11290,7 +9821,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Tropische Schmetterlinge im Botanischen Garten",
@@ -11327,7 +9858,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Out of Place. Kunst und Geschichten aus den Flüchtlingslagern der Welt",
@@ -11364,7 +9895,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "STONEHENGE. Uralte Geheimnisse, neue Entdeckungen",
@@ -11401,7 +9932,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Winterzauber auf dem Viktualienmarkt",
@@ -11438,7 +9969,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Winterzauber Gans am Wasser",
@@ -11474,7 +10005,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Maria Jarema",
@@ -11511,7 +10042,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Inthronisation des Faschingsprinzenpaares",
@@ -11547,7 +10078,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "87. Substanzielles Pub-Quiz",
@@ -11583,7 +10114,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Schunkelmesse",
@@ -11619,7 +10150,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "SilverStars",
@@ -11655,7 +10186,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Substanzielles Pub Quiz - Health Check Special",
@@ -11691,7 +10222,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "88. Substanzielles Pub-Quiz",
@@ -11727,43 +10258,7 @@
           "priority": 100
         }
       ],
-      "stale": false
-    },
-    {
-      "title": "Großes Silvesterkonzert - Festliche Klassik zum Jahreswechsel",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?title=Silvester&search=true",
-      "start": "2026-12-30T19:30:00+01:00",
-      "end": "2026-12-30T21:30:00+01:00",
-      "description": null,
-      "location_name": "Max-Joseph-Saal",
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "grosses silvesterkonzert - festliche klassik zum jahreswechsel",
-      "status": "scheduled",
-      "id": "73b0ae95eba3c161e398",
-      "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?title=Silvester&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvestermatinee im Max-Joseph Saal",
@@ -11797,7 +10292,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert im Herkulessaal",
@@ -11833,7 +10328,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Meisterkonzert zu Silvester I -ausverkauft",
@@ -11869,7 +10364,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Sonderkonzerte an Silvester - ausverkauft",
@@ -11905,7 +10400,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert",
@@ -11941,7 +10436,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Festliches Silvesterkonzert",
@@ -11977,7 +10472,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Die große TOLLWOOD SILVESTER-PARTY",
@@ -12011,7 +10506,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Festliches Silvesterkonzert ''Mit Pauken und Trompeten ins Neue Jahr''",
@@ -12047,7 +10542,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Sonderkonzerte an Silvester - ausverkauft",
@@ -12083,7 +10578,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Festliche Silvestergala",
@@ -12117,7 +10612,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert 1 in Heilig Geist",
@@ -12153,7 +10648,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Meisterkonzert zu Silvester II - ausverkauft",
@@ -12189,7 +10684,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvestergala 2026",
@@ -12223,7 +10718,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert",
@@ -12259,7 +10754,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Silvesterkonzert 2 in Heilig Geist",
@@ -12295,7 +10790,7 @@
           "priority": 100
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "SILVESTER SAUSE: 90's DAMPFER",
@@ -12326,42 +10821,6 @@
         {
           "name": "muenchen.de",
           "url": "https://www.muenchen.de/veranstaltungen/event/?title=Silvester&search=true",
-          "priority": 100
-        }
-      ],
-      "stale": false
-    },
-    {
-      "title": "HippieKammerOrchester",
-      "source_name": "muenchen.de",
-      "source_url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
-      "start": "2026-12-30T20:00:00+01:00",
-      "end": "2026-12-30T23:00:00+01:00",
-      "description": null,
-      "location_name": "Lustspielhaus",
-      "address": null,
-      "district": null,
-      "category": "concert",
-      "tags": [
-        "concert"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 100,
-      "series_id": "hippiekammerorchester",
-      "status": "scheduled",
-      "id": "bc6612b59f0f9c7cc1aa",
-      "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T12:43:40+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "muenchen.de",
-          "url": "https://www.muenchen.de/veranstaltungen/event/?field_category_one_target_id%5B%5D=27886&search=true",
           "priority": 100
         }
       ],
@@ -12607,7 +11066,7 @@
       "status": "scheduled",
       "id": "cf162c758633d1756a68",
       "discovered_at": "2026-09-13T21:01:24+02:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12641,7 +11100,7 @@
       "status": "scheduled",
       "id": "fc8057df8c91f6b34c19",
       "discovered_at": "2026-10-31T12:05:37+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12678,7 +11137,7 @@
       "status": "scheduled",
       "id": "188437383936a3bf51c0",
       "discovered_at": "2026-10-31T12:05:37+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12714,7 +11173,7 @@
       "status": "scheduled",
       "id": "e8b16961a9d702dbf817",
       "discovered_at": "2026-10-31T12:05:37+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12752,7 +11211,7 @@
       "status": "scheduled",
       "id": "4e2f5e00aeb09610bb65",
       "discovered_at": "2026-11-09T13:44:13+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12789,7 +11248,7 @@
       "status": "scheduled",
       "id": "03c45059bd04b6da1cfe",
       "discovered_at": "2026-11-29T14:10:08+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12827,7 +11286,7 @@
       "status": "scheduled",
       "id": "e6089d48e11a712e0a6c",
       "discovered_at": "2026-12-04T09:31:29+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12863,7 +11322,7 @@
       "status": "scheduled",
       "id": "e7325b58bfe7093f7cf3",
       "discovered_at": "2026-12-20T11:01:37+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12899,7 +11358,7 @@
       "status": "scheduled",
       "id": "6bd3ad8ee20fc5cd9c85",
       "discovered_at": "2026-12-21T23:01:55+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12933,7 +11392,7 @@
       "status": "scheduled",
       "id": "fffeb5583aa881d8f4df",
       "discovered_at": "2026-12-20T11:01:37+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -12967,7 +11426,7 @@
       "status": "scheduled",
       "id": "7ede8f8fd9b25b1f795e",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13001,7 +11460,7 @@
       "status": "scheduled",
       "id": "821b5386effecf0f34ba",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13037,7 +11496,7 @@
       "status": "scheduled",
       "id": "352d26fb301658a3b59c",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13071,7 +11530,7 @@
       "status": "scheduled",
       "id": "19115d5f1a0316d1419f",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13107,7 +11566,7 @@
       "status": "scheduled",
       "id": "f6ad6de08944e706f6b6",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13143,7 +11602,7 @@
       "status": "scheduled",
       "id": "f60986b4cfa1258d5a57",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13179,7 +11638,7 @@
       "status": "scheduled",
       "id": "f9a8668bc1bbde7f4938",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13215,7 +11674,7 @@
       "status": "scheduled",
       "id": "f281636d1ad7b9452800",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13251,7 +11710,7 @@
       "status": "scheduled",
       "id": "7022f417626a446a1311",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13285,7 +11744,7 @@
       "status": "scheduled",
       "id": "29cc7819734135ba9e94",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13319,7 +11778,7 @@
       "status": "scheduled",
       "id": "45c9a354a7a74467835f",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13355,7 +11814,7 @@
       "status": "scheduled",
       "id": "c61c189f6ac3ba19cfda",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13389,7 +11848,7 @@
       "status": "scheduled",
       "id": "4c649d11eae820c04f8e",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13423,7 +11882,7 @@
       "status": "scheduled",
       "id": "3980b5efc27f775b0817",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13459,7 +11918,7 @@
       "status": "scheduled",
       "id": "e4df8a47944c354a90b5",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13493,7 +11952,7 @@
       "status": "scheduled",
       "id": "ed860be65a4583843b82",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13529,7 +11988,7 @@
       "status": "scheduled",
       "id": "116755dd11a14216f75b",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13563,7 +12022,7 @@
       "status": "scheduled",
       "id": "42eeaa372b0657bd23a7",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13597,7 +12056,7 @@
       "status": "scheduled",
       "id": "d530ada30d88f6c9cb00",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13631,7 +12090,7 @@
       "status": "scheduled",
       "id": "dd6a0a45cdbd19849a0b",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13669,7 +12128,7 @@
       "status": "scheduled",
       "id": "2e4559854d53af51c2ea",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13703,7 +12162,7 @@
       "status": "scheduled",
       "id": "c1f4f801d6609e28e435",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13740,7 +12199,7 @@
       "status": "scheduled",
       "id": "398d2088264c2e3fb8e2",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13774,7 +12233,7 @@
       "status": "scheduled",
       "id": "f7de2957d44813eb52d1",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13808,7 +12267,7 @@
       "status": "scheduled",
       "id": "c3b2021a297eb173b7ce",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13842,7 +12301,7 @@
       "status": "scheduled",
       "id": "541f1ebf1fb9a789c46d",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13878,7 +12337,7 @@
       "status": "scheduled",
       "id": "35ffc44d7ccf5c915e38",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13912,7 +12371,7 @@
       "status": "scheduled",
       "id": "4aa248a228df1498223c",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13948,7 +12407,7 @@
       "status": "scheduled",
       "id": "5009e2fa5628235366ae",
       "discovered_at": "2026-12-24T20:54:52+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13984,7 +12443,7 @@
       "status": "scheduled",
       "id": "8deab76947418496683d",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -13999,42 +12458,6 @@
   ],
   "stadtmuseum": [],
   "haus_der_kunst": [
-    {
-      "title": "Ausstellungsführung für blinde und sehbehinderte Menschen zu „Tomás Saraceno in collaboration. Verwobene Welten ”",
-      "source_name": "Haus der Kunst",
-      "source_url": "https://www.hausderkunst.de/veranstaltungen/ausstellungsfuehrung-blinde-und-sehbehinderte-menschen-tomas-saraceno-327833",
-      "start": "2026-12-30T18:00:00+01:00",
-      "end": null,
-      "description": "18:00 — Führungen",
-      "location_name": "Haus der Kunst",
-      "address": "Prinzregentenstraße 1, München",
-      "district": null,
-      "category": "museum",
-      "tags": [
-        "museum"
-      ],
-      "price_text": null,
-      "is_free": null,
-      "family_friendly": null,
-      "image_url": null,
-      "all_day": false,
-      "source_priority": 10,
-      "series_id": "ausstellungsführung  für blinde und sehbehinderte menschen zu „tomás saraceno in collaboration. verwobene welten ”",
-      "status": "scheduled",
-      "id": "042cb6d740605c4f5679",
-      "discovered_at": "2026-12-04T09:31:29+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
-      "relevance_score": 0,
-      "relevance_reasons": [],
-      "sources": [
-        {
-          "name": "Haus der Kunst",
-          "url": "https://www.hausderkunst.de/veranstaltungen/ausstellungsfuehrung-blinde-und-sehbehinderte-menschen-tomas-saraceno-327833",
-          "priority": 10
-        }
-      ],
-      "stale": false
-    },
     {
       "title": "Ausstellungsführung zu „Tomás Saraceno in collaboration. Verwobene Welten”",
       "source_name": "Haus der Kunst",
@@ -14060,7 +12483,7 @@
       "status": "scheduled",
       "id": "1be370353c4e996530c8",
       "discovered_at": "2026-12-05T02:41:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14097,7 +12520,7 @@
       "status": "scheduled",
       "id": "c69f9c44e61544f5a2ca",
       "discovered_at": "2026-12-05T02:41:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14135,7 +12558,7 @@
       "status": "scheduled",
       "id": "8bd101763831c14e1804",
       "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14172,7 +12595,7 @@
       "status": "scheduled",
       "id": "d524ca440ecb04586c1f",
       "discovered_at": "2026-12-07T15:59:35+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14209,7 +12632,7 @@
       "status": "scheduled",
       "id": "2dcb9d5073b20f861dd0",
       "discovered_at": "2026-12-08T07:26:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14247,7 +12670,7 @@
       "status": "scheduled",
       "id": "9a1418bdad4d6134f379",
       "discovered_at": "2026-12-09T18:48:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14283,7 +12706,7 @@
       "status": "scheduled",
       "id": "3c6e98e1074aa03ded0c",
       "discovered_at": "2026-12-10T09:11:26+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14319,7 +12742,7 @@
       "status": "scheduled",
       "id": "36802273e07cb8e185c2",
       "discovered_at": "2026-12-19T10:58:18+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14357,7 +12780,7 @@
       "status": "scheduled",
       "id": "8b1a726ec5dd05988d86",
       "discovered_at": "2026-12-10T09:11:26+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14394,7 +12817,7 @@
       "status": "scheduled",
       "id": "a8b4ec91e7155391ca88",
       "discovered_at": "2026-12-10T09:11:26+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14431,7 +12854,7 @@
       "status": "scheduled",
       "id": "99f0f4f38eb56693a61a",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14468,7 +12891,7 @@
       "status": "scheduled",
       "id": "1b0b6eb6b9fc28cbba6f",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14504,7 +12927,7 @@
       "status": "scheduled",
       "id": "c7d58dde6ffed1c0596d",
       "discovered_at": "2026-12-12T20:28:01+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14540,7 +12963,7 @@
       "status": "scheduled",
       "id": "dad29467d19ceeceb5b0",
       "discovered_at": "2026-12-14T09:35:33+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14577,7 +13000,7 @@
       "status": "scheduled",
       "id": "f170b4611444646c2e9b",
       "discovered_at": "2026-12-15T07:28:08+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14615,7 +13038,7 @@
       "status": "scheduled",
       "id": "6203022242ae3123ff46",
       "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14651,7 +13074,7 @@
       "status": "scheduled",
       "id": "160483ef5adf776ef7d6",
       "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14689,7 +13112,7 @@
       "status": "scheduled",
       "id": "7e5d2d2772a40a0bb135",
       "discovered_at": "2026-12-17T11:54:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14726,7 +13149,7 @@
       "status": "scheduled",
       "id": "fd113042d9c65d8a5a3f",
       "discovered_at": "2026-12-17T11:54:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14762,7 +13185,7 @@
       "status": "scheduled",
       "id": "cefe464c0f78d0a50666",
       "discovered_at": "2026-12-18T11:28:19+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14798,7 +13221,7 @@
       "status": "scheduled",
       "id": "fc4bf15cbd2321afb455",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14835,7 +13258,7 @@
       "status": "scheduled",
       "id": "63646485327bc76fa5fd",
       "discovered_at": "2026-12-18T11:28:19+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14872,7 +13295,7 @@
       "status": "scheduled",
       "id": "129df8ad00e9cb941a3f",
       "discovered_at": "2026-12-18T11:28:19+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14908,7 +13331,7 @@
       "status": "scheduled",
       "id": "cb741a3649b1187fe0b6",
       "discovered_at": "2026-12-21T12:41:28+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14945,7 +13368,7 @@
       "status": "scheduled",
       "id": "a44392fc8b4c9f20b783",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -14983,7 +13406,7 @@
       "status": "scheduled",
       "id": "c8a36af977804e41309c",
       "discovered_at": "2026-12-23T12:21:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15019,7 +13442,7 @@
       "status": "scheduled",
       "id": "1233367fd8989517b965",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15055,7 +13478,7 @@
       "status": "scheduled",
       "id": "94829edf85c4f29cfdfb",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15093,7 +13516,7 @@
       "status": "scheduled",
       "id": "cdb703e9049b856d95b8",
       "discovered_at": "2026-12-29T13:15:02+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15129,7 +13552,7 @@
       "status": "scheduled",
       "id": "2f55850c58919e273adc",
       "discovered_at": "2026-12-27T19:48:44+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15166,7 +13589,7 @@
       "status": "scheduled",
       "id": "f7d8d9a39755f9a3b44f",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15203,7 +13626,7 @@
       "status": "scheduled",
       "id": "e28d8317e0005b0582c6",
       "discovered_at": "2026-12-25T12:27:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15240,7 +13663,7 @@
       "status": "scheduled",
       "id": "915f39dc3543263ff9d2",
       "discovered_at": "2026-12-25T12:27:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15276,7 +13699,7 @@
       "status": "scheduled",
       "id": "13eceaa19ab50ed2b5de",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15313,7 +13736,7 @@
       "status": "scheduled",
       "id": "505f0bc2c1e8e070ffbe",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15349,7 +13772,7 @@
       "status": "scheduled",
       "id": "63fe93769c488e02745b",
       "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15360,22 +13783,22 @@
         }
       ],
       "stale": false
-    }
-  ],
-  "pinakotheken": [
+    },
     {
-      "title": "After Work Liaisons | 30 Minuten, ein Werk | Johann Christian von Mannlich - Gräfing Forbach mit Kindern, 1764",
-      "source_name": "Pinakotheken",
-      "source_url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
-      "start": "2026-12-30T18:30:00+01:00",
-      "end": "2026-12-30T19:00:00+01:00",
-      "description": "Feierabend im Museum: Entdecken Sie in 30 Minuten ein ausgewähltes Werk der Ausstellung Liaisons Françaises und lassen Sie sich auf neue Blickwinkel ein. Intensiv, inspirierend und genau richtig für einen kurzen Kunstmoment nach der Arbeit.",
-      "location_name": "Alte Pinakothek",
-      "address": null,
+      "title": "Familienführung zu „Tomás Saraceno in collaboration. Verwobene Welten”",
+      "source_name": "Haus der Kunst",
+      "source_url": "https://www.hausderkunst.de/veranstaltungen/familienführung-zu-tomás-saraceno-verwobene-welten-332055",
+      "start": "2027-01-30T15:00:00+01:00",
+      "end": null,
+      "description": "15:00 — Führungen, Kinder & Familien",
+      "location_name": "Haus der Kunst",
+      "address": "Prinzregentenstraße 1, München",
       "district": null,
-      "category": "family",
+      "category": "museum",
       "tags": [
-        "family"
+        "family",
+        "museum",
+        "recurring"
       ],
       "price_text": null,
       "is_free": null,
@@ -15383,22 +13806,97 @@
       "image_url": null,
       "all_day": false,
       "source_priority": 10,
-      "series_id": "1551",
+      "series_id": "familienführung zu „tomás saraceno in collaboration. verwobene welten”",
       "status": "scheduled",
-      "id": "865db445968cf1f658bd",
-      "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "id": "37a6722f5d8c4bad1029",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
         {
-          "name": "Pinakotheken",
-          "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
+          "name": "Haus der Kunst",
+          "url": "https://www.hausderkunst.de/veranstaltungen/familienführung-zu-tomás-saraceno-verwobene-welten-332055",
           "priority": 10
         }
       ],
       "stale": false
     },
+    {
+      "title": "Ausstellungsführung zu „Tomás Saraceno in collaboration. Verwobene Welten”",
+      "source_name": "Haus der Kunst",
+      "source_url": "https://www.hausderkunst.de/veranstaltungen/ausstellungsführung-zu-tomás-saraceno-verwobene-welten-332037",
+      "start": "2027-01-30T16:30:00+01:00",
+      "end": null,
+      "description": "16:30 — Führungen",
+      "location_name": "Haus der Kunst",
+      "address": "Prinzregentenstraße 1, München",
+      "district": null,
+      "category": "museum",
+      "tags": [
+        "museum",
+        "recurring"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": null,
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "ausstellungsführung  zu „tomás saraceno in collaboration. verwobene welten”",
+      "status": "scheduled",
+      "id": "c22e521eb44c87cbe57a",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Haus der Kunst",
+          "url": "https://www.hausderkunst.de/veranstaltungen/ausstellungsführung-zu-tomás-saraceno-verwobene-welten-332037",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    },
+    {
+      "title": "ECHOES | Live: Joy Guidry, Keiji Haino",
+      "source_name": "Haus der Kunst",
+      "source_url": "https://www.hausderkunst.de/veranstaltungen/echoes-live-joy-guidry-keiji-haino-335493",
+      "start": "2027-01-30T19:00:00+01:00",
+      "end": null,
+      "description": "19:00 — Konzerte, ECHOES",
+      "location_name": "Haus der Kunst",
+      "address": "Prinzregentenstraße 1, München",
+      "district": null,
+      "category": "concert",
+      "tags": [
+        "concert"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": null,
+      "image_url": null,
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "echoes | live: joy guidry, keiji haino",
+      "status": "scheduled",
+      "id": "3dd6eb622b61c8c4f6b4",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Haus der Kunst",
+          "url": "https://www.hausderkunst.de/veranstaltungen/echoes-live-joy-guidry-keiji-haino-335493",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    }
+  ],
+  "pinakotheken": [
     {
       "title": "Führung | Von Anfängen und Zeitenwenden",
       "source_name": "Pinakotheken",
@@ -15425,7 +13923,7 @@
       "status": "scheduled",
       "id": "b8f2de2e9435ae0fe34c",
       "discovered_at": "2026-12-26T11:55:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15461,7 +13959,7 @@
       "status": "scheduled",
       "id": "bea027668e4fbe256e48",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15497,7 +13995,7 @@
       "status": "scheduled",
       "id": "54dbde29edc3ee911247",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15533,7 +14031,7 @@
       "status": "scheduled",
       "id": "98de32237ed4a545275c",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15569,7 +14067,7 @@
       "status": "scheduled",
       "id": "249cfa69b0de066605f4",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15606,7 +14104,7 @@
       "status": "scheduled",
       "id": "139110a9974ee66033b8",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15642,7 +14140,7 @@
       "status": "scheduled",
       "id": "ff1778df4663a0423e54",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15678,7 +14176,7 @@
       "status": "scheduled",
       "id": "656833bb6d05fb29c88e",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15716,7 +14214,7 @@
       "status": "scheduled",
       "id": "b08560b5f7a28bbc58ac",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15753,7 +14251,7 @@
       "status": "scheduled",
       "id": "a4993e2840756d06c823",
       "discovered_at": "2026-12-27T12:04:04+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15790,7 +14288,7 @@
       "status": "scheduled",
       "id": "7145091a7a3fda821e77",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15827,7 +14325,7 @@
       "status": "scheduled",
       "id": "2466149295be2969dae9",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15863,7 +14361,7 @@
       "status": "scheduled",
       "id": "01aa68b6e722da0973d0",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15900,7 +14398,7 @@
       "status": "scheduled",
       "id": "5f7481d8e48c4cd865ad",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15936,7 +14434,7 @@
       "status": "scheduled",
       "id": "68040647fed39de996f0",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -15972,7 +14470,7 @@
       "status": "scheduled",
       "id": "1959b18da513eb7db1b4",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16008,7 +14506,7 @@
       "status": "scheduled",
       "id": "60f1b657d59f4bd19844",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16044,7 +14542,7 @@
       "status": "scheduled",
       "id": "f0840fd1a97382b4bc9d",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16080,7 +14578,7 @@
       "status": "scheduled",
       "id": "081d838994a9687808ea",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16116,7 +14614,7 @@
       "status": "scheduled",
       "id": "612b63727c3d32fcd14f",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16152,7 +14650,7 @@
       "status": "scheduled",
       "id": "b50a4f8337f772594ba1",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16188,7 +14686,7 @@
       "status": "scheduled",
       "id": "f44b5cbedbd42b4d96e9",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16224,7 +14722,7 @@
       "status": "scheduled",
       "id": "b484a1a0490137ff4502",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16260,7 +14758,7 @@
       "status": "scheduled",
       "id": "3b37228c5f46ed0af159",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16296,7 +14794,7 @@
       "status": "scheduled",
       "id": "11cc3d82d8f7acf30e46",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16332,7 +14830,7 @@
       "status": "scheduled",
       "id": "7596b13920ac473d7127",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16368,7 +14866,7 @@
       "status": "scheduled",
       "id": "0eb849df52384c87b34b",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16404,7 +14902,7 @@
       "status": "scheduled",
       "id": "e0eea3ab2730d511071c",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16440,7 +14938,7 @@
       "status": "scheduled",
       "id": "4fe6c04677fb232304ac",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16476,7 +14974,7 @@
       "status": "scheduled",
       "id": "133f7dacea8b47a7eeec",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16513,7 +15011,7 @@
       "status": "scheduled",
       "id": "86d4530c7c8223e4e060",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16549,7 +15047,7 @@
       "status": "scheduled",
       "id": "c5716981e4932000d2fc",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16585,7 +15083,7 @@
       "status": "scheduled",
       "id": "625ac148a56fc9dd49e9",
       "discovered_at": "2026-12-29T00:44:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16622,7 +15120,44 @@
       "status": "scheduled",
       "id": "13decb32e3ac40f1d207",
       "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
+      "relevance_score": 0,
+      "relevance_reasons": [],
+      "sources": [
+        {
+          "name": "Pinakotheken",
+          "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
+          "priority": 10
+        }
+      ],
+      "stale": false
+    },
+    {
+      "title": "Känguruführung | Can You Imagine? | Die Sammlungspräsentation der Sammlung Moderne Kunst",
+      "source_name": "Pinakotheken",
+      "source_url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
+      "start": "2027-01-06T11:00:00+01:00",
+      "end": "2027-01-06T12:00:00+01:00",
+      "description": "Raus aus dem Haus, rein ins Museum! Jeden Monat machen wir Eltern mit Babys das Angebot, in entspannter Atmosphäre eine Auswahl von Werken unserer Sammlungen zu erleben. Ausgangspunkt für die einstündige Führung sind Ihre eigenen Betrachtungen und Wahrnehmungen, die Sie mit anderen interessierten Eltern austauschen. Wenn es um Babyweinen, Stillpausen usw. geht, können Sie also ganz beruhigt sein. Ihr Baby wird vorzugsweise getragen. Während der Führung werden Kinder bevorzugt getragen. Für ein gemeinsames Kennenlernen kommen Sie gern ein paar Minuten früher! Im Eintritt inbegriffen | Teilnahmetickets an der Museumskasse und im Webshop",
+      "location_name": "Pinakothek der Moderne",
+      "address": null,
+      "district": null,
+      "category": "museum",
+      "tags": [
+        "family",
+        "museum"
+      ],
+      "price_text": null,
+      "is_free": null,
+      "family_friendly": true,
+      "image_url": null,
+      "all_day": false,
+      "source_priority": 10,
+      "series_id": "1054",
+      "status": "scheduled",
+      "id": "6b2c2ba88ddd13450b03",
+      "discovered_at": "2026-12-31T21:54:15+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16658,7 +15193,7 @@
       "status": "scheduled",
       "id": "f784bd76a66af69e0678",
       "discovered_at": "2026-12-01T09:56:07+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16694,7 +15229,7 @@
       "status": "scheduled",
       "id": "0f91d1c90783baa7f093",
       "discovered_at": "2026-12-09T18:48:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16728,7 +15263,7 @@
       "status": "scheduled",
       "id": "9b4829b6d88ce6e0eab2",
       "discovered_at": "2026-12-08T07:26:20+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16765,7 +15300,7 @@
       "status": "scheduled",
       "id": "cec4f98514ac16f89bc4",
       "discovered_at": "2026-12-11T03:30:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16799,7 +15334,7 @@
       "status": "scheduled",
       "id": "950bf0f7a24262119212",
       "discovered_at": "2026-12-14T09:35:33+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16835,7 +15370,7 @@
       "status": "scheduled",
       "id": "793c5d29c684b1aa430b",
       "discovered_at": "2026-12-16T05:15:58+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16869,7 +15404,7 @@
       "status": "scheduled",
       "id": "4849ee16559495616156",
       "discovered_at": "2026-12-17T11:54:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16903,7 +15438,7 @@
       "status": "scheduled",
       "id": "54c75a5f546d9263dd6a",
       "discovered_at": "2026-12-18T11:28:19+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16939,7 +15474,7 @@
       "status": "scheduled",
       "id": "af29bb57ad670e3acb02",
       "discovered_at": "2026-12-22T12:18:38+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -16973,7 +15508,7 @@
       "status": "scheduled",
       "id": "dacd645514937dbc16c5",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17009,7 +15544,7 @@
       "status": "scheduled",
       "id": "05f32bb7cb97b37227d0",
       "discovered_at": "2026-12-24T12:20:06+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17043,7 +15578,7 @@
       "status": "scheduled",
       "id": "eefeb6d9b327f056def9",
       "discovered_at": "2026-12-28T13:57:59+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17082,7 +15617,7 @@
       "status": "scheduled",
       "id": "771267892bf318e1df8c",
       "discovered_at": "2026-12-12T20:28:01+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17118,7 +15653,7 @@
       "status": "scheduled",
       "id": "32b6144abba08315548a",
       "discovered_at": "2026-12-17T11:54:23+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17154,7 +15689,7 @@
       "status": "scheduled",
       "id": "be1000d4d6fefc89edfe",
       "discovered_at": "2026-12-21T12:41:28+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [
@@ -17190,7 +15725,7 @@
       "status": "scheduled",
       "id": "38eba8a866674f21b9dd",
       "discovered_at": "2026-12-30T12:43:40+01:00",
-      "updated_at": "2026-12-30T21:40:27+01:00",
+      "updated_at": "2026-12-31T21:54:15+01:00",
       "relevance_score": 0,
       "relevance_reasons": [],
       "sources": [

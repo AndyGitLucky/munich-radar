@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T21:40:27+01:00",
+  "last_updated": "2026-12-31T21:54:15+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
-  "sources_successful": 13,
-  "events_collected": 546,
-  "events_after_deduplication": 442,
-  "stale_events": 7,
+  "sources_successful": 12,
+  "events_collected": 260,
+  "events_after_deduplication": 402,
+  "stale_events": 183,
   "sources": [
     {
       "id": "oktoberfest",
@@ -81,7 +81,7 @@
       "name": "Gasteig",
       "url": "https://www.gasteig.de/veranstaltungen/",
       "status": "ok",
-      "events": 6,
+      "events": 4,
       "warnings": []
     },
     {
@@ -104,12 +104,10 @@
       "id": "muenchen",
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
-      "status": "partial",
-      "events": 281,
+      "status": "error",
+      "events": 0,
       "warnings": [
-        "Termin verworfen: Event ends before it starts",
-        "Termin verworfen: Event ends before it starts",
-        "Termin verworfen: Event ends before it starts"
+        "ValueError: Keine datierten Kalendereinträge gefunden"
       ]
     },
     {
@@ -192,52 +190,52 @@
   },
   "views": {
     "today": [
-      "7ca16196fc3f386c7f39",
-      "42e1510dfaa1bc279a37",
+      "1ca2c4b0fd609226a329",
+      "fb8a1837259743e86c1c",
+      "33e28c52785d09e4300b",
       "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817",
-      "4e2f5e00aeb09610bb65"
+      "e8b16961a9d702dbf817"
     ],
     "tomorrow": [
-      "a974cb2cce48fc6652ce",
-      "1ca2c4b0fd609226a329",
-      "308cf960e8d07cb501af",
-      "33e28c52785d09e4300b",
-      "42e1510dfaa1bc279a37"
+      "a37c900f317b63debbf4",
+      "fb8a1837259743e86c1c",
+      "46ad9254e6529485a33c",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817"
     ],
     "weekend": [
+      "05c1c9bf191e59c2931a",
       "2b763a07df09fdf41173",
-      "7145091a7a3fda821e77",
-      "2466149295be2969dae9",
-      "60f1b657d59f4bd19844",
-      "f6b044e6989adc5baa05"
+      "bea027668e4fbe256e48",
+      "249cfa69b0de066605f4",
+      "54dbde29edc3ee911247"
     ],
     "upcoming": [
-      "a974cb2cce48fc6652ce",
-      "1ca2c4b0fd609226a329",
+      "a37c900f317b63debbf4",
+      "e3737b010ce16204c5ff",
+      "05c1c9bf191e59c2931a",
       "2b763a07df09fdf41173",
-      "7145091a7a3fda821e77",
-      "2466149295be2969dae9"
+      "a6a474b0007916039877"
     ],
     "new": [
       "1ca2c4b0fd609226a329",
-      "7ca16196fc3f386c7f39",
-      "7145091a7a3fda821e77",
-      "2466149295be2969dae9",
-      "60f1b657d59f4bd19844"
+      "33e28c52785d09e4300b",
+      "05c1c9bf191e59c2931a",
+      "a6a474b0007916039877",
+      "370ee1093813b5549284"
     ]
   },
   "heads_up": [
     {
-      "event_id": "bea027668e4fbe256e48",
+      "event_id": "2b763a07df09fdf41173",
       "days_until": 3
     },
     {
-      "event_id": "249cfa69b0de066605f4",
+      "event_id": "7145091a7a3fda821e77",
       "days_until": 3
     },
     {
-      "event_id": "54dbde29edc3ee911247",
+      "event_id": "2466149295be2969dae9",
       "days_until": 3
     }
   ],
@@ -378,5 +376,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "a18b6ac86d6c43cde050e6ca0ef9b311fca29a92e1a788d7ec1d4f25b6d35574"
+  "data_hash": "991768892562faffbf81f151519407e1074322fc711bd219ce764c031e6f69ed"
 }
