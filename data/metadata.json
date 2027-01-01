@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T13:28:54+01:00",
+  "last_updated": "2027-01-01T22:16:06+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 14,
-  "events_collected": 564,
-  "events_after_deduplication": 473,
-  "stale_events": 4,
+  "events_collected": 560,
+  "events_after_deduplication": 476,
+  "stale_events": 11,
   "sources": [
     {
       "id": "oktoberfest",
@@ -105,7 +105,7 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "partial",
-      "events": 265,
+      "events": 261,
       "warnings": [
         "Kalenderseite nicht verarbeitet: Stadtportal-Kalender nicht erkannt",
         "Termin verworfen: Event ends before it starts",
@@ -160,7 +160,7 @@
       "status": "error",
       "events": 0,
       "warnings": [
-        "ValueError: Datierter Tollwood-Festivalblock fehlt"
+        "ValueError: Tollwood-Festivalzeitraum nicht erkannt"
       ]
     },
     {
@@ -191,11 +191,11 @@
   },
   "views": {
     "today": [
-      "a37c900f317b63debbf4",
-      "e89c39964d97bb348017",
-      "164922ac66520892a392",
-      "3ce49d312b9c149594d4",
-      "46ad9254e6529485a33c"
+      "99a4c20ffe3f5b7fe928",
+      "cf162c758633d1756a68",
+      "e8b16961a9d702dbf817",
+      "4e2f5e00aeb09610bb65",
+      "7fedf08d7d9b3ca6200f"
     ],
     "tomorrow": [
       "05c1c9bf191e59c2931a",
@@ -208,8 +208,8 @@
       "05c1c9bf191e59c2931a",
       "2b763a07df09fdf41173",
       "81584973b9a6818f274f",
-      "bea027668e4fbe256e48",
-      "249cfa69b0de066605f4"
+      "caa16c246698dc1ef9ce",
+      "bea027668e4fbe256e48"
     ],
     "upcoming": [
       "e3737b010ce16204c5ff",
@@ -219,11 +219,11 @@
       "81584973b9a6818f274f"
     ],
     "new": [
-      "e89c39964d97bb348017",
-      "164922ac66520892a392",
-      "3ce49d312b9c149594d4",
-      "9f1a37dfe01e20e00723",
-      "46ad9254e6529485a33c"
+      "05c1c9bf191e59c2931a",
+      "81584973b9a6818f274f",
+      "caa16c246698dc1ef9ce",
+      "a6a474b0007916039877",
+      "370ee1093813b5549284"
     ]
   },
   "heads_up": [
@@ -377,5 +377,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "b6364b6f16122070a138dd8f6aa38e66da2082d41425cdb5df68751240ff3ce4"
+  "data_hash": "620bd5375163900abadea3e01730d9190d265c71a6c5d7e99efd0f92471bc75d"
 }
