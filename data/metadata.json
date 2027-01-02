@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T22:16:06+01:00",
+  "last_updated": "2027-01-02T12:17:06+01:00",
   "timezone": "Europe/Berlin",
   "sources_checked": 16,
   "sources_successful": 14,
-  "events_collected": 560,
-  "events_after_deduplication": 476,
-  "stale_events": 11,
+  "events_collected": 568,
+  "events_after_deduplication": 475,
+  "stale_events": 4,
   "sources": [
     {
       "id": "oktoberfest",
@@ -97,7 +97,7 @@
       "name": "Lenbachhaus",
       "url": "https://www.lenbachhaus.de/besuchen/kalender",
       "status": "ok",
-      "events": 48,
+      "events": 49,
       "warnings": []
     },
     {
@@ -105,9 +105,8 @@
       "name": "muenchen.de",
       "url": "https://www.muenchen.de/veranstaltungen/event/",
       "status": "partial",
-      "events": 261,
+      "events": 266,
       "warnings": [
-        "Kalenderseite nicht verarbeitet: Stadtportal-Kalender nicht erkannt",
         "Termin verworfen: Event ends before it starts",
         "Termin verworfen: Event ends before it starts",
         "Termin verworfen: Event ends before it starts"
@@ -142,7 +141,7 @@
       "name": "Pinakotheken",
       "url": "https://www.pinakothek.de/de/programm/programm-uebersicht",
       "status": "ok",
-      "events": 36,
+      "events": 38,
       "warnings": []
     },
     {
@@ -191,52 +190,52 @@
   },
   "views": {
     "today": [
-      "99a4c20ffe3f5b7fe928",
-      "cf162c758633d1756a68",
-      "e8b16961a9d702dbf817",
-      "4e2f5e00aeb09610bb65",
-      "7fedf08d7d9b3ca6200f"
+      "d7307c376f17e4edda0d",
+      "05c1c9bf191e59c2931a",
+      "74d3555099d24d0ab9de",
+      "7c0d2bca9d4824535e47",
+      "d3ff29bc4183375498f4"
     ],
     "tomorrow": [
-      "05c1c9bf191e59c2931a",
-      "bea027668e4fbe256e48",
-      "249cfa69b0de066605f4",
-      "54dbde29edc3ee911247",
-      "99a4c20ffe3f5b7fe928"
-    ],
-    "weekend": [
-      "05c1c9bf191e59c2931a",
       "2b763a07df09fdf41173",
       "81584973b9a6818f274f",
       "caa16c246698dc1ef9ce",
-      "bea027668e4fbe256e48"
+      "7145091a7a3fda821e77",
+      "60f1b657d59f4bd19844"
+    ],
+    "weekend": [
+      "d7307c376f17e4edda0d",
+      "05c1c9bf191e59c2931a",
+      "74d3555099d24d0ab9de",
+      "7c0d2bca9d4824535e47",
+      "d3ff29bc4183375498f4"
     ],
     "upcoming": [
-      "e3737b010ce16204c5ff",
-      "a8d132298c38dcc9240e",
-      "05c1c9bf191e59c2931a",
       "2b763a07df09fdf41173",
-      "81584973b9a6818f274f"
-    ],
-    "new": [
-      "05c1c9bf191e59c2931a",
       "81584973b9a6818f274f",
       "caa16c246698dc1ef9ce",
       "a6a474b0007916039877",
-      "370ee1093813b5549284"
+      "7145091a7a3fda821e77"
+    ],
+    "new": [
+      "d7307c376f17e4edda0d",
+      "05c1c9bf191e59c2931a",
+      "74d3555099d24d0ab9de",
+      "7c0d2bca9d4824535e47",
+      "d3ff29bc4183375498f4"
     ]
   },
   "heads_up": [
     {
-      "event_id": "05c1c9bf191e59c2931a",
+      "event_id": "2b763a07df09fdf41173",
       "days_until": 1
     },
     {
-      "event_id": "bea027668e4fbe256e48",
+      "event_id": "81584973b9a6818f274f",
       "days_until": 1
     },
     {
-      "event_id": "249cfa69b0de066605f4",
+      "event_id": "caa16c246698dc1ef9ce",
       "days_until": 1
     }
   ],
@@ -377,5 +376,5 @@
       "points": 6.0
     }
   ],
-  "data_hash": "620bd5375163900abadea3e01730d9190d265c71a6c5d7e99efd0f92471bc75d"
+  "data_hash": "c9d7401401c97dd33bc050f9aca89a0855c5f0164df5478320a381e4b5309fdc"
 }
